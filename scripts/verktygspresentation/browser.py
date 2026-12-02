@@ -1,13 +1,14 @@
 """Shared browser setup. Screenshots use real apps and isolated demonstration data."""
 from pathlib import Path
 import hashlib
+import os
 import json
 import urllib.request
 import re
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[2]
-CACHE = Path('/workspace/.onboarding/cache')
+CACHE = Path(os.environ.get('SCEN_CACHE', '/workspace/.onboarding/cache'))
 CACHE.mkdir(parents=True, exist_ok=True)
 
 def fetch(url):

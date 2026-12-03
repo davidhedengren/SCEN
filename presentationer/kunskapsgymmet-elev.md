@@ -17,7 +17,7 @@ maxzoom: 1.65
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Kurserna finns på startsidan | 50 | 69.99 | 73.5 | 60.02 | Välj den kurs du läser. Vi visar ett exempel i fysik.
+- steg1 | Kurserna finns på startsidan | 50 | 70.32 | 73.5 | 59.36 | Välj den kurs du läser. Vi visar ett exempel i fysik.
 > 15 sekunder. Nya elever väljer Elev, skola (frivilligt) och klass vid första inloggningen. Börja med elevens enklaste väg: gå in, välj kurs, välj område och träna. Kontot i detta exempel har inget tilldelat lärarpass. Personlig tränare, genomgångar, hjälpmedel och koppling till läraren kommer senare. Alla konton och resultat är fiktiva. Högerpil flyttar fokus, N visar anteckningar.
 
 ---
@@ -35,7 +35,7 @@ maxzoom: 1.65
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Klicka på Fysik nivå 1 | 31.62 | 50.05 | 36.75 | 22.11 | Samma start fungerar i de andra kurserna.
+- steg1 | Klicka på Fysik nivå 1 | 31.62 | 50 | 36.75 | 18.89 | Samma start fungerar i de andra kurserna.
 > 5 sekunder. Visa knappen i helbilden. Efter markeringen går nästa klick direkt till den nya vyn.
 
 ---
@@ -653,19 +653,19 @@ rubrikrörelse: ingen
 etikett: KOPPLA DIG TILL DIN LÄRARE
 rubrik: Tre vägar in i din lärares grupp
 steg: nej
-- Kod eller länk | Skriv koden eller öppna länken du har fått.
 - Hitta min lärare | Sök skolan och välj lärarens grupp.
+- Lärarens länk | Öppna länken du har fått, till exempel i Teams.
 - Klassen | Välj klass, så kan läraren lägga till dig.
-> 10 sekunder. En av vägarna räcker. Eleven kan vara med i flera lärares grupper.
+> 10 sekunder. En av vägarna räcker. Hitta min lärare är den vanligaste. Eleven kan vara med i flera lärares grupper.
 
 ---
 
 [bildregi]
 etikett: KUNSKAPSGYMMET
-rubrik: Väg 1: Har du fått en kod?
+rubrik: Väg 1: Hitta min lärare
 text:
 bild: bilder/verktygspresentation/vandring/kg-koppla-start.webp
-alt: Hela webbläsarvyn: Väg 1: Har du fått en kod?.
+alt: Hela webbläsarvyn: Väg 1: Hitta min lärare.
 bildläge: vandring
 återställ: nej
 textband: kompakt
@@ -673,64 +673,8 @@ maxzoom: 1.65
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Klicka på Har du fått en kod av din lärare? | 80.49 | 37.42 | 12.53 | 3.56 | Länken finns på startsidan.
-> 5 sekunder. Öppnar eleven lärarens länk behövs ingen kod. Eleven loggar in och kommer med direkt.
-
----
-
-[bildregi]
-etikett: KUNSKAPSGYMMET
-rubrik: Skriv koden
-text:
-bild: bilder/verktygspresentation/vandring/kg-koppla-kod.webp
-alt: Hela webbläsarvyn: Skriv koden.
-bildläge: vandring
-återställ: nej
-textband: kompakt
-maxzoom: 1.65
-beskärning: cover
-övergång: tona
-rubrikrörelse: ingen
-- steg1 | Skriv koden från din lärare | 50 | 51.67 | 25.37 | 7 | Koden kan gå till en grupp eller ett träningspass.
-- steg2 | Klicka på Gå med | 59.51 | 63.83 | 6.36 | 6.22 | I en grupp kan läraren se din träning.
-> 10 sekunder. Koden DEMO26 är påhittad. Rutan nås också från kontomenyn: Gå med med kod.
-
----
-
-[bildregi]
-etikett: KUNSKAPSGYMMET
-rubrik: Nu är du med i gruppen
-text:
-bild: bilder/verktygspresentation/vandring/kg-koppla-klar.webp
-alt: Hela webbläsarvyn: Nu är du med i gruppen.
-bildläge: vandring
-återställ: nej
-textband: kompakt
-maxzoom: 1.65
-beskärning: cover
-övergång: tona
-rubrikrörelse: ingen
-- steg1 | Bekräftelsen visar grupp och lärare | 50 | 95 | 32.39 | 6 | Läraren kan nu följa din träning.
-- steg2 | Gruppens träningspass syns direkt | 50 | 51.98 | 73.5 | 13.56 | De ligger överst på startsidan.
-> 10 sekunder. Har gruppen inga pass ännu visas bara bekräftelsen.
-
----
-
-[bildregi]
-etikett: KUNSKAPSGYMMET
-rubrik: Väg 2: Hitta din lärare utan kod
-text:
-bild: bilder/verktygspresentation/vandring/kg-koppla-meny.webp
-alt: Hela webbläsarvyn: Väg 2: Hitta din lärare utan kod.
-bildläge: vandring
-återställ: nej
-textband: kompakt
-maxzoom: 1.65
-beskärning: cover
-övergång: tona
-rubrikrörelse: ingen
-- steg1 | Klicka på Hitta min lärare | 75.94 | 44.53 | 12 | 5.33 | Menyn öppnas med den runda kontoknappen uppe till höger.
-> 5 sekunder. Här utgår vi från en elev som ännu inte är med i någon grupp. Med Min skola sparar eleven sin skola.
+- steg1 | Klicka på Hitta min lärare | 83.4 | 38.98 | 6.71 | 3.56 | Länken finns på startsidan.
+> 5 sekunder. Samma val finns i kontomenyn uppe till höger.
 
 ---
 
@@ -766,8 +710,46 @@ beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
 - steg1 | Hitta din lärare | 50 | 47.92 | 30.38 | 20 | Här visas lärarens synliga grupper.
-- steg2 | Klicka på Gå med | 61.61 | 46.26 | 5.52 | 5.33 | Gruppen märks med Du är med.
-> 10 sekunder. Läraren kan dölja en grupp i Gruppinställningar. Då behövs koden.
+- steg2 | Klicka på Gå med | 61.61 | 46.26 | 5.52 | 5.33 | När du går med kan läraren se din träning.
+> 10 sekunder. Läraren kan dölja en grupp i Gruppinställningar. Då behövs lärarens länk.
+
+---
+
+[bildregi]
+etikett: KUNSKAPSGYMMET
+rubrik: Nu är du med i gruppen
+text:
+bild: bilder/verktygspresentation/vandring/kg-koppla-med.webp
+alt: Hela webbläsarvyn: Nu är du med i gruppen.
+bildläge: vandring
+återställ: nej
+textband: kompakt
+maxzoom: 1.65
+beskärning: cover
+övergång: tona
+rubrikrörelse: ingen
+- steg1 | Gruppen märks med Du är med | 62.02 | 46.26 | 4.71 | 3.44 | Läraren kan nu följa din träning.
+- steg2 | Klicka på Klar | 62.78 | 81.52 | 4.82 | 6.22 | Gruppens träningspass ligger på startsidan.
+> 10 sekunder. Har gruppen inga pass ännu ser startsidan ut som förut.
+
+---
+
+[bildregi]
+etikett: KUNSKAPSGYMMET
+rubrik: Väg 2: Öppna lärarens länk
+text:
+bild: bilder/verktygspresentation/vandring/kg-koppla-klar.webp
+alt: Hela webbläsarvyn: Väg 2: Öppna lärarens länk.
+bildläge: vandring
+återställ: nej
+textband: kompakt
+maxzoom: 1.65
+beskärning: cover
+övergång: tona
+rubrikrörelse: ingen
+- steg1 | Bekräftelsen visar grupp och lärare | 50 | 95 | 32.39 | 6 | Du kommer med direkt när du öppnar länken.
+- steg2 | Gruppens träningspass syns direkt | 50 | 51.98 | 73.5 | 13.56 | De ligger överst på startsidan.
+> 10 sekunder. Är eleven inte inloggad kommer eleven med efter inloggningen. Länken kan gå till en grupp eller till ett träningspass.
 
 ---
 
@@ -792,6 +774,24 @@ rubrikrörelse: ingen
 
 [bildregi]
 etikett: KUNSKAPSGYMMET
+rubrik: Kontomenyn visar dina grupper
+text:
+bild: bilder/verktygspresentation/vandring/kg-koppla-meny.webp
+alt: Hela webbläsarvyn: Kontomenyn visar dina grupper.
+bildläge: vandring
+återställ: nej
+textband: kompakt
+maxzoom: 1.65
+beskärning: cover
+övergång: tona
+rubrikrörelse: ingen
+- steg1 | Klicka på Mina lärares grupper | 75.94 | 40.3 | 12 | 5.33 | Menyn öppnas med den runda kontoknappen uppe till höger.
+> 5 sekunder. Här finns också Hitta min lärare och Min skola.
+
+---
+
+[bildregi]
+etikett: KUNSKAPSGYMMET
 rubrik: Se vilka lärare som följer dig
 text:
 bild: bilder/verktygspresentation/vandring/kg-koppla-grupper.webp
@@ -803,9 +803,9 @@ maxzoom: 1.65
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Mina lärares grupper | 50 | 52.33 | 27.88 | 8.11 | Rutan öppnas från kontomenyn.
+- steg1 | Mina lärares grupper | 50 | 52.33 | 27.88 | 8.11 | Här ser du grupperna du är med i.
 - steg2 | Lämna gruppen här | 60.53 | 52.33 | 5.19 | 5.33 | Läraren ser då inte längre din träning.
-> 10 sekunder. Eleven kan gå med igen med koden.
+> 10 sekunder. Eleven kan gå med igen via Hitta min lärare eller lärarens länk.
 
 ---
 
@@ -852,4 +852,4 @@ etikett: PROVA SJÄLV
 rubrik: Vad vill du träna på först?
 svar: Välj kurs, kapitel och område – eller börja med passet från din lärare.
 text: kunskapsgymmet.se
-> 15 sekunder. Låt eleverna öppna kunskapsgymmet.se, logga in och gå med i gruppen. Visa gruppens kod.
+> 15 sekunder. Låt eleverna öppna kunskapsgymmet.se, logga in och gå med i gruppen. De hittar den under Hitta min lärare.

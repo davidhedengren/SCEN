@@ -85,7 +85,7 @@ beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
 - steg1 | Skriv namn och välj kurs | 50 | 74.2 | 69.88 | 8.33 | Kursen blir förvald när du skapar träningspass.
-- steg2 | Klicka på Skapa grupp | 19.26 | 79.7 | 8.4 | 6.22 | Gruppen får en egen kod.
+- steg2 | Klicka på Skapa grupp | 19.26 | 79.7 | 8.4 | 6.22 | Gruppen får en egen länk.
 > 10 sekunder. Alla kurser utom Historia går att välja, även Artificiell intelligens nivå 1. Kursen kan ändras i Gruppinställningar.
 
 ---
@@ -103,9 +103,9 @@ maxzoom: 1.65
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Dela koden eller länken | 50 | 46.48 | 73.5 | 7.78 | Kopiera och klistra in i till exempel Teams.
+- steg1 | Dela länken | 50 | 46.48 | 73.5 | 7.78 | Kopiera och klistra in i till exempel Teams.
 - steg2 | Klicka på Lägg till / flytta elever | 27.83 | 52.37 | 10.61 | 5.33 | Så lägger du till klassen själv.
-> 10 sekunder. Med koden går eleverna med själva. Med Lägg till / flytta elever gör läraren det åt dem.
+> 10 sekunder. Med länken går eleverna med själva. De kan också söka upp gruppen under Hitta min lärare. Med Lägg till / flytta elever gör läraren det åt dem.
 
 ---
 
@@ -124,7 +124,7 @@ beskärning: cover
 rubrikrörelse: ingen
 - steg1 | Välj klass | 50 | 34.14 | 73.5 | 6 | Klassens elever kryssas i.
 - steg2 | Justera kryssen | 50 | 67.23 | 73.5 | 41.78 | Elever från flera klasser kan vara i samma grupp.
-> 15 sekunder. Listan visar elever på lärarens skola. Saknas någon behöver eleven ange sin skola eller gå med med koden.
+> 15 sekunder. Listan visar elever på lärarens skola. Saknas någon behöver eleven ange sin skola eller gå med via länken.
 
 ---
 
@@ -196,7 +196,7 @@ beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
 - steg1 | Klicka på Gruppinställningar | 50 | 60.04 | 73.5 | 4 | Inställningarna fälls ut.
-- steg2 | Synlig i skolans lista | 30 | 69.97 | 33.5 | 4 | Stäng av om eleverna bara ska komma in med kod.
+- steg2 | Synlig i skolans lista | 30 | 69.97 | 33.5 | 4 | Stäng av om eleverna bara ska komma in med länken.
 - steg3 | Lägg till kollega | 23.01 | 64.71 | 8.39 | 5.33 | Ni ser då samma grupp och elever.
 > 10 sekunder. Kollegan behöver ett godkänt lärarkonto. Här finns också Byt namn, Gruppens kurs och koppling till klassen på topplistan.
 
@@ -273,7 +273,7 @@ rubrikrörelse: ingen
 - steg1 | Kryssa i eleven som ska få passet | 21.25 | 33.32 | 14.38 | 6.22 | Välj till exempel ett område som elevstatistiken visar behöver tränas.
 - steg2 | Kontrollera mottagaren | 50 | 71.43 | 73.5 | 7.56 | Individuellt valda sammanfattar vilka som kommer att få passet.
 - steg3 | Markera också Amir om flera behöver samma träning | 35.63 | 33.32 | 14.38 | 6.22 | Du kan välja fler elever i samma lista.
-> 15 sekunder. Ett individuellt pass kan innehålla samma frågor och inställningar som ett grupppass. Skillnaden är mottagarna: bara de valda eleverna får det automatiskt. Om läraren senare delar koden kan även andra ansluta.
+> 15 sekunder. Ett individuellt pass kan innehålla samma frågor och inställningar som ett grupppass. Skillnaden är mottagarna: bara de valda eleverna får det automatiskt. Om läraren senare delar passets länk kan även andra ansluta.
 
 ---
 
@@ -382,9 +382,9 @@ maxzoom: 1.65
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Kopiera kod eller länk | 50 | 41.1 | 73.5 | 20.44 | Elever i den valda gruppen ser också passet på sin startsida.
-- steg2 | Klicka på Klar | 84.34 | 48.21 | 4.82 | 6.22 | Passet finns nu i listan under Träningspass.
-> 15 sekunder. Detta är vägen från lärarens val till elevens startsida. Koden i demonstrationen är fiktiv.
+- steg1 | Kopiera länken | 50 | 39.04 | 73.5 | 16.33 | Elever i den valda gruppen ser också passet på sin startsida.
+- steg2 | Klicka på Klar | 84.34 | 44.1 | 4.82 | 6.22 | Passet finns nu i listan under Träningspass.
+> 15 sekunder. Detta är vägen från lärarens val till elevens startsida. Länken i demonstrationen är fiktiv.
 
 ---
 

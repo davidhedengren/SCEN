@@ -23,12 +23,12 @@ Högerpil går framåt ett klick i taget. Vänsterpil går tillbaka. **N** visar
 | 1–11 | Kurs → kapitel → område → uppgift, ledtråd, kontroll och lösning |
 | 12–24 | Mer stöd: genomgång, personlig tränare, uppdragsbok och Min utveckling |
 | 25–35 | Topplistor, miniräknare, formelblad och feedback på egen lösning |
-| 36–46 | Koppla dig till din lärare: kod, Hitta min lärare eller klass. Därefter lärarens träningspass |
+| 36–46 | Koppla dig till din lärare: Hitta min lärare, lärarens länk eller klass. Därefter lärarens träningspass |
 | 47 | Avslutning |
 
 | Lärarversionen | Visar |
 | --- | --- |
-| 1–11 | Lärarprofil, grupp, kod, elever från klass och gruppinställningar |
+| 1–11 | Lärarprofil, grupp, länk, elever från klass och gruppinställningar |
 | 12–21 | Skapa och dela träningspass till en elev, flera elever eller hela gruppen |
 | 22–36 | Uppföljning: passresultat, Just nu, enskild elev och statistik per område |
 | 37–41 | Förmågor per elev (matematik) |
@@ -58,7 +58,7 @@ Källor: Kunskapsgymmet den 2 december 2026, Uppgiftslabbet den 3 december 2026.
 
 | Repository | Git HEAD vid fotograferingen |
 | --- | --- |
-| Kunskapsgymmet | `a114aab5524dfbccd413b319bef15ba06452da35` |
+| Kunskapsgymmet | `a114aab5524dfbccd413b319bef15ba06452da35`, vyer med länk och Hitta min lärare `2dec31e` (3 december) |
 | Uppgiftslabbet | `6df3e94` |
 
 Gränssnitten är verkliga lokala kopior. Konton, grupper, pass, topplistor och resultat är fiktiva demonstrationer. Inga riktiga elevuppgifter hämtas och inga inbjudningar skickas. Skärmbildsskripten serverar apparnas publika adresser från lokala kopior, blockerar Supabase och ersätter tjänsteanrop med lokala svar. Svarskontroll, XP-animation, dragning och öppning av dokumentet körs däremot av apparnas egna funktioner. Pekarmarkören i filmerna är ett presentationshjälpmedel ovanpå den verkliga pekarrörelsen.
@@ -96,7 +96,7 @@ node scripts/verktygspresentation/capture-ul.mjs ../Uppgiftslabbet
 node scripts/verktygspresentation/granska.mjs kunskapsgymmet-elev <mapp för granskningsbilder>
 ```
 
-Kör sedan `python scripts/till-webp.py`, som gör om de ändrade PNG-bilderna till förlustfri WebP. Lägg till `elev`, `koppla`, `larare`, `grupp` eller `matte` för att bara ta om en del. De nya måtten hamnar i `regions.json` och förs in i manuset. `package.py` läser cachemappen ur miljövariabeln `SCEN_CACHE`; använd `PYTHONUTF8=1` på Windows.
+Kör sedan `python scripts/till-webp.py`, som gör om de ändrade PNG-bilderna till förlustfri WebP. Lägg till `elev`, `ai`, `koppla`, `larare`, `grupp` eller `matte` för att bara ta om en del. De nya måtten hamnar i `regions.json` och förs in i manuset. `package.py` läser cachemappen ur miljövariabeln `SCEN_CACHE`; använd `PYTHONUTF8=1` på Windows.
 
 De äldre Python-skripten behövs inte längre. De kräver Python Playwright, Chromium-wrappern `/workspace/.onboarding/bin/chromium-cloud`, systemets FFmpeg samt lokala HTTP-servrar: SCEN på 5173, Uppgiftslabbet på 8082 och Kunskapsgymmet på 8083. I denna miljö används systemets FFmpeg även av Playwright:
 

@@ -1,5 +1,5 @@
 // Alla skärmbilder av Kunskapsgymmet i verktygspresentationen. Fiktiva konton och svar, inga anrop till Supabase.
-// node scripts/verktygspresentation/capture-kg.mjs <mapp med Kunskapsgymmet> [del ...]   delar: elev koppla larare grupp matte
+// node scripts/verktygspresentation/capture-kg.mjs <mapp med Kunskapsgymmet> [del ...]   delar: elev ai koppla larare grupp matte
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join, resolve } from 'node:path';
@@ -112,6 +112,9 @@ if (vill('elev')) {
   await p.klicka('button[aria-label="Stäng miniräknaren"]'); await bild('kg-formel-knapp', { knapp: '[data-hjalp=formel]' });
   await p.klicka('[data-hjalp=formel]'); await p.finns('#hp-sidor canvas'); await paus(2500);
   await bild('kg-formelblad', { blad: '#hm-formel', verktyg: '#hm-formel .hmf-topp' });
+}
+
+if (vill('elev') || vill('ai')) {
   // Feedback på egen lösning
   await ladda(); await somElev(); await p.finns('.aif-hemkort');
   await bild('kg-ai-knapp', { knapp: '.aif-hemkort' });
@@ -120,24 +123,28 @@ if (vill('elev')) {
 }
 
 if (vill('koppla')) {
+  const dolj = () => p.js("document.getElementById('toast').classList.remove('show')");
+  // Väg 1: Hitta min lärare
   await ladda(); await somElev(); await p.finns('.provkod-rad'); await p.topp();
-  await bild('kg-koppla-start', { kod: '.provkod-rad .lank', konto: '.konto' });
-  await p.klicka('.provkod-rad .lank'); await p.skriv('#provkodfalt', 'DEMO26');
-  await bild('kg-koppla-kod', { falt: '#provkodfalt', knapp: '#provkodruta .primary', skola: '#provkodruta .lank', ruta: '#provkodruta .modal-kort' });
-  await p.js('window.__toast=toast;toast=(m,ms)=>__toast(m,60000)');
-  await p.klicka('#provkodruta .primary'); await p.finns('.provkort'); await paus(500);
-  await bild('kg-koppla-klar', { besked: '#toast', pass: '.provkort', start: '.provkort .primary' });
-  await p.js("document.getElementById('toast').classList.remove('show')"); await paus(500);
-  await somElev(); await p.finns('.provkod-rad'); await p.topp(); await p.klicka('.konto');
-  await bild('kg-koppla-meny', { hitta: '.kontomeny button::text=Hitta min lärare', grupper: '.kontomeny button::text=Mina lärares grupper', kod: '.kontomeny button::text=Gå med med kod', skola: '.kontomeny button::text=Min skola' });
-  await p.klicka('.kontomeny button::text=Hitta min lärare'); await p.finns('.hitta-rad');
+  await bild('kg-koppla-start', { hitta: '.provkod-rad .lank', konto: '.konto' });
+  await p.klicka('.provkod-rad .lank'); await p.finns('.hitta-rad');
   await bild('kg-koppla-skola', { sok: '#hitta-sok', skola: '.hitta-rad' });
   await p.klicka('.hitta-rad'); await p.finns('.hitta-larare');
   await bild('kg-koppla-larare', { larare: '.hitta-larare', knapp: '.hitta-larare .primary', klar: '#hittalarare .modal-fot .primary' });
-  await stangModaler(); await p.js('demo.medlem=true;oppnaMinaGrupper();1'); await p.finns('.minagrupp');
-  await bild('kg-koppla-grupper', { grupp: '.minagrupp', lamna: '.minagrupp .btn', text: '#minagrupper .modal-text' });
-  await stangModaler(); await p.js('state.minKlass=null;oppnaKlassval(true);1'); await p.finns('#klassval .valgrid');
+  await p.js('window.__toast=toast;toast=(m,ms)=>__toast(m,60000)');
+  await p.klicka('.hitta-larare .primary'); await p.finns('.hitta-med'); await paus(500);
+  await bild('kg-koppla-med', { med: '.hitta-med', besked: '#toast', klar: '#hittalarare .modal-fot .primary' });
+  // Väg 2: lärarens länk
+  await stangModaler(); await dolj(); await somElev(); await p.finns('.provkod-rad'); await p.topp();
+  await p.js("localStorage.setItem(PROV_VANT_KEY,'DEMO26');provAnslutVantande();1"); await p.finns('.provkort'); await paus(500);
+  await bild('kg-koppla-klar', { besked: '#toast', pass: '.provkort', start: '.provkort .primary' });
+  // Väg 3: klassen
+  await dolj(); await paus(500); await p.js('state.minKlass=null;oppnaKlassval(true);1'); await p.finns('#klassval .valgrid');
   await bild('kg-koppla-klass', { klasser: '#klassval .valgrid', klass: '#klassval .valruta', ny: '.nyklass' });
+  await stangModaler(); await somElev(true); await p.finns('.provkort'); await p.topp(); await p.klicka('.konto');
+  await bild('kg-koppla-meny', { grupper: '.kontomeny button::text=Mina lärares grupper', hitta: '.kontomeny button::text=Hitta min lärare', skola: '.kontomeny button::text=Min skola' });
+  await p.klicka('.kontomeny button::text=Mina lärares grupper'); await p.finns('.minagrupp');
+  await bild('kg-koppla-grupper', { grupp: '.minagrupp', lamna: '.minagrupp .btn', text: '#minagrupper .modal-text' });
   await stangModaler(); await somElev(true); await p.finns('.provkort'); await p.topp();
   await bild('kg-bas-tilldelat', { pass: '.provkort', start: '.provkort .primary' });
   await p.klicka('.provkort .primary'); await p.finns('article.task'); await ingetFirande(); await p.topp();
@@ -157,7 +164,7 @@ if (vill('larare')) {
   await p.mitt('#lar-nygrupp-form');
   await bild('kg-lar-nygrupp', { namn: '#lar-nyklass', kurs: '#lar-nykurs', falt: '.larny', knapp: '#lar-skapa-klass' });
   await p.klicka('#lar-skapa-klass'); await p.finns('.provkodbox'); await paus(500); await p.js("document.getElementById('toast').classList.remove('show')"); await p.topp();
-  await bild('kg-lar-kod', { kod: '.provkodbox', lagg: 'button::text=Lägg till / flytta elever' });
+  await bild('kg-lar-kod', { lank: '.provkodbox', lagg: 'button::text=Lägg till / flytta elever' });
   await p.klicka('button::text=Lägg till / flytta elever'); await p.finns('#lar-importklass'); await p.js("(()=>{const s=document.getElementById('lar-importklass');s.value='41';larMarkeraKlass('41')})()");
   await p.js("document.getElementById('lar-importklass').scrollIntoView({block:'start',behavior:'instant'});scrollBy(0,-150)");
   await bild('kg-lar-elevval', { klass: '.larvalverktyg', lista: '.larelevval' });

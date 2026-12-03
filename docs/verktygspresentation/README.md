@@ -3,14 +3,14 @@
 Två presentationer sedan den 3 december 2026:
 
 - **Elevversionen:** 47 scener, cirka 9 minuter.
-- **Lärarversionen:** 57 scener, cirka 10 minuter, med Uppgiftslabbet i slutet.
+- **Lärarversionen:** 63 scener, cirka 11 minuter, med Uppgiftslabbet i slutet.
 
 Tidigare var de en gemensam presentation. Den finns kvar i Git (`1bc7e7d`). Presentationen börjar med hela webbläsarvyer. Kameran zoomar sedan mot en inramad del medan resten tonas ned. Efter sista fokussteget går nästa klick direkt till nästa vy, utan en extra återgång till helbild.
 
 ## Visa eller redigera
 
 - Elev: [fristående HTML](../../dist/kunskapsgymmet-elev.html) (cirka 29 MiB) och [manus](../../presentationer/kunskapsgymmet-elev.md).
-- Lärare: [fristående HTML](../../dist/kunskapsgymmet-larare.html) (cirka 25 MiB) och [manus](../../presentationer/kunskapsgymmet-larare.md).
+- Lärare: [fristående HTML](../../dist/kunskapsgymmet-larare.html) (cirka 30 MiB) och [manus](../../presentationer/kunskapsgymmet-larare.md).
 - I SCEN-biblioteket: **Kollegial utveckling**.
 - Både den vanliga webbappen och den inbakade appen `scen.html` är uppdaterade.
 
@@ -32,7 +32,9 @@ Högerpil går framåt ett klick i taget. Vänsterpil går tillbaka. **N** visar
 | 12–21 | Skapa och dela träningspass till en elev, flera elever eller hela gruppen |
 | 22–36 | Uppföljning: passresultat, Just nu, enskild elev och statistik per område |
 | 37–41 | Förmågor per elev (matematik) |
-| 42–57 | Fråga, Uppgiftslabbet (oförändrat sedan oktober 2026) och avslutning |
+| 42–45 | Fråga, Uppgiftslabbet: kurs och område |
+| 46–51 | Skapa övningsblad: inställningar, förmågor, urval, förslag och färdigt blad |
+| 52–63 | Dra uppgifter själv, redigera, dela, sparat material och avslutning |
 
 Inspelningarna, en i elevversionen och två i lärarversionen, visar faktisk svarskontroll med XP-animation (cirka fyra sekunder), fyra separata drag till ett övningsblad (cirka tolv sekunder) och knappen Redigera som öppnar dokumentet (cirka tre sekunder). De är ljudlösa och startar på presentatörens klick.
 
@@ -52,12 +54,12 @@ Inget uppgifts- eller genomgångsinnehåll ersätts i appen. Fångsten använder
 
 Underlaget är hela 16:9-webbläsarvyer, fotograferade vid 1600 × 900 med dubbel pixeltäthet. Inga urklippta detaljbilder används i den ombyggda presentationen. Kameran, ramen och nedtoningen utförs av SCEN under visningen. På långa sidor finns olika scrollpositioner; sidornas verkliga menyer och omgivning finns kvar. Inspelningarnas första rutor används som deras grundbilder.
 
-Källor: Kunskapsgymmet den 2 december 2026, Uppgiftslabbet den 15–16 oktober 2026.
+Källor: Kunskapsgymmet den 2 december 2026, Uppgiftslabbet den 3 december 2026.
 
 | Repository | Git HEAD vid fotograferingen |
 | --- | --- |
 | Kunskapsgymmet | `a114aab5524dfbccd413b319bef15ba06452da35` |
-| Uppgiftslabbet | `859b53892c5bb0cd5e94418701be38aa247ea85a` |
+| Uppgiftslabbet | `6df3e94` |
 
 Gränssnitten är verkliga lokala kopior. Konton, grupper, pass, topplistor och resultat är fiktiva demonstrationer. Inga riktiga elevuppgifter hämtas och inga inbjudningar skickas. Skärmbildsskripten serverar apparnas publika adresser från lokala kopior, blockerar Supabase och ersätter tjänsteanrop med lokala svar. Svarskontroll, XP-animation, dragning och öppning av dokumentet körs däremot av apparnas egna funktioner. Pekarmarkören i filmerna är ett presentationshjälpmedel ovanpå den verkliga pekarrörelsen.
 
@@ -84,16 +86,19 @@ PYTHONDONTWRITEBYTECODE=1 python3 scripts/verktygspresentation/package.py kunska
 
 Gör samma sak med `kunskapsgymmet-larare`. Paketeringen bäddar in Familjen Grotesk och Hanken Grotesk från Fontsource 5.3.0, inklusive OFL-licenserna i denna mapp. Det steget behövs efter varje ny standardexport för att bevara externa typsnitt som inbäddade data.
 
-Alla bilder av Kunskapsgymmet, och filmen med svarskontrollen, görs med Node 22+ och en installerad Chrome eller Edge. Inget annat behövs:
+Alla bilder och filmer görs med Node 22+ och en installerad webbläsare med en tillfällig profil.
+
+**Viktigt:** policyn `UserDataDir` kan tvinga Chrome till användarens riktiga profil trots `--user-data-dir`. Det hände på lärarens dator den 2–3 december 2026 och skrev över lokal data. `cdp.mjs` startar därför aldrig en webbläsare som styrs av policyn. På Windows används Edge. Ta inte bort spärren.
 
 ```sh
 node scripts/verktygspresentation/capture-kg.mjs ../kunskapsgymmet
+node scripts/verktygspresentation/capture-ul.mjs ../Uppgiftslabbet
 node scripts/verktygspresentation/granska.mjs kunskapsgymmet-elev <mapp för granskningsbilder>
 ```
 
 Lägg till `elev`, `koppla`, `larare`, `grupp` eller `matte` för att bara ta om en del. De nya måtten hamnar i `regions.json` och förs in i manuset. `package.py` läser cachemappen ur miljövariabeln `SCEN_CACHE`; använd `PYTHONUTF8=1` på Windows.
 
-De äldre Python-skripten behövs bara för Uppgiftslabbet. Då krävs Python Playwright, Chromium-wrappern `/workspace/.onboarding/bin/chromium-cloud`, systemets FFmpeg samt lokala HTTP-servrar: SCEN på 5173, Uppgiftslabbet på 8082 och Kunskapsgymmet på 8083. I denna miljö används systemets FFmpeg även av Playwright:
+De äldre Python-skripten behövs inte längre. De kräver Python Playwright, Chromium-wrappern `/workspace/.onboarding/bin/chromium-cloud`, systemets FFmpeg samt lokala HTTP-servrar: SCEN på 5173, Uppgiftslabbet på 8082 och Kunskapsgymmet på 8083. I denna miljö används systemets FFmpeg även av Playwright:
 
 ```sh
 mkdir -p /workspace/.onboarding/playwright/ffmpeg-1011

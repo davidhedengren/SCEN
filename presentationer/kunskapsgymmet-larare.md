@@ -768,7 +768,7 @@ svar: Med ett avgränsat lärarpass – eller med egen träning i rätt kurs.
 etikett: FÖR LÄRARE · MED KOLLEGOR
 rubrik: Uppgiftslabbet: lärarens material och samarbete
 steg: nej
-- Bygg ett övningsblad | Dra uppgifter från banken till ditt dokument.
+- Skapa övningsblad | Få ett förslag, eller dra uppgifterna själv.
 - Anpassa materialet | Redigera uppgifter, layout och facit.
 - Dela med kollegor | Hitta och bearbeta material tillsammans.
 > 10 sekunder. Här byter vi verktyg. Kunskapsgymmet används för elevernas träning och lärarens uppföljning. Uppgiftslabbet är här lärarens arbetsyta för undervisningsmaterial och samarbete mellan kollegor. Vi följer hela vägen från uppgiftsbank till delat dokument.
@@ -788,7 +788,7 @@ maxzoom: 1.65
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Klicka på Fysik nivå 1 | 26.9 | 46.2 | 23.17 | 23.6 | Kurskortet öppnar uppgiftsbanken och ditt blad.
+- steg1 | Klicka på Fysik nivå 1 | 26.9 | 54.21 | 23.17 | 26.73 | Kurskortet öppnar uppgiftsbanken och ditt blad.
 > 5 sekunder. Öppna uppgiftslabbet.se i webbläsaren. Nu är vi inloggade med ett lärarkonto. Börja på kursvalet så att kollegorna kan följa samma väg själva.
 
 ---
@@ -806,17 +806,17 @@ maxzoom: 1.65
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Klicka på Arbete och lägesenergi | 8.66 | 79.76 | 15.81 | 5.33 | Scrolla till Energi och rörelsemängd i vänstermenyn och välj området.
+- steg1 | Klicka på Arbete och lägesenergi | 8.03 | 56.87 | 14.56 | 5.33 | Scrolla till Energi och rörelsemängd i vänstermenyn och välj området.
 > 5 sekunder. Markera knappen och låt publiken hitta den i hela sidvyn. Nästa scen visar resultatet av klicket.
 
 ---
 
 [bildregi]
 etikett: UPPGIFTSLABBET
-rubrik: Bygg ett övningsblad i Uppgiftslabbet
+rubrik: Öppna Skapa övningsblad
 text:
-bild: bilder/verktygspresentation/vandring/ul-bank.png
-alt: Hela webbläsarvyn: Bygg ett övningsblad i Uppgiftslabbet.
+bild: bilder/verktygspresentation/vandring/ul-skapa-knapp.png
+alt: Hela webbläsarvyn: Öppna Skapa övningsblad.
 bildläge: vandring
 återställ: nej
 textband: kompakt
@@ -824,10 +824,127 @@ maxzoom: 1.65
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | 1 · Välj område | 8.5 | 79.5 | 16 | 9 | Vi har valt Arbete och lägesenergi.
-- steg2 | 2 · Läs uppgifterna i banken | 46 | 46 | 55 | 58 | Här kan du granska innehållet och visa facit.
-- steg3 | 3 · Samla uppgifter till höger | 87.16 | 66.98 | 25.69 | 39.81 | Dra från banken och släpp i övningsbladet.
-> 20 sekunder. Förklara först de tre delarna av sidan. Alla delar hör till samma fullständiga webbläsarvy. Nästa scen visar fyra verkliga drag.
+- steg1 | Klicka på Skapa övningsblad | 61.75 | 5.06 | 11.17 | 6 | Uppgiftslabbet väljer uppgifterna åt dig.
+> 5 sekunder. Knappen finns högst upp på sidan och även ovanför bladet. Den finns också på startsidan; då väljer du kurs först.
+
+---
+
+[bildregi]
+etikett: UPPGIFTSLABBET
+rubrik: Välj vad bladet ska träna
+text:
+bild: bilder/verktygspresentation/vandring/ul-skapa-val.png
+alt: Hela webbläsarvyn: Välj vad bladet ska träna.
+bildläge: vandring
+återställ: nej
+textband: kompakt
+maxzoom: 1.65
+beskärning: cover
+övergång: tona
+rubrikrörelse: ingen
+- steg1 | Välj område, svårighetsgrad och antal | 50 | 37.23 | 43.13 | 8.92 | Området är förvalt om du har valt det i banken.
+- steg2 | Vad ska eleverna träna på? | 50 | 48.74 | 43.13 | 13.65 | Mängdträning, varierad träning eller stegvis svårare.
+- steg3 | Se hur många uppgifter som finns | 50 | 63.98 | 43.13 | 3.8 | Här finns 109 att välja bland.
+> 20 sekunder. Svårighetsgraden går från 1, mycket lätt, till 5, mycket svår. Det går att välja upp till 40 uppgifter. Mängdträning övar samma metod. Varierad träning växlar mellan delmoment. Stegvis svårare börjar enkelt.
+
+---
+
+[bildregi]
+etikett: UPPGIFTSLABBET
+rubrik: I matematik kan du välja förmågor
+text:
+bild: bilder/verktygspresentation/vandring/ul-skapa-formagor.png
+alt: Hela webbläsarvyn: I matematik kan du välja förmågor.
+bildläge: vandring
+återställ: nej
+textband: kompakt
+maxzoom: 1.65
+beskärning: cover
+övergång: tona
+rubrikrörelse: ingen
+- steg1 | Kryssa i förmågorna | 50 | 55.67 | 43.13 | 14.81 | Varje uppgift tränar minst en av dem.
+> 10 sekunder. Här visas Matematik nivå 2. Valet finns bara i matematikkurserna. Nästa bild är tillbaka i fysiken.
+
+---
+
+[bildregi]
+etikett: UPPGIFTSLABBET
+rubrik: Anpassa urvalet vid behov
+text:
+bild: bilder/verktygspresentation/vandring/ul-skapa-anpassa.png
+alt: Hela webbläsarvyn: Anpassa urvalet vid behov.
+bildläge: vandring
+återställ: nej
+textband: kompakt
+maxzoom: 1.65
+beskärning: cover
+övergång: tona
+rubrikrörelse: ingen
+- steg1 | Ange antal per nivå | 50 | 42.64 | 43.13 | 8.82 | Till exempel fyra E, tre C och en A.
+- steg2 | Välj delmoment och antal | 50 | 65.3 | 43.13 | 29.69 | Tomt antal ger fri fördelning.
+- steg3 | Klicka på Skapa förslag | 59.29 | 91.22 | 8.32 | 5.56 | Nästa bild visar ett förslag utan anpassat urval.
+> 15 sekunder. Anpassa urval är frivilligt. Arbetsmängd styr om uppgifterna ska vara korta eller längre.
+
+---
+
+[bildregi]
+etikett: UPPGIFTSLABBET
+rubrik: Granska förslaget
+text:
+bild: bilder/verktygspresentation/vandring/ul-skapa-forslag.png
+alt: Hela webbläsarvyn: Granska förslaget.
+bildläge: vandring
+återställ: nej
+textband: kompakt
+maxzoom: 1.65
+beskärning: cover
+övergång: tona
+rubrikrörelse: ingen
+- steg1 | Lås uppgifter du vill behålla | 65.28 | 20.62 | 5.09 | 4.78 | De ligger kvar vid nästa förslag. Här är uppgift 1 låst.
+- steg2 | Byt ut en uppgift | 69.38 | 54.35 | 4.36 | 4.78 | Du får en ny från samma delmoment och nivå.
+- steg3 | Klicka på Nytt förslag | 59.69 | 91.22 | 7.53 | 5.56 | Alla olåsta uppgifter byts.
+- steg4 | Klicka på Använd bladet | 67.26 | 91.22 | 8.61 | 5.56 | Uppgifterna läggs i bladet.
+> 20 sekunder. Bladet ändras först när du klickar på Använd bladet. Vi har lämnat Anpassa urval avstängt i det här förslaget.
+
+---
+
+[bildregi]
+etikett: UPPGIFTSLABBET
+rubrik: Bladet är klart att redigera
+text:
+bild: bilder/verktygspresentation/vandring/ul-skapa-blad.png
+alt: Hela webbläsarvyn: Bladet är klart att redigera.
+bildläge: vandring
+återställ: nej
+textband: kompakt
+maxzoom: 1.65
+beskärning: cover
+övergång: tona
+rubrikrörelse: ingen
+- steg1 | Åtta uppgifter ligger i bladet | 88.53 | 70.4 | 22.94 | 32.98 | Ändra, flytta eller ta bort dem som vanligt.
+- steg2 | Redigera visar hela dokumentet | 88.53 | 46.52 | 22.94 | 6.11 | Vi visar den vyn strax.
+- steg3 | Klicka på Börja om | 93.7 | 14.11 | 12.09 | 5.44 | Nu bygger vi i stället ett blad för hand.
+> 10 sekunder. Börja om tömmer bladet. Spara det först om du vill ha det kvar.
+
+---
+
+[bildregi]
+etikett: UPPGIFTSLABBET
+rubrik: Eller välj uppgifterna själv
+text:
+bild: bilder/verktygspresentation/vandring/ul-bank.png
+alt: Hela webbläsarvyn: Eller välj uppgifterna själv.
+bildläge: vandring
+återställ: nej
+textband: kompakt
+maxzoom: 1.65
+beskärning: cover
+övergång: tona
+rubrikrörelse: ingen
+- steg1 | 1 · Välj område | 8.03 | 56.87 | 14.56 | 5.33 | Vi har valt Arbete och lägesenergi.
+- steg2 | 2 · Läs uppgifterna i banken | 46.63 | 57.61 | 59.75 | 84.78 | Här kan du granska innehållet och visa facit.
+- steg3 | 3 · Samla uppgifter till höger | 88.53 | 70.4 | 22.94 | 32.98 | Dra från banken och släpp i övningsbladet.
+> 20 sekunder. Börja om tömmer även områdesvalet, så vi har valt Arbete och lägesenergi igen. Förklara först de tre delarna av sidan. Alla delar hör till samma fullständiga webbläsarvy. Nästa scen visar fyra verkliga drag.
 
 ---
 
@@ -847,7 +964,7 @@ rubrikrörelse: ingen
 film: bilder/verktygspresentation/vandring/ul-dra-fyra.mp4
 filmsteg: spela
 - spela | Dra från mitten till höger | 59 | 48 | 82 | 78 | Släpp i den tomma ytan för att lägga till som en ny uppgift.
-> 15 sekunder. Klicka och låt den ungefär tolv sekunder långa filmen spela färdigt. Fyra separata drag bygger upp listan. Markören visar rörelsen och bladets antal förändras. Att släppa på en befintlig uppgift kan i stället gruppera deluppgifter; här släpper vi i den tomma ytan.
+> 15 sekunder. Klicka och låt den ungefär fjorton sekunder långa filmen spela färdigt. Fyra separata drag bygger upp listan. Markören visar rörelsen och bladets antal förändras. Att släppa på en befintlig uppgift kan i stället gruppera deluppgifter; här släpper vi i den tomma ytan.
 
 ---
 
@@ -864,7 +981,7 @@ maxzoom: 1.65
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Klicka på Redigera | 87.16 | 41.52 | 25.69 | 6.11 | Knappen ovanför bladet öppnar dokumentets förhandsvisning.
+- steg1 | Klicka på Redigera | 88.53 | 46.52 | 22.94 | 6.11 | Knappen ovanför bladet öppnar dokumentets förhandsvisning.
 > 5 sekunder. Markera knappen och låt publiken hitta den i hela sidvyn. Nästa scen visar resultatet av klicket.
 
 ---
@@ -905,7 +1022,7 @@ rubrikrörelse: ingen
 - steg1 | Ändra rubrik, klass och datum | 50 | 25 | 44 | 12 | Fälten går att redigera direkt på dokumentet.
 - steg2 | Justera avståndet | 54 | 6.5 | 25 | 7 | Avståndsreglaget påverkar utrymmet mellan uppgifterna.
 - steg3 | Välj facit och exportformat | 75 | 6.5 | 17 | 7 | Här finns Facit, PDF och Word.
-- steg4 | Klicka på Klar för att återgå | 83.99 | 6.43 | 4.52 | 5.67 | Tillbaka vid banken kan du också redigera en enskild uppgift.
+- steg4 | Klicka på Klar för att återgå | 83.99 | 6.43 | 4.53 | 5.78 | Tillbaka vid banken kan du också redigera en enskild uppgift.
 > 25 sekunder. Visa först hela förhandsvisningen. Förklara skillnaden mellan att redigera dokumentets layout här och att redigera själva uppgiftstexten. Exportknapparna visas; vi genomför ingen export under presentationen.
 
 ---
@@ -923,7 +1040,7 @@ maxzoom: 1.65
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Klicka på pennan vid uppgiften | 93.16 | 50.91 | 2.56 | 4.56 | Pennan visas på uppgiften i bladet till höger.
+- steg1 | Klicka på pennan vid uppgiften | 93.28 | 65.71 | 2.56 | 4.56 | Pennan visas på uppgiften i bladet till höger.
 > 5 sekunder. Markera knappen och låt publiken hitta den i hela sidvyn. Nästa scen visar resultatet av klicket.
 
 ---
@@ -941,9 +1058,9 @@ maxzoom: 1.65
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Anpassa formuleringen | 38.5 | 36 | 30 | 28 | Redigera uppgiftens innehåll för ditt material.
-- steg2 | Anpassa figuren | 65 | 39 | 23 | 44 | Här finns bildval, förhandsvisning och bildstorlek.
-- steg3 | Klicka på Avbryt för att återgå | 65.15 | 88.79 | 5.39 | 5.44 | I demonstrationen lämnar vi uppgiften oförändrad.
+- steg1 | Anpassa formuleringen | 38.5 | 36.5 | 31 | 34 | Redigera uppgiftens innehåll för ditt material.
+- steg2 | Anpassa figuren | 65.3 | 41.5 | 23.5 | 47 | Här finns bildval, förhandsvisning och bildstorlek.
+- steg3 | Klicka på Avbryt för att återgå | 65.08 | 87.59 | 5.46 | 5.56 | I demonstrationen lämnar vi uppgiften oförändrad.
 > 15 sekunder. Detta är redigeringsdialogen, inte dokumentets layoutvy. Vi avbryter i demonstrationen, så ingen uppgift i banken ändras.
 
 ---
@@ -961,7 +1078,7 @@ maxzoom: 1.65
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Klicka på Dela | 89.74 | 29.5 | 4.42 | 5.0 | Knappen vid dokumentet öppnar kollegorna på din skola.
+- steg1 | Klicka på Dela | 92.59 | 30.82 | 4.44 | 5 | Knappen vid dokumentet öppnar kollegorna på din skola.
 > 5 sekunder. Markera knappen och låt publiken hitta den i hela sidvyn. Nästa scen visar resultatet av klicket.
 
 ---
@@ -980,8 +1097,8 @@ beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
 - steg1 | Välj en kollega | 50 | 45 | 36 | 20 | Kollegor på samma skola listas här.
-- steg2 | Se vilka som redan har tillgång | 50 | 71 | 36 | 25 | Dokumentet kan ha flera medarbetare.
-- steg3 | Stäng dialogen med krysset | 66.25 | 16.03 | 3.12 | 5.56 | Vi återgår till arbetsytan innan vi öppnar sparat material.
+- steg2 | Se vilka som redan har tillgång | 50 | 69 | 36 | 25 | Dokumentet kan ha flera medarbetare.
+- steg3 | Stäng dialogen med krysset | 66.25 | 15.97 | 3.13 | 5.56 | Vi återgår till arbetsytan innan vi öppnar sparat material.
 > 15 sekunder. Delningsvyn kräver godkända lärarkonton. I exemplet är Alex och Sara fiktiva användare. Inga verkliga inbjudningar skickas. Visa precis var man ser redan tillagda kollegor.
 
 ---
@@ -999,7 +1116,7 @@ maxzoom: 1.65
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Klicka på Mina prov och övningsblad | 74.22 | 5.06 | 13.96 | 6.0 | Knappen öppnar biblioteket med egna och delade dokument.
+- steg1 | Klicka på Mina prov och övningsblad | 74 | 5.06 | 14.07 | 6 | Knappen öppnar biblioteket med egna och delade dokument.
 > 5 sekunder. Markera knappen och låt publiken hitta den i hela sidvyn. Nästa scen visar resultatet av klicket.
 
 ---
@@ -1017,7 +1134,7 @@ maxzoom: 1.65
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Öppna eget eller delat material | 50 | 48 | 59 | 34 | Dokumentraderna visar kurs och information om delning.
+- steg1 | Öppna eget eller delat material | 50 | 62 | 59 | 34 | Dokumentraderna visar kurs och information om delning.
 > 15 sekunder. Visa att materialet finns kvar att arbeta vidare med och att även kollegors delade dokument går att hitta här.
 
 ---

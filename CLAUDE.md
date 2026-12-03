@@ -24,7 +24,7 @@ Läs `docs/MANUS.md` och `docs/MALLAR.md`. Använd skillen `planera`. Kör `npm 
 - En idé per bild. Rubriker under 70 tecken, punkter under 90.
 - Variera mallarna. Ta med en interaktiv bild (`[omröstning]`, `[reflektion]` eller `[fråga]`) ungefär var åttonde bild.
 - Hitta aldrig på statistik, citat, årtal eller källor. Saknas underlag: skriv förslag i talaranteckningar i stället.
-- Bilder ligger i `bilder/<presentation>/`. Saknas bild: skriv `> Bildförslag: …` i anteckningen.
+- Bilder ligger i `bilder/<presentation>/`. Lägg in PNG, kör `python scripts/till-webp.py` och behåll PNG-filen: egna kopior i webbläsaren kan peka på den. Saknas bild: skriv `> Bildförslag: …` i anteckningen.
 
 ## Göra om en PowerPoint
 

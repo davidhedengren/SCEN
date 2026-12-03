@@ -59,7 +59,7 @@ mörkning: 0 0 42 100 0.55
 ---
 
 [bildregi]
-bild: bilder/ai-agenter-miljoer/sensorvy-korsning.png
+bild: bilder/ai-agenter-miljoer/sensorvy-korsning.webp
 alt: Regnig stadskorsning på natten, täckt av blå mätpunkter. Fotgängare, bilar och en cyklist har var sin genomskinlig ruta runt sig.
 bildläge: spotlight
 fokuspunkt: 50 60

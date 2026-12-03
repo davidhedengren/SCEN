@@ -8,7 +8,7 @@ tema: djup
 etikett: KUNSKAPSGYMMET
 rubrik: Välj kurs och börja träna
 text:
-bild: bilder/verktygspresentation/vandring/kg-bas-start.png
+bild: bilder/verktygspresentation/vandring/kg-bas-start.webp
 alt: Hela webbläsarvyn: Välj kurs och börja träna.
 bildläge: vandring
 återställ: nej
@@ -26,7 +26,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Välj Fysik nivå 1
 text:
-bild: bilder/verktygspresentation/vandring/kg-bas-kursval.png
+bild: bilder/verktygspresentation/vandring/kg-bas-kursval.webp
 alt: Hela webbläsarvyn: Välj Fysik nivå 1.
 bildläge: vandring
 återställ: nej
@@ -44,7 +44,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Öppna ett kapitel
 text:
-bild: bilder/verktygspresentation/vandring/kg-bas-kapitel.png
+bild: bilder/verktygspresentation/vandring/kg-bas-kapitel.webp
 alt: Hela webbläsarvyn: Öppna ett kapitel.
 bildläge: vandring
 återställ: nej
@@ -62,7 +62,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Välj området du vill träna på
 text:
-bild: bilder/verktygspresentation/vandring/kg-bas-omrade.png
+bild: bilder/verktygspresentation/vandring/kg-bas-omrade.webp
 alt: Hela webbläsarvyn: Välj området du vill träna på.
 bildläge: vandring
 återställ: nej
@@ -80,7 +80,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Uppgiften öppnas direkt
 text:
-bild: bilder/verktygspresentation/vandring/kg-st-uppgift.png
+bild: bilder/verktygspresentation/vandring/kg-st-uppgift.webp
 alt: Hela webbläsarvyn: Uppgiften öppnas direkt.
 bildläge: vandring
 återställ: nej
@@ -98,7 +98,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Ta stöd när du behöver komma vidare
 text:
-bild: bilder/verktygspresentation/vandring/kg-st-ledtrad-knapp.png
+bild: bilder/verktygspresentation/vandring/kg-st-ledtrad-knapp.webp
 alt: Hela webbläsarvyn: Ta stöd när du behöver komma vidare.
 bildläge: vandring
 återställ: nej
@@ -116,7 +116,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: En ledtråd som pekar ut det viktiga
 text:
-bild: bilder/verktygspresentation/vandring/kg-st-ledtrad.png
+bild: bilder/verktygspresentation/vandring/kg-st-ledtrad.webp
 alt: Hela webbläsarvyn: En ledtråd som pekar ut det viktiga.
 bildläge: vandring
 återställ: nej
@@ -136,7 +136,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Kontrollera hastigheten och få återkoppling
 text:
-bild: bilder/verktygspresentation/vandring/kg-st-svara-xp.png
+bild: bilder/verktygspresentation/vandring/kg-st-svara-xp.webp
 alt: Hela webbläsarvyn: Kontrollera hastigheten och få återkoppling.
 bildläge: vandring
 återställ: nej
@@ -156,7 +156,7 @@ filmsteg: spela
 etikett: KUNSKAPSGYMMET
 rubrik: Stanna vid återkopplingen
 text:
-bild: bilder/verktygspresentation/vandring/kg-st-ratt.png
+bild: bilder/verktygspresentation/vandring/kg-st-ratt.webp
 alt: Hela webbläsarvyn: Stanna vid återkopplingen.
 bildläge: vandring
 återställ: nej
@@ -176,7 +176,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Jämför med hela lösningen
 text:
-bild: bilder/verktygspresentation/vandring/kg-st-losning.png
+bild: bilder/verktygspresentation/vandring/kg-st-losning.webp
 alt: Hela webbläsarvyn: Jämför med hela lösningen.
 bildläge: vandring
 återställ: nej
@@ -194,7 +194,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Lämna uppgiften och gå till kursen
 text:
-bild: bilder/verktygspresentation/vandring/kg-st-avsluta.png
+bild: bilder/verktygspresentation/vandring/kg-st-avsluta.webp
 alt: Hela webbläsarvyn: Lämna uppgiften och gå till kursen.
 bildläge: vandring
 återställ: nej
@@ -223,7 +223,7 @@ steg: nej
 etikett: KUNSKAPSGYMMET
 rubrik: Hitta genomgångarna i Rörelse
 text:
-bild: bilder/verktygspresentation/vandring/kg-st-genomgang-knapp.png
+bild: bilder/verktygspresentation/vandring/kg-st-genomgang-knapp.webp
 alt: Hela webbläsarvyn: Hitta genomgångarna i Rörelse.
 bildläge: vandring
 återställ: nej
@@ -241,7 +241,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Välj genomgången om s–t-diagram
 text:
-bild: bilder/verktygspresentation/vandring/kg-st-bladdra.png
+bild: bilder/verktygspresentation/vandring/kg-st-bladdra.webp
 alt: Hela webbläsarvyn: Välj genomgången om s–t-diagram.
 bildläge: vandring
 återställ: nej
@@ -259,7 +259,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Repetera metoden i en genomgång
 text:
-bild: bilder/verktygspresentation/vandring/kg-st-genomgang.png
+bild: bilder/verktygspresentation/vandring/kg-st-genomgang.webp
 alt: Hela webbläsarvyn: Repetera metoden i en genomgång.
 bildläge: vandring
 återställ: nej
@@ -278,7 +278,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Ett löst exempel att följa
 text:
-bild: bilder/verktygspresentation/vandring/kg-st-genomgang-losning.png
+bild: bilder/verktygspresentation/vandring/kg-st-genomgang-losning.webp
 alt: Hela webbläsarvyn: Ett löst exempel att följa.
 bildläge: vandring
 återställ: nej
@@ -298,7 +298,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Tillbaka till kursens översikt
 text:
-bild: bilder/verktygspresentation/vandring/kg-bas-stang-genomgang.png
+bild: bilder/verktygspresentation/vandring/kg-bas-stang-genomgang.webp
 alt: Hela webbläsarvyn: Tillbaka till kursens översikt.
 bildläge: vandring
 återställ: nej
@@ -316,7 +316,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Öppna den personliga tränaren
 text:
-bild: bilder/verktygspresentation/vandring/kg-bas-tranare-knapp.png
+bild: bilder/verktygspresentation/vandring/kg-bas-tranare-knapp.webp
 alt: Hela webbläsarvyn: Öppna den personliga tränaren.
 bildläge: vandring
 återställ: nej
@@ -334,7 +334,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Din personliga tränare föreslår ett pass
 text:
-bild: bilder/verktygspresentation/vandring/kg-kurs.png
+bild: bilder/verktygspresentation/vandring/kg-kurs.webp
 alt: Hela webbläsarvyn: Din personliga tränare föreslår ett pass.
 bildläge: vandring
 återställ: nej
@@ -354,7 +354,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Välj träning efter behov
 text:
-bild: bilder/verktygspresentation/vandring/kg-tranare-val.png
+bild: bilder/verktygspresentation/vandring/kg-tranare-val.webp
 alt: Hela webbläsarvyn: Välj träning efter behov.
 bildläge: vandring
 återställ: nej
@@ -373,7 +373,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Från tränaren till uppdragsboken
 text:
-bild: bilder/verktygspresentation/vandring/kg-tranare-bok.png
+bild: bilder/verktygspresentation/vandring/kg-tranare-bok.webp
 alt: Hela webbläsarvyn: Från tränaren till uppdragsboken.
 bildläge: vandring
 återställ: nej
@@ -391,7 +391,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Titta i uppdragsboken
 text:
-bild: bilder/verktygspresentation/vandring/kg-uppdragsbok.png
+bild: bilder/verktygspresentation/vandring/kg-uppdragsbok.webp
 alt: Hela webbläsarvyn: Titta i uppdragsboken.
 bildläge: vandring
 återställ: nej
@@ -410,7 +410,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Öppna Min utveckling
 text:
-bild: bilder/verktygspresentation/vandring/kg-utveckling-knapp.png
+bild: bilder/verktygspresentation/vandring/kg-utveckling-knapp.webp
 alt: Hela webbläsarvyn: Öppna Min utveckling.
 bildläge: vandring
 återställ: nej
@@ -428,7 +428,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Se hur långt du har kommit
 text:
-bild: bilder/verktygspresentation/vandring/kg-utveckling.png
+bild: bilder/verktygspresentation/vandring/kg-utveckling.webp
 alt: Hela webbläsarvyn: Se hur långt du har kommit.
 bildläge: vandring
 återställ: nej
@@ -448,7 +448,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Hitta topplistan i sidhuvudet
 text:
-bild: bilder/verktygspresentation/vandring/kg-st-till-topplista.png
+bild: bilder/verktygspresentation/vandring/kg-st-till-topplista.webp
 alt: Hela webbläsarvyn: Hitta topplistan i sidhuvudet.
 bildläge: vandring
 återställ: nej
@@ -466,7 +466,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Öppna topplistan
 text:
-bild: bilder/verktygspresentation/vandring/kg-topplista.png
+bild: bilder/verktygspresentation/vandring/kg-topplista.webp
 alt: Hela webbläsarvyn: Öppna topplistan.
 bildläge: vandring
 återställ: nej
@@ -487,7 +487,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Växla till Klasser
 text:
-bild: bilder/verktygspresentation/vandring/kg-klasstopp.png
+bild: bilder/verktygspresentation/vandring/kg-klasstopp.webp
 alt: Hela webbläsarvyn: Växla till Klasser.
 bildläge: vandring
 återställ: nej
@@ -506,7 +506,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Välj en matematikkurs
 text:
-bild: bilder/verktygspresentation/vandring/kg-matte-val.png
+bild: bilder/verktygspresentation/vandring/kg-matte-val.webp
 alt: Hela webbläsarvyn: Välj en matematikkurs.
 bildläge: vandring
 återställ: nej
@@ -524,7 +524,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Starta ett matematikpass
 text:
-bild: bilder/verktygspresentation/vandring/kg-matte-kurs.png
+bild: bilder/verktygspresentation/vandring/kg-matte-kurs.webp
 alt: Hela webbläsarvyn: Starta ett matematikpass.
 bildläge: vandring
 återställ: nej
@@ -542,7 +542,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Öppna miniräknaren vid uppgiften
 text:
-bild: bilder/verktygspresentation/vandring/kg-hjalpmedel.png
+bild: bilder/verktygspresentation/vandring/kg-hjalpmedel.webp
 alt: Hela webbläsarvyn: Öppna miniräknaren vid uppgiften.
 bildläge: vandring
 återställ: nej
@@ -560,7 +560,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Räkna med uppgiften kvar på sidan
 text:
-bild: bilder/verktygspresentation/vandring/kg-miniraknare.png
+bild: bilder/verktygspresentation/vandring/kg-miniraknare.webp
 alt: Hela webbläsarvyn: Räkna med uppgiften kvar på sidan.
 bildläge: vandring
 återställ: nej
@@ -579,7 +579,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Hitta kursens formelblad
 text:
-bild: bilder/verktygspresentation/vandring/kg-formel-knapp.png
+bild: bilder/verktygspresentation/vandring/kg-formel-knapp.webp
 alt: Hela webbläsarvyn: Hitta kursens formelblad.
 bildläge: vandring
 återställ: nej
@@ -597,7 +597,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Ha formlerna bredvid uppgiften
 text:
-bild: bilder/verktygspresentation/vandring/kg-formelblad.png
+bild: bilder/verktygspresentation/vandring/kg-formelblad.webp
 alt: Hela webbläsarvyn: Ha formlerna bredvid uppgiften.
 bildläge: vandring
 återställ: nej
@@ -616,7 +616,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Få feedback på en egen lösning
 text:
-bild: bilder/verktygspresentation/vandring/kg-ai-knapp.png
+bild: bilder/verktygspresentation/vandring/kg-ai-knapp.webp
 alt: Hela webbläsarvyn: Få feedback på en egen lösning.
 bildläge: vandring
 återställ: nej
@@ -634,7 +634,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Fotografera uppgiften och lösningen
 text:
-bild: bilder/verktygspresentation/vandring/kg-ai.png
+bild: bilder/verktygspresentation/vandring/kg-ai.webp
 alt: Hela webbläsarvyn: Fotografera uppgiften och lösningen.
 bildläge: vandring
 återställ: nej
@@ -664,7 +664,7 @@ steg: nej
 etikett: KUNSKAPSGYMMET
 rubrik: Väg 1: Har du fått en kod?
 text:
-bild: bilder/verktygspresentation/vandring/kg-koppla-start.png
+bild: bilder/verktygspresentation/vandring/kg-koppla-start.webp
 alt: Hela webbläsarvyn: Väg 1: Har du fått en kod?.
 bildläge: vandring
 återställ: nej
@@ -682,7 +682,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Skriv koden
 text:
-bild: bilder/verktygspresentation/vandring/kg-koppla-kod.png
+bild: bilder/verktygspresentation/vandring/kg-koppla-kod.webp
 alt: Hela webbläsarvyn: Skriv koden.
 bildläge: vandring
 återställ: nej
@@ -701,7 +701,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Nu är du med i gruppen
 text:
-bild: bilder/verktygspresentation/vandring/kg-koppla-klar.png
+bild: bilder/verktygspresentation/vandring/kg-koppla-klar.webp
 alt: Hela webbläsarvyn: Nu är du med i gruppen.
 bildläge: vandring
 återställ: nej
@@ -720,7 +720,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Väg 2: Hitta din lärare utan kod
 text:
-bild: bilder/verktygspresentation/vandring/kg-koppla-meny.png
+bild: bilder/verktygspresentation/vandring/kg-koppla-meny.webp
 alt: Hela webbläsarvyn: Väg 2: Hitta din lärare utan kod.
 bildläge: vandring
 återställ: nej
@@ -738,7 +738,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Välj skola
 text:
-bild: bilder/verktygspresentation/vandring/kg-koppla-skola.png
+bild: bilder/verktygspresentation/vandring/kg-koppla-skola.webp
 alt: Hela webbläsarvyn: Välj skola.
 bildläge: vandring
 återställ: nej
@@ -756,7 +756,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Välj lärarens grupp
 text:
-bild: bilder/verktygspresentation/vandring/kg-koppla-larare.png
+bild: bilder/verktygspresentation/vandring/kg-koppla-larare.webp
 alt: Hela webbläsarvyn: Välj lärarens grupp.
 bildläge: vandring
 återställ: nej
@@ -775,7 +775,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Väg 3: Välj klass
 text:
-bild: bilder/verktygspresentation/vandring/kg-koppla-klass.png
+bild: bilder/verktygspresentation/vandring/kg-koppla-klass.webp
 alt: Hela webbläsarvyn: Väg 3: Välj klass.
 bildläge: vandring
 återställ: nej
@@ -794,7 +794,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Se vilka lärare som följer dig
 text:
-bild: bilder/verktygspresentation/vandring/kg-koppla-grupper.png
+bild: bilder/verktygspresentation/vandring/kg-koppla-grupper.webp
 alt: Hela webbläsarvyn: Se vilka lärare som följer dig.
 bildläge: vandring
 återställ: nej
@@ -813,7 +813,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Din lärares pass finns på startsidan
 text:
-bild: bilder/verktygspresentation/vandring/kg-bas-tilldelat.png
+bild: bilder/verktygspresentation/vandring/kg-bas-tilldelat.webp
 alt: Hela webbläsarvyn: Din lärares pass finns på startsidan.
 bildläge: vandring
 återställ: nej
@@ -832,7 +832,7 @@ rubrikrörelse: ingen
 etikett: KUNSKAPSGYMMET
 rubrik: Gör träningspasset
 text:
-bild: bilder/verktygspresentation/vandring/kg-pass-uppgift.png
+bild: bilder/verktygspresentation/vandring/kg-pass-uppgift.webp
 alt: Hela webbläsarvyn: Gör träningspasset.
 bildläge: vandring
 återställ: nej

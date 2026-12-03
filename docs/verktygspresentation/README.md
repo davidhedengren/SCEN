@@ -9,8 +9,8 @@ Tidigare var de en gemensam presentation. Den finns kvar i Git (`1bc7e7d`). Pres
 
 ## Visa eller redigera
 
-- Elev: [fristående HTML](../../dist/kunskapsgymmet-elev.html) (cirka 29 MiB) och [manus](../../presentationer/kunskapsgymmet-elev.md).
-- Lärare: [fristående HTML](../../dist/kunskapsgymmet-larare.html) (cirka 30 MiB) och [manus](../../presentationer/kunskapsgymmet-larare.md).
+- Elev: [fristående HTML](../../dist/kunskapsgymmet-elev.html) (cirka 17 MiB) och [manus](../../presentationer/kunskapsgymmet-elev.md).
+- Lärare: [fristående HTML](../../dist/kunskapsgymmet-larare.html) (cirka 17 MiB) och [manus](../../presentationer/kunskapsgymmet-larare.md).
 - I SCEN-biblioteket: **Kollegial utveckling**.
 - Både den vanliga webbappen och den inbakade appen `scen.html` är uppdaterade.
 
@@ -96,7 +96,7 @@ node scripts/verktygspresentation/capture-ul.mjs ../Uppgiftslabbet
 node scripts/verktygspresentation/granska.mjs kunskapsgymmet-elev <mapp för granskningsbilder>
 ```
 
-Lägg till `elev`, `koppla`, `larare`, `grupp` eller `matte` för att bara ta om en del. De nya måtten hamnar i `regions.json` och förs in i manuset. `package.py` läser cachemappen ur miljövariabeln `SCEN_CACHE`; använd `PYTHONUTF8=1` på Windows.
+Kör sedan `python scripts/till-webp.py`, som gör om de ändrade PNG-bilderna till förlustfri WebP. Lägg till `elev`, `koppla`, `larare`, `grupp` eller `matte` för att bara ta om en del. De nya måtten hamnar i `regions.json` och förs in i manuset. `package.py` läser cachemappen ur miljövariabeln `SCEN_CACHE`; använd `PYTHONUTF8=1` på Windows.
 
 De äldre Python-skripten behövs inte längre. De kräver Python Playwright, Chromium-wrappern `/workspace/.onboarding/bin/chromium-cloud`, systemets FFmpeg samt lokala HTTP-servrar: SCEN på 5173, Uppgiftslabbet på 8082 och Kunskapsgymmet på 8083. I denna miljö används systemets FFmpeg även av Playwright:
 

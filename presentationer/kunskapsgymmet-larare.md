@@ -20,7 +20,7 @@ steg: nej
 etikett: LÄRARE
 rubrik: Välj Lärare första gången
 text:
-bild: bilder/verktygspresentation/vandring/kg-lar-rollval.png
+bild: bilder/verktygspresentation/vandring/kg-lar-rollval.webp
 alt: Hela webbläsarvyn: Välj Lärare första gången.
 bildläge: vandring
 återställ: nej
@@ -38,7 +38,7 @@ rubrikrörelse: ingen
 etikett: LÄRARE
 rubrik: Fyll i namn och skola
 text:
-bild: bilder/verktygspresentation/vandring/kg-lar-profil.png
+bild: bilder/verktygspresentation/vandring/kg-lar-profil.webp
 alt: Hela webbläsarvyn: Fyll i namn och skola.
 bildläge: vandring
 återställ: nej
@@ -57,7 +57,7 @@ rubrikrörelse: ingen
 etikett: LÄRARE
 rubrik: Skapa din första grupp
 text:
-bild: bilder/verktygspresentation/vandring/kg-lar-tom.png
+bild: bilder/verktygspresentation/vandring/kg-lar-tom.webp
 alt: Hela webbläsarvyn: Skapa din första grupp.
 bildläge: vandring
 återställ: nej
@@ -75,7 +75,7 @@ rubrikrörelse: ingen
 etikett: LÄRARE
 rubrik: Ge gruppen namn och kurs
 text:
-bild: bilder/verktygspresentation/vandring/kg-lar-nygrupp.png
+bild: bilder/verktygspresentation/vandring/kg-lar-nygrupp.webp
 alt: Hela webbläsarvyn: Ge gruppen namn och kurs.
 bildläge: vandring
 återställ: nej
@@ -94,7 +94,7 @@ rubrikrörelse: ingen
 etikett: LÄRARE
 rubrik: Bjud in eleverna
 text:
-bild: bilder/verktygspresentation/vandring/kg-lar-kod.png
+bild: bilder/verktygspresentation/vandring/kg-lar-kod.webp
 alt: Hela webbläsarvyn: Bjud in eleverna.
 bildläge: vandring
 återställ: nej
@@ -113,7 +113,7 @@ rubrikrörelse: ingen
 etikett: LÄRARE
 rubrik: Välj elever från en klass
 text:
-bild: bilder/verktygspresentation/vandring/kg-lar-elevval.png
+bild: bilder/verktygspresentation/vandring/kg-lar-elevval.webp
 alt: Hela webbläsarvyn: Välj elever från en klass.
 bildläge: vandring
 återställ: nej
@@ -132,7 +132,7 @@ rubrikrörelse: ingen
 etikett: LÄRARE
 rubrik: Spara elevvalet
 text:
-bild: bilder/verktygspresentation/vandring/kg-lar-elevval-spara.png
+bild: bilder/verktygspresentation/vandring/kg-lar-elevval-spara.webp
 alt: Hela webbläsarvyn: Spara elevvalet.
 bildläge: vandring
 återställ: nej
@@ -150,7 +150,7 @@ rubrikrörelse: ingen
 etikett: LÄRARE
 rubrik: Byt mellan undervisning och egen träning
 text:
-bild: bilder/verktygspresentation/vandring/kg-min-undervisning.png
+bild: bilder/verktygspresentation/vandring/kg-min-undervisning.webp
 alt: Hela webbläsarvyn: Byt mellan undervisning och egen träning.
 bildläge: vandring
 återställ: nej
@@ -168,7 +168,7 @@ rubrikrörelse: ingen
 etikett: LÄRARE
 rubrik: Dina grupper i Min undervisning
 text:
-bild: bilder/verktygspresentation/vandring/kg-larare.png
+bild: bilder/verktygspresentation/vandring/kg-larare.webp
 alt: Hela webbläsarvyn: Dina grupper i Min undervisning.
 bildläge: vandring
 återställ: nej
@@ -186,7 +186,7 @@ rubrikrörelse: ingen
 etikett: LÄRARE
 rubrik: Bestäm vem som hittar gruppen
 text:
-bild: bilder/verktygspresentation/vandring/kg-lar-installningar.png
+bild: bilder/verktygspresentation/vandring/kg-lar-installningar.webp
 alt: Hela webbläsarvyn: Bestäm vem som hittar gruppen.
 bildläge: vandring
 återställ: nej
@@ -206,7 +206,7 @@ rubrikrörelse: ingen
 etikett: LÄRARE
 rubrik: Skapa ett träningspass till gruppen
 text:
-bild: bilder/verktygspresentation/vandring/kg-grupp.png
+bild: bilder/verktygspresentation/vandring/kg-grupp.webp
 alt: Hela webbläsarvyn: Skapa ett träningspass till gruppen.
 bildläge: vandring
 återställ: nej
@@ -224,7 +224,7 @@ rubrikrörelse: ingen
 etikett: LÄRARE
 rubrik: Ge passet ett tydligt namn
 text:
-bild: bilder/verktygspresentation/vandring/kg-skapa.png
+bild: bilder/verktygspresentation/vandring/kg-skapa.webp
 alt: Hela webbläsarvyn: Ge passet ett tydligt namn.
 bildläge: vandring
 återställ: nej
@@ -243,7 +243,7 @@ rubrikrörelse: ingen
 etikett: LÄRARE
 rubrik: Öppna elevvalet
 text:
-bild: bilder/verktygspresentation/vandring/kg-elevval-knapp.png
+bild: bilder/verktygspresentation/vandring/kg-elevval-knapp.webp
 alt: Hela webbläsarvyn: Öppna elevvalet.
 bildläge: vandring
 återställ: nej
@@ -261,7 +261,7 @@ rubrikrörelse: ingen
 etikett: LÄRARE
 rubrik: Ge en elev ett eget träningspass
 text:
-bild: bilder/verktygspresentation/vandring/kg-elevval-en.png
+bild: bilder/verktygspresentation/vandring/kg-elevval-en.webp
 alt: Hela webbläsarvyn: Ge en elev ett eget träningspass.
 bildläge: vandring
 återställ: nej
@@ -281,7 +281,7 @@ rubrikrörelse: ingen
 etikett: LÄRARE
 rubrik: Välj flera elever – eller hela gruppen
 text:
-bild: bilder/verktygspresentation/vandring/kg-elevval-flera.png
+bild: bilder/verktygspresentation/vandring/kg-elevval-flera.webp
 alt: Hela webbläsarvyn: Välj flera elever – eller hela gruppen.
 bildläge: vandring
 återställ: nej
@@ -300,7 +300,7 @@ rubrikrörelse: ingen
 etikett: LÄRARE
 rubrik: Kontrollera vilka som får passet
 text:
-bild: bilder/verktygspresentation/vandring/kg-elevval-hela.png
+bild: bilder/verktygspresentation/vandring/kg-elevval-hela.webp
 alt: Hela webbläsarvyn: Kontrollera vilka som får passet.
 bildläge: vandring
 återställ: nej
@@ -318,7 +318,7 @@ rubrikrörelse: ingen
 etikett: LÄRARE
 rubrik: Välj hur mycket eleverna ska träna
 text:
-bild: bilder/verktygspresentation/vandring/kg-omfattning.png
+bild: bilder/verktygspresentation/vandring/kg-omfattning.webp
 alt: Hela webbläsarvyn: Välj hur mycket eleverna ska träna.
 bildläge: vandring
 återställ: nej
@@ -337,7 +337,7 @@ rubrikrörelse: ingen
 etikett: LÄRARE
 rubrik: Välj vad eleverna ska träna på
 text:
-bild: bilder/verktygspresentation/vandring/kg-innehall.png
+bild: bilder/verktygspresentation/vandring/kg-innehall.webp
 alt: Hela webbläsarvyn: Välj vad eleverna ska träna på.
 bildläge: vandring
 återställ: nej
@@ -355,7 +355,7 @@ rubrikrörelse: ingen
 etikett: LÄRARE
 rubrik: Skapa det färdiga passet
 text:
-bild: bilder/verktygspresentation/vandring/kg-skapa-knapp.png
+bild: bilder/verktygspresentation/vandring/kg-skapa-knapp.webp
 alt: Hela webbläsarvyn: Skapa det färdiga passet.
 bildläge: vandring
 återställ: nej
@@ -373,7 +373,7 @@ rubrikrörelse: ingen
 etikett: LÄRARE
 rubrik: Ge eleverna vägen till passet
 text:
-bild: bilder/verktygspresentation/vandring/kg-dela-pass.png
+bild: bilder/verktygspresentation/vandring/kg-dela-pass.webp
 alt: Hela webbläsarvyn: Ge eleverna vägen till passet.
 bildläge: vandring
 återställ: nej
@@ -392,7 +392,7 @@ rubrikrörelse: ingen
 etikett: UPPFÖLJNING
 rubrik: Öppna passets resultat
 text:
-bild: bilder/verktygspresentation/vandring/kg-resultat-knapp.png
+bild: bilder/verktygspresentation/vandring/kg-resultat-knapp.webp
 alt: Hela webbläsarvyn: Öppna passets resultat.
 bildläge: vandring
 återställ: nej
@@ -410,7 +410,7 @@ rubrikrörelse: ingen
 etikett: UPPFÖLJNING
 rubrik: Följ upp träningspasset
 text:
-bild: bilder/verktygspresentation/vandring/kg-passstatistik.png
+bild: bilder/verktygspresentation/vandring/kg-passstatistik.webp
 alt: Hela webbläsarvyn: Följ upp träningspasset.
 bildläge: vandring
 återställ: nej
@@ -429,7 +429,7 @@ rubrikrörelse: ingen
 etikett: UPPFÖLJNING
 rubrik: Hitta resultaten per elev
 text:
-bild: bilder/verktygspresentation/vandring/kg-elever-knapp.png
+bild: bilder/verktygspresentation/vandring/kg-elever-knapp.webp
 alt: Hela webbläsarvyn: Hitta resultaten per elev.
 bildläge: vandring
 återställ: nej
@@ -447,7 +447,7 @@ rubrikrörelse: ingen
 etikett: UPPFÖLJNING
 rubrik: Se hur det går för enskilda elever
 text:
-bild: bilder/verktygspresentation/vandring/kg-elevstatistik.png
+bild: bilder/verktygspresentation/vandring/kg-elevstatistik.webp
 alt: Hela webbläsarvyn: Se hur det går för enskilda elever.
 bildläge: vandring
 återställ: nej
@@ -465,7 +465,7 @@ rubrikrörelse: ingen
 etikett: UPPFÖLJNING
 rubrik: Tillbaka till undervisningsgrupperna
 text:
-bild: bilder/verktygspresentation/vandring/kg-till-grupper.png
+bild: bilder/verktygspresentation/vandring/kg-till-grupper.webp
 alt: Hela webbläsarvyn: Tillbaka till undervisningsgrupperna.
 bildläge: vandring
 återställ: nej
@@ -483,7 +483,7 @@ rubrikrörelse: ingen
 etikett: UPPFÖLJNING
 rubrik: Öppna samma undervisningsgrupp igen
 text:
-bild: bilder/verktygspresentation/vandring/kg-larare.png
+bild: bilder/verktygspresentation/vandring/kg-larare.webp
 alt: Hela webbläsarvyn: Öppna samma undervisningsgrupp igen.
 bildläge: vandring
 återställ: nej
@@ -501,7 +501,7 @@ rubrikrörelse: ingen
 etikett: UPPFÖLJNING
 rubrik: Öppna Just nu
 text:
-bild: bilder/verktygspresentation/vandring/kg-justnu-knapp.png
+bild: bilder/verktygspresentation/vandring/kg-justnu-knapp.webp
 alt: Hela webbläsarvyn: Öppna Just nu.
 bildläge: vandring
 återställ: nej
@@ -519,7 +519,7 @@ rubrikrörelse: ingen
 etikett: UPPFÖLJNING
 rubrik: Se vilka som tränar just nu
 text:
-bild: bilder/verktygspresentation/vandring/kg-justnu.png
+bild: bilder/verktygspresentation/vandring/kg-justnu.webp
 alt: Hela webbläsarvyn: Se vilka som tränar just nu.
 bildläge: vandring
 återställ: nej
@@ -538,7 +538,7 @@ rubrikrörelse: ingen
 etikett: UPPFÖLJNING
 rubrik: Öppna gruppens elevlista
 text:
-bild: bilder/verktygspresentation/vandring/kg-elever-flik.png
+bild: bilder/verktygspresentation/vandring/kg-elever-flik.webp
 alt: Hela webbläsarvyn: Öppna gruppens elevlista.
 bildläge: vandring
 återställ: nej
@@ -556,7 +556,7 @@ rubrikrörelse: ingen
 etikett: UPPFÖLJNING
 rubrik: Öppna en enskild elev
 text:
-bild: bilder/verktygspresentation/vandring/kg-valj-elev.png
+bild: bilder/verktygspresentation/vandring/kg-valj-elev.webp
 alt: Hela webbläsarvyn: Öppna en enskild elev.
 bildläge: vandring
 återställ: nej
@@ -574,7 +574,7 @@ rubrikrörelse: ingen
 etikett: UPPFÖLJNING
 rubrik: Se vad just den här eleven behöver
 text:
-bild: bilder/verktygspresentation/vandring/kg-individ.png
+bild: bilder/verktygspresentation/vandring/kg-individ.webp
 alt: Hela webbläsarvyn: Se vad just den här eleven behöver.
 bildläge: vandring
 återställ: nej
@@ -595,7 +595,7 @@ rubrikrörelse: ingen
 etikett: UPPFÖLJNING
 rubrik: Jämför elevens samtliga tränade områden
 text:
-bild: bilder/verktygspresentation/vandring/kg-individ-alla.png
+bild: bilder/verktygspresentation/vandring/kg-individ-alla.webp
 alt: Hela webbläsarvyn: Jämför elevens samtliga tränade områden.
 bildläge: vandring
 återställ: nej
@@ -614,7 +614,7 @@ rubrikrörelse: ingen
 etikett: UPPFÖLJNING
 rubrik: Tillbaka till elevens grupp
 text:
-bild: bilder/verktygspresentation/vandring/kg-individ-tillbaka.png
+bild: bilder/verktygspresentation/vandring/kg-individ-tillbaka.webp
 alt: Hela webbläsarvyn: Tillbaka till elevens grupp.
 bildläge: vandring
 återställ: nej
@@ -632,7 +632,7 @@ rubrikrörelse: ingen
 etikett: UPPFÖLJNING
 rubrik: Byt till gruppens områdesstatistik
 text:
-bild: bilder/verktygspresentation/vandring/kg-omraden-fran-elev.png
+bild: bilder/verktygspresentation/vandring/kg-omraden-fran-elev.webp
 alt: Hela webbläsarvyn: Byt till gruppens områdesstatistik.
 bildläge: vandring
 återställ: nej
@@ -650,7 +650,7 @@ rubrikrörelse: ingen
 etikett: UPPFÖLJNING
 rubrik: Välj nästa sak att arbeta med
 text:
-bild: bilder/verktygspresentation/vandring/kg-omradesstatistik.png
+bild: bilder/verktygspresentation/vandring/kg-omradesstatistik.webp
 alt: Hela webbläsarvyn: Välj nästa sak att arbeta med.
 bildläge: vandring
 återställ: nej
@@ -669,7 +669,7 @@ rubrikrörelse: ingen
 etikett: UPPFÖLJNING
 rubrik: Matematik: följ upp förmågorna
 text:
-bild: bilder/verktygspresentation/vandring/kg-formagor-grupp.png
+bild: bilder/verktygspresentation/vandring/kg-formagor-grupp.webp
 alt: Hela webbläsarvyn: Matematik: följ upp förmågorna.
 bildläge: vandring
 återställ: nej
@@ -687,7 +687,7 @@ rubrikrörelse: ingen
 etikett: UPPFÖLJNING
 rubrik: Öppna Förmågor per elev
 text:
-bild: bilder/verktygspresentation/vandring/kg-formagor-knapp.png
+bild: bilder/verktygspresentation/vandring/kg-formagor-knapp.webp
 alt: Hela webbläsarvyn: Öppna Förmågor per elev.
 bildläge: vandring
 återställ: nej
@@ -705,7 +705,7 @@ rubrikrörelse: ingen
 etikett: UPPFÖLJNING
 rubrik: Se hela gruppens förmågor
 text:
-bild: bilder/verktygspresentation/vandring/kg-formagor.png
+bild: bilder/verktygspresentation/vandring/kg-formagor.webp
 alt: Hela webbläsarvyn: Se hela gruppens förmågor.
 bildläge: vandring
 återställ: nej
@@ -723,7 +723,7 @@ rubrikrörelse: ingen
 etikett: UPPFÖLJNING
 rubrik: Jämför förmågorna per elev
 text:
-bild: bilder/verktygspresentation/vandring/kg-formagor-tabell.png
+bild: bilder/verktygspresentation/vandring/kg-formagor-tabell.webp
 alt: Hela webbläsarvyn: Jämför förmågorna per elev.
 bildläge: vandring
 återställ: nej
@@ -742,7 +742,7 @@ rubrikrörelse: ingen
 etikett: UPPFÖLJNING
 rubrik: Se en elevs förmågor
 text:
-bild: bilder/verktygspresentation/vandring/kg-formagor-elev.png
+bild: bilder/verktygspresentation/vandring/kg-formagor-elev.webp
 alt: Hela webbläsarvyn: Se en elevs förmågor.
 bildläge: vandring
 återställ: nej
@@ -779,7 +779,7 @@ steg: nej
 etikett: UPPGIFTSLABBET
 rubrik: Öppna uppgiftslabbet.se och välj kurs
 text:
-bild: bilder/verktygspresentation/vandring/ul-kurser.png
+bild: bilder/verktygspresentation/vandring/ul-kurser.webp
 alt: Hela webbläsarvyn: Öppna uppgiftslabbet.se och välj kurs.
 bildläge: vandring
 återställ: nej
@@ -797,7 +797,7 @@ rubrikrörelse: ingen
 etikett: UPPGIFTSLABBET
 rubrik: Välj uppgifter om arbete
 text:
-bild: bilder/verktygspresentation/vandring/ul-valj-omrade.png
+bild: bilder/verktygspresentation/vandring/ul-valj-omrade.webp
 alt: Hela webbläsarvyn: Välj uppgifter om arbete.
 bildläge: vandring
 återställ: nej
@@ -815,7 +815,7 @@ rubrikrörelse: ingen
 etikett: UPPGIFTSLABBET
 rubrik: Öppna Skapa övningsblad
 text:
-bild: bilder/verktygspresentation/vandring/ul-skapa-knapp.png
+bild: bilder/verktygspresentation/vandring/ul-skapa-knapp.webp
 alt: Hela webbläsarvyn: Öppna Skapa övningsblad.
 bildläge: vandring
 återställ: nej
@@ -833,7 +833,7 @@ rubrikrörelse: ingen
 etikett: UPPGIFTSLABBET
 rubrik: Välj vad bladet ska träna
 text:
-bild: bilder/verktygspresentation/vandring/ul-skapa-val.png
+bild: bilder/verktygspresentation/vandring/ul-skapa-val.webp
 alt: Hela webbläsarvyn: Välj vad bladet ska träna.
 bildläge: vandring
 återställ: nej
@@ -853,7 +853,7 @@ rubrikrörelse: ingen
 etikett: UPPGIFTSLABBET
 rubrik: I matematik kan du välja förmågor
 text:
-bild: bilder/verktygspresentation/vandring/ul-skapa-formagor.png
+bild: bilder/verktygspresentation/vandring/ul-skapa-formagor.webp
 alt: Hela webbläsarvyn: I matematik kan du välja förmågor.
 bildläge: vandring
 återställ: nej
@@ -871,7 +871,7 @@ rubrikrörelse: ingen
 etikett: UPPGIFTSLABBET
 rubrik: Anpassa urvalet vid behov
 text:
-bild: bilder/verktygspresentation/vandring/ul-skapa-anpassa.png
+bild: bilder/verktygspresentation/vandring/ul-skapa-anpassa.webp
 alt: Hela webbläsarvyn: Anpassa urvalet vid behov.
 bildläge: vandring
 återställ: nej
@@ -891,7 +891,7 @@ rubrikrörelse: ingen
 etikett: UPPGIFTSLABBET
 rubrik: Granska förslaget
 text:
-bild: bilder/verktygspresentation/vandring/ul-skapa-forslag.png
+bild: bilder/verktygspresentation/vandring/ul-skapa-forslag.webp
 alt: Hela webbläsarvyn: Granska förslaget.
 bildläge: vandring
 återställ: nej
@@ -912,7 +912,7 @@ rubrikrörelse: ingen
 etikett: UPPGIFTSLABBET
 rubrik: Bladet är klart att redigera
 text:
-bild: bilder/verktygspresentation/vandring/ul-skapa-blad.png
+bild: bilder/verktygspresentation/vandring/ul-skapa-blad.webp
 alt: Hela webbläsarvyn: Bladet är klart att redigera.
 bildläge: vandring
 återställ: nej
@@ -932,7 +932,7 @@ rubrikrörelse: ingen
 etikett: UPPGIFTSLABBET
 rubrik: Eller välj uppgifterna själv
 text:
-bild: bilder/verktygspresentation/vandring/ul-bank.png
+bild: bilder/verktygspresentation/vandring/ul-bank.webp
 alt: Hela webbläsarvyn: Eller välj uppgifterna själv.
 bildläge: vandring
 återställ: nej
@@ -952,7 +952,7 @@ rubrikrörelse: ingen
 etikett: UPPGIFTSLABBET
 rubrik: Dra fyra uppgifter till övningsbladet
 text:
-bild: bilder/verktygspresentation/vandring/ul-dra-fyra.png
+bild: bilder/verktygspresentation/vandring/ul-dra-fyra.webp
 alt: Hela webbläsarvyn: Dra fyra uppgifter till övningsbladet.
 bildläge: vandring
 återställ: nej
@@ -972,7 +972,7 @@ filmsteg: spela
 etikett: UPPGIFTSLABBET
 rubrik: Fyra uppgifter ligger i bladet
 text:
-bild: bilder/verktygspresentation/vandring/ul-fyra.png
+bild: bilder/verktygspresentation/vandring/ul-fyra.webp
 alt: Hela webbläsarvyn: Fyra uppgifter ligger i bladet.
 bildläge: vandring
 återställ: nej
@@ -990,7 +990,7 @@ rubrikrörelse: ingen
 etikett: UPPGIFTSLABBET
 rubrik: Klicka på Redigera för att förhandsvisa
 text:
-bild: bilder/verktygspresentation/vandring/ul-forhandsvisa.png
+bild: bilder/verktygspresentation/vandring/ul-forhandsvisa.webp
 alt: Hela webbläsarvyn: Klicka på Redigera för att förhandsvisa.
 bildläge: vandring
 återställ: nej
@@ -1010,7 +1010,7 @@ filmsteg: spela
 etikett: UPPGIFTSLABBET
 rubrik: Anpassa dokumentet i förhandsvisningen
 text:
-bild: bilder/verktygspresentation/vandring/ul-redigera.png
+bild: bilder/verktygspresentation/vandring/ul-redigera.webp
 alt: Hela webbläsarvyn: Anpassa dokumentet i förhandsvisningen.
 bildläge: vandring
 återställ: nej
@@ -1031,7 +1031,7 @@ rubrikrörelse: ingen
 etikett: UPPGIFTSLABBET
 rubrik: Öppna uppgiftens egen redigering
 text:
-bild: bilder/verktygspresentation/vandring/ul-penna.png
+bild: bilder/verktygspresentation/vandring/ul-penna.webp
 alt: Hela webbläsarvyn: Öppna uppgiftens egen redigering.
 bildläge: vandring
 återställ: nej
@@ -1049,7 +1049,7 @@ rubrikrörelse: ingen
 etikett: UPPGIFTSLABBET
 rubrik: Redigera en uppgift vid behov
 text:
-bild: bilder/verktygspresentation/vandring/ul-uppgiftsredigering.png
+bild: bilder/verktygspresentation/vandring/ul-uppgiftsredigering.webp
 alt: Hela webbläsarvyn: Redigera en uppgift vid behov.
 bildläge: vandring
 återställ: nej
@@ -1069,7 +1069,7 @@ rubrikrörelse: ingen
 etikett: UPPGIFTSLABBET
 rubrik: Öppna delningen från arbetsytan
 text:
-bild: bilder/verktygspresentation/vandring/ul-dela-knapp.png
+bild: bilder/verktygspresentation/vandring/ul-dela-knapp.webp
 alt: Hela webbläsarvyn: Öppna delningen från arbetsytan.
 bildläge: vandring
 återställ: nej
@@ -1087,7 +1087,7 @@ rubrikrörelse: ingen
 etikett: UPPGIFTSLABBET
 rubrik: Dela dokumentet med kollegor
 text:
-bild: bilder/verktygspresentation/vandring/ul-dela.png
+bild: bilder/verktygspresentation/vandring/ul-dela.webp
 alt: Hela webbläsarvyn: Dela dokumentet med kollegor.
 bildläge: vandring
 återställ: nej
@@ -1107,7 +1107,7 @@ rubrikrörelse: ingen
 etikett: UPPGIFTSLABBET
 rubrik: Hitta ditt sparade material
 text:
-bild: bilder/verktygspresentation/vandring/ul-mina-knapp.png
+bild: bilder/verktygspresentation/vandring/ul-mina-knapp.webp
 alt: Hela webbläsarvyn: Hitta ditt sparade material.
 bildläge: vandring
 återställ: nej
@@ -1125,7 +1125,7 @@ rubrikrörelse: ingen
 etikett: UPPGIFTSLABBET
 rubrik: Hitta tillbaka till sparat material
 text:
-bild: bilder/verktygspresentation/vandring/ul-bibliotek.png
+bild: bilder/verktygspresentation/vandring/ul-bibliotek.webp
 alt: Hela webbläsarvyn: Hitta tillbaka till sparat material.
 bildläge: vandring
 återställ: nej

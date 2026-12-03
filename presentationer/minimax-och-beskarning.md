@@ -7,7 +7,7 @@ tema: natt
 [bildregi]
 rubrik: Minimax-algoritmen
 etikett: Presentation av David Hedengren
-bild: bilder/minimax/minimax-ett-drag.png
+bild: bilder/minimax/minimax-ett-drag.webp
 alt: Ett schackbräde till höger med två kungar i turkost och varmt ljus; en hand står inför ett drag.
 bildläge: hero
 säker-yta: 4 18 41 62
@@ -24,7 +24,7 @@ rubrikrörelse: tona
 
 [egen: bild-och-forklaring]
 rubrik: Minimax-algoritmen
-bild: bilder/minimax/original/image2.png
+bild: bilder/minimax/original/image2.webp
 alt: Minimax-algoritmen
 text: En beslutsfattande algoritm som kan användas för att hitta den bästa strategin i ett spel med två spelare. (t.ex. 3-i-rad eller schack)
 rörelse: tona
@@ -44,7 +44,7 @@ fokus: ingen
 
 [egen: bild-och-forklaring]
 rubrik: Minimax i 3-i-rad
-bild: bilder/minimax/original/image5.png
+bild: bilder/minimax/original/image5.webp
 alt: Minimax i 3-i-rad
 text: Vi använder ett beslutsträd för att strukturera och analysera spelet
 rörelse: tona
@@ -142,7 +142,7 @@ rörelse: ingen
 [egen: bild-och-forklaring]
 rubrik: Spela tre-i-rad med grannen
 etikett: Aktivitet
-bild: bilder/minimax/original/image7.png
+bild: bilder/minimax/original/image7.webp
 alt: Ett tre-i-rad-bräde med kryss och ringar.
 text: Öppna filen ”Lektionsaktivitet – Minimax i Tre-i-rad” i Vklass och läs instruktionerna
 rörelse: tona
@@ -330,7 +330,7 @@ rörelse: ingen
 
 [egen: bildband-och-kort]
 rubrik: Begränsningar
-bild: bilder/minimax/original/image3.png
+bild: bilder/minimax/original/image3.webp
 alt: Abstrakt nätverk av data och diagram i blått ljus.
 text:
 rörelse: tona

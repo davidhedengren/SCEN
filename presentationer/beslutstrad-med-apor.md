@@ -93,7 +93,7 @@ rubrik: Bygg ett beslutsträd och testa nya apor
 etikett: Träningsdata
 rubrik: Undersök egenskaper hos aporna
 text: Vad har de för egenskaper som skiljer dem åt?
-bild: bilder/beslutstrad-apor/traningsdata-blandad.png
+bild: bilder/beslutstrad-apor/traningsdata-blandad.webp
 alt: De 27 träningsaporna blandade i fyra rader, utan uppdelning i bits och bits inte.
 bildläge: guided
 textband: kompakt
@@ -161,7 +161,7 @@ maxzoom: 3
 etikett: I par
 rubrik: Bygg ett beslutsträd som avgör om en apa bits
 text: Rita trädet så att en annan grupp kan följa det.
-bild: bilder/beslutstrad-apor/traningsdata.png
+bild: bilder/beslutstrad-apor/traningsdata.webp
 alt: Tretton apor som bits till vänster och fjorton apor som inte bits till höger.
 bildläge: guided
 textband: kompakt
@@ -180,7 +180,7 @@ maxzoom: 1.4
 [helbild]
 etikett: Byt träd med en annan grupp. Följ deras träd och skriv bits eller bits inte för varje apa.
 rubrik: Testdata: 13 nya apor
-bild: bilder/beslutstrad-apor/testdata.png
+bild: bilder/beslutstrad-apor/testdata.webp
 alt: Tretton apor som eleverna inte har sett, utan svar.
 > Dela ut testkorten först nu. Eleverna följer den andra gruppens träd och gissar inte själva.
 
@@ -189,7 +189,7 @@ alt: Tretton apor som eleverna inte har sett, utan svar.
 [helbild]
 etikett: Räkna hur många av de 13 som trädet fick rätt.
 rubrik: Facit
-bild: bilder/beslutstrad-apor/testdata-facit.png
+bild: bilder/beslutstrad-apor/testdata-facit.webp
 alt: De tretton testaporna med facit. Apa 06, 13, 18 och 34 bits. De andra bits inte.
 > Bits: 06, 13, 18 och 34. Bits inte: 03, 08, 11, 20, 21, 26, 27, 29 och 31.
 > Facit följer AI Unplugged, version 2, och stämmer med datasetet Apor data.
@@ -219,11 +219,11 @@ slutsats: 27 av 27 träningsapor och 13 av 13 testapor. Men det finns fler träd
     - Nej: Något öga öppet?
       - Ja: Bits
       - Nej: Bits inte
-- fokus: steg Ja | Apa 13 | Öppen mun. Den bits. | bilder/beslutstrad-apor/kort-13.png
-- fokus: steg Nej > Ja | Apa 29 | Ingen öppen mun, men en mask. Den bits inte. | bilder/beslutstrad-apor/kort-29.png
-- fokus: steg Nej > Nej > Ja | Apa 06 | Inget på sig och ett öppet öga. Den bits. | bilder/beslutstrad-apor/kort-06.png
-- fokus: steg Nej > Nej > Nej | Apa 08 | Inget på sig och stängda ögon. Den bits inte. | bilder/beslutstrad-apor/kort-08.png
-- fokus: steg Nej > Ja | Apa 26 | Plåstret räknas som en sak. Den bits inte. | bilder/beslutstrad-apor/kort-26.png
+- fokus: steg Ja | Apa 13 | Öppen mun. Den bits. | bilder/beslutstrad-apor/kort-13.webp
+- fokus: steg Nej > Ja | Apa 29 | Ingen öppen mun, men en mask. Den bits inte. | bilder/beslutstrad-apor/kort-29.webp
+- fokus: steg Nej > Nej > Ja | Apa 06 | Inget på sig och ett öppet öga. Den bits. | bilder/beslutstrad-apor/kort-06.webp
+- fokus: steg Nej > Nej > Nej | Apa 08 | Inget på sig och stängda ögon. Den bits inte. | bilder/beslutstrad-apor/kort-08.webp
+- fokus: steg Nej > Ja | Apa 26 | Plåstret räknas som en sak. Den bits inte. | bilder/beslutstrad-apor/kort-26.webp
 > Visa först efter att eleverna har testat sina egna träd och sett facit.
 > Första klicket för varje apa visar den vid roten. Varje klick därefter går en fråga ner. Fråga klassen före varje klick: vad svarar apan på frågan?
 > Trädet är samma som i AI Unplugged (Open mouth? Accessory? At least one eye open?). Plåstret räknas som en sak. Annars blir apa 26 fel.
@@ -235,8 +235,8 @@ slutsats: 27 av 27 träningsapor och 13 av 13 testapor. Men det finns fler träd
 etikett: Svåra fall
 rubrik: Två apor som träningsdatan inte förberedde oss på
 slutsats: En modell kan bara lära sig det som syns i träningsdatan.
-- Apa 21 | Okänd mun | bilder/beslutstrad-apor/apa-21.png
-- Apa 26 | Plåster och öppet öga | bilder/beslutstrad-apor/apa-26.png
+- Apa 21 | Okänd mun | bilder/beslutstrad-apor/apa-21.webp
+- Apa 26 | Plåster och öppet öga | bilder/beslutstrad-apor/apa-26.webp
 - vänster: 50 71 | Ingen träningsapa har den munnen | Vad gör ett träd som bara frågar om munnen?
 - höger: 62 18 | Plåstret eller ögat? | Alla träningsapor med plåster hade kryss i ögonen. Datan kan inte avgöra vad som spelar roll.
 > Apa 21 bits inte och apa 26 bits inte.

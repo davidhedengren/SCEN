@@ -23,7 +23,7 @@ text: Medelvärde, median, standardavvikelse, kvartiler och lådagram.
 [bildregi]
 etikett: Steg 1
 rubrik: Öppna kalkylbladet
-bild: bilder/statistik-geogebra/01-start.png
+bild: bilder/statistik-geogebra/01-start.webp
 alt: GeoGebra Classic när programmet startar, med en lista över perspektiv till höger.
 bildläge: guided
 återställ: nej
@@ -40,7 +40,7 @@ rubrikrörelse: ingen
 [bildregi]
 etikett: Steg 2
 rubrik: Börja i cell A1
-bild: bilder/statistik-geogebra/02-kalkylblad.png
+bild: bilder/statistik-geogebra/02-kalkylblad.webp
 alt: Ett tomt kalkylblad till vänster och ett koordinatsystem till höger.
 bildläge: guided
 återställ: nej
@@ -58,7 +58,7 @@ rubrikrörelse: ingen
 [bildregi]
 etikett: Steg 2
 rubrik: Ett värde per cell
-bild: bilder/statistik-geogebra/03-data.png
+bild: bilder/statistik-geogebra/03-data.webp
 alt: Kolumn A innehåller femton längder i centimeter.
 bildläge: guided
 återställ: nej
@@ -75,7 +75,7 @@ rubrikrörelse: ingen
 [bildregi]
 etikett: Steg 3
 rubrik: Markera alla värden
-bild: bilder/statistik-geogebra/04-markera.png
+bild: bilder/statistik-geogebra/04-markera.webp
 alt: Cellerna A1 till A15 är markerade.
 bildläge: guided
 återställ: nej
@@ -91,7 +91,7 @@ rubrikrörelse: ingen
 [bildregi]
 etikett: Steg 3
 rubrik: Välj Envariabelanalys
-bild: bilder/statistik-geogebra/05-verktyg.png
+bild: bilder/statistik-geogebra/05-verktyg.webp
 alt: Verktygsmenyn är öppen med Envariabelanalys, Tvåvariabels regressionsanalys och Flervariabelanalys.
 bildläge: guided
 återställ: nej
@@ -108,7 +108,7 @@ rubrikrörelse: ingen
 [bildregi]
 etikett: Steg 4
 rubrik: Analysen öppnas till höger
-bild: bilder/statistik-geogebra/06-analys.png
+bild: bilder/statistik-geogebra/06-analys.webp
 alt: Ett histogram över längderna visas bredvid kalkylbladet.
 bildläge: guided
 återställ: nej
@@ -126,7 +126,7 @@ rubrikrörelse: ingen
 [bildregi]
 etikett: Steg 4
 rubrik: Läs av statistiken
-bild: bilder/statistik-geogebra/07-statistik.png
+bild: bilder/statistik-geogebra/07-statistik.webp
 alt: Statistiktabell med n, Medel, σ, s, Σx, Σx², Min, Q1, Median, Q3 och Max bredvid histogrammet.
 bildläge: guided
 återställ: nej
@@ -168,7 +168,7 @@ svar: s = 7,27. Datan är ett stickprov, så standardavvikelsen är s (sx).
 [bildregi]
 etikett: Lådagram
 rubrik: Byt diagram till lådagram
-bild: bilder/statistik-geogebra/08-ladagram.png
+bild: bilder/statistik-geogebra/08-ladagram.webp
 alt: Ett lådagram över längderna med lådan från 168 till 177 och morrhår från 158 till 186.
 bildläge: guided
 återställ: nej
@@ -194,7 +194,7 @@ text: Spridningsdiagram, regressionslinje och r-värde.
 [bildregi]
 etikett: Två variabler
 rubrik: x i kolumn A, y i kolumn B
-bild: bilder/statistik-geogebra/09-tva-data.png
+bild: bilder/statistik-geogebra/09-tva-data.webp
 alt: Kolumn A innehåller antal timmar 1 till 8 och kolumn B poäng, markerade A1 till B8.
 bildläge: guided
 återställ: nej
@@ -211,7 +211,7 @@ rubrikrörelse: ingen
 [bildregi]
 etikett: Två variabler
 rubrik: Välj Tvåvariabels regressionsanalys
-bild: bilder/statistik-geogebra/10-tva-meny.png
+bild: bilder/statistik-geogebra/10-tva-meny.webp
 alt: Verktygsmenyn med Tvåvariabels regressionsanalys.
 bildläge: guided
 återställ: nej
@@ -228,7 +228,7 @@ rubrikrörelse: ingen
 [bildregi]
 etikett: Två variabler
 rubrik: Spridningsdiagram och regressionsmodell
-bild: bilder/statistik-geogebra/11-tva-analys.png
+bild: bilder/statistik-geogebra/11-tva-analys.webp
 alt: Ett spridningsdiagram med åtta punkter och listan Regressionsmodell längst ned.
 bildläge: guided
 återställ: nej
@@ -245,7 +245,7 @@ rubrikrörelse: ingen
 [bildregi]
 etikett: Två variabler
 rubrik: Läs av r och linjens ekvation
-bild: bilder/statistik-geogebra/12-tva-statistik.png
+bild: bilder/statistik-geogebra/12-tva-statistik.webp
 alt: Statistiktabell med Sx, Sy och r = 0,9672 och regressionslinjen y = 2,0833x + 9,75.
 bildläge: guided
 återställ: nej
@@ -284,7 +284,7 @@ text: Andelar och sannolikheter när μ och σ är kända.
 [bildregi]
 etikett: Normalfördelning
 rubrik: Öppna Sannolikhet
-bild: bilder/statistik-geogebra/13-start-sannolikhet.png
+bild: bilder/statistik-geogebra/13-start-sannolikhet.webp
 alt: GeoGebra Classic vid start med perspektivet Sannolikhet i listan.
 bildläge: guided
 återställ: nej
@@ -300,7 +300,7 @@ rubrikrörelse: ingen
 [bildregi]
 etikett: Normalfördelning
 rubrik: Skriv in μ och σ
-bild: bilder/statistik-geogebra/14-normal.png
+bild: bilder/statistik-geogebra/14-normal.webp
 alt: Normalfördelning med μ = 180 och σ = 7. Området mellan 173 och 187 är skuggat, P = 0,6827.
 bildläge: guided
 återställ: nej
@@ -319,7 +319,7 @@ rubrikrörelse: ingen
 [bildregi]
 etikett: Normalfördelning
 rubrik: Hur många är längre än 190 cm?
-bild: bilder/statistik-geogebra/15-normal-hoger.png
+bild: bilder/statistik-geogebra/15-normal-hoger.webp
 alt: Högersidigt intervall med gränsen 190. Svansen till höger är skuggad och P = 0,0766.
 bildläge: guided
 återställ: nej

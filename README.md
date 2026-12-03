@@ -69,6 +69,7 @@ CLAUDE.md                instruktioner för Claude Code
 | `npm run kolla` | Läser alla manus och varnar för saknade bilder |
 | `npm run exportera` | Exporterar alla presentationer till `dist/` |
 | `node scripts/scen.mjs exportera presentationer/x.md` | Exporterar en presentation |
+| `python scripts/till-webp.py` | Gör manusens PNG-bilder till förlustfri WebP. PNG-filerna ligger kvar |
 | `npm run mallar` | Skriver om `docs/MALLAR.md` från mallkatalogen |
 | `npm run bygg` | Versionsmärker programfilerna i `index.html` och bygger `scen.html` samt `dist/scen.html` |
 

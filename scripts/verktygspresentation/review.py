@@ -20,7 +20,7 @@ with sync_playwright() as p:
     context.route('**/*',offline_route)
     page=context.new_page();errors=[]
     page.on('pageerror',lambda e:errors.append(str(e)))
-    page.goto('http://127.0.0.1:5173/dist/kunskapsgymmet-och-uppgiftslabbet.html',wait_until='domcontentloaded')
+    page.goto('http://127.0.0.1:5173/dist/kunskapsgymmet-larare.html',wait_until='domcontentloaded')
     page.evaluate("""()=>{window.qaDeck=JSON.parse(document.getElementById('scen-data').textContent);
       window.qaPlayer=Scen.player(document.getElementById('scen-root'),qaDeck,{mode:'present',images:qaDeck.images,speaker:true});}""")
     page.evaluate('document.fonts.ready')

@@ -1,33 +1,42 @@
-# Så använder du Kunskapsgymmet och Uppgiftslabbet
+# Kunskapsgymmet: elevversion och lärarversion
 
-En praktisk rundtur för lärarkollegor: **103 scener, 258 visningslägen och cirka 18 minuter**, plus frågor. Presentationen börjar med hela webbläsarvyer. Kameran zoomar sedan mot en inramad del medan resten tonas ned. Efter sista fokussteget går nästa klick direkt till nästa vy, utan en extra återgång till helbild.
+Två presentationer sedan den 3 december 2026:
+
+- **Elevversionen:** 47 scener, cirka 9 minuter.
+- **Lärarversionen:** 57 scener, cirka 10 minuter, med Uppgiftslabbet i slutet.
+
+Tidigare var de en gemensam presentation. Den finns kvar i Git (`1bc7e7d`). Presentationen börjar med hela webbläsarvyer. Kameran zoomar sedan mot en inramad del medan resten tonas ned. Efter sista fokussteget går nästa klick direkt till nästa vy, utan en extra återgång till helbild.
 
 ## Visa eller redigera
 
-- [Fristående HTML](../../dist/kunskapsgymmet-och-uppgiftslabbet.html): cirka 53 MiB, med inbäddade bilder, tre filmer, spelare och typsnitt.
-- [SCEN-manus](../../presentationer/kunskapsgymmet-och-uppgiftslabbet.md): innehåll, fokusområden och talaranteckningar.
-- I SCEN-biblioteket: **Kollegial utveckling → Så använder du Kunskapsgymmet och Uppgiftslabbet**.
+- Elev: [fristående HTML](../../dist/kunskapsgymmet-elev.html) (cirka 29 MiB) och [manus](../../presentationer/kunskapsgymmet-elev.md).
+- Lärare: [fristående HTML](../../dist/kunskapsgymmet-larare.html) (cirka 25 MiB) och [manus](../../presentationer/kunskapsgymmet-larare.md).
+- I SCEN-biblioteket: **Kollegial utveckling**.
 - Både den vanliga webbappen och den inbakade appen `scen.html` är uppdaterade.
 
 Högerpil går framåt ett klick i taget. Vänsterpil går tillbaka. **N** visar anteckningar, **P** öppnar talarvyn och **F** växlar helskärm. Låt filmerna spela klart innan nästa klick; de stannar på sista rutan. Vid bakåtsteg återställs filmen så att den kan visas igen.
 
 ## Arbetsmoment
 
-| Scener | Visar |
+| Elevversionen | Visar |
 | --- | --- |
-| 1–11 | Elevens enklaste väg: kurs → kapitel → område → uppgift, ledtråd, kontroll och lösning |
+| 1–11 | Kurs → kapitel → område → uppgift, ledtråd, kontroll och lösning |
 | 12–24 | Mer stöd: genomgång, personlig tränare, uppdragsbok och Min utveckling |
 | 25–35 | Topplistor, miniräknare, formelblad och feedback på egen lösning |
-| 36–46 | Eleven kopplar sig till läraren: kod, Hitta min lärare eller klass. Därefter lärarens träningspass |
-| 47–58 | Läraren: lärarprofil, grupp, kod, elever från klass och gruppinställningar |
-| 59–68 | Skapa och dela träningspass till en elev, flera elever eller hela gruppen |
-| 69–83 | Uppföljning: passresultat, Just nu, enskild elev och statistik per område |
-| 84–88 | Förmågor per elev (matematik) |
-| 89–103 | Uppgiftslabbet, oförändrat sedan oktober 2026 |
+| 36–46 | Koppla dig till din lärare: kod, Hitta min lärare eller klass. Därefter lärarens träningspass |
+| 47 | Avslutning |
 
-De tre inspelningarna visar faktisk svarskontroll med XP-animation (cirka fyra sekunder), fyra separata drag till ett övningsblad (cirka tolv sekunder) och knappen Redigera som öppnar dokumentet (cirka tre sekunder). De är ljudlösa och startar på presentatörens klick.
+| Lärarversionen | Visar |
+| --- | --- |
+| 1–11 | Lärarprofil, grupp, kod, elever från klass och gruppinställningar |
+| 12–21 | Skapa och dela träningspass till en elev, flera elever eller hela gruppen |
+| 22–36 | Uppföljning: passresultat, Just nu, enskild elev och statistik per område |
+| 37–41 | Förmågor per elev (matematik) |
+| 42–57 | Fråga, Uppgiftslabbet (oförändrat sedan oktober 2026) och avslutning |
 
-Varje byte av meny eller vy föregås av en markering av knappen i den föregående sidan. Även återvägar som Klar och Avbryt visas. Uppdragsbokens stängningssteg är borttaget enligt önskemål. Byte från elev till lärarkonto och från Kunskapsgymmet till Uppgiftslabbet anges uttryckligen.
+Inspelningarna, en i elevversionen och två i lärarversionen, visar faktisk svarskontroll med XP-animation (cirka fyra sekunder), fyra separata drag till ett övningsblad (cirka tolv sekunder) och knappen Redigera som öppnar dokumentet (cirka tre sekunder). De är ljudlösa och startar på presentatörens klick.
+
+Varje byte av meny eller vy föregås av en markering av knappen i den föregående sidan. Även återvägar som Klar och Avbryt visas. Uppdragsbokens stängningssteg är borttaget enligt önskemål. Bytet från Kunskapsgymmet till Uppgiftslabbet anges uttryckligen.
 
 Lärarpasset heter **Inför Prov v.50** och har datum 11 december 2026. Övningsbladet i Uppgiftslabbet heter fortfarande **Energi i vardagen**. Den personliga tränaren förklaras på scenerna och i talaranteckningarna: rekommenderat pass, valda kapitel och alternativen i Byt pass.
 
@@ -35,7 +44,7 @@ Elevexemplet är den befintliga uppgiften **3.242**, ett s–t-diagram där läg
 
 Den första uppgiften startas direkt från områdeskortet **s–t-diagram**, utan att använda personlig tränare eller tilldelat pass. Genomgången **Läs ett läge–tid-diagram** kommer i nästa avsnitt som ett möjligt stöd för eleven. Den är den femte av sex i Rörelse (`fy1-grund-3-07`). Samma lutningsmetod förklaras med en annan graf, 8 m på 4 s. Knappen Träna det här visas som en möjlighet att fortsätta med samma metod; i demonstrationen stängs genomgången och vi går vidare till den personliga tränaren.
 
-Det tilldelade passet **Inför Prov v.50** visas först i slutet av elevens fördjupning. Därefter byter presentationen uttryckligen till lärarkontot och visar hur sådana pass skapas och följs upp. Övergången till Uppgiftslabbet är ett eget avsnitt som förklarar att verktyget här används för lärarens undervisningsmaterial och samarbete med kollegor.
+Det tilldelade passet **Inför Prov v.50** visas först i slutet av elevens fördjupning. Lärarversionen visar hur sådana pass skapas och följs upp. Övergången till Uppgiftslabbet är ett eget avsnitt som förklarar att verktyget här används för lärarens undervisningsmaterial och samarbete med kollegor.
 
 Inget uppgifts- eller genomgångsinnehåll ersätts i appen. Fångsten använder bankens befintliga text, diagram, ledtråd och lösning. Eleven använder ledtråden före kontrollen; inspelningen visar appens faktiska belöning **+4 XP**, med total XP från 560 till 564. Topplistebilderna har tagits om med samma XP-läge.
 
@@ -69,17 +78,17 @@ Från SCEN-repot:
 ```sh
 node scripts/scen.mjs kolla
 node scripts/scen.mjs bygg
-node scripts/scen.mjs exportera presentationer/kunskapsgymmet-och-uppgiftslabbet.md
-PYTHONDONTWRITEBYTECODE=1 python3 scripts/verktygspresentation/package.py
+node scripts/scen.mjs exportera presentationer/kunskapsgymmet-elev.md
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/verktygspresentation/package.py kunskapsgymmet-elev
 ```
 
-Paketeringen bäddar in Familjen Grotesk och Hanken Grotesk från Fontsource 5.3.0, inklusive OFL-licenserna i denna mapp. Det steget behövs efter varje ny standardexport för att bevara externa typsnitt som inbäddade data.
+Gör samma sak med `kunskapsgymmet-larare`. Paketeringen bäddar in Familjen Grotesk och Hanken Grotesk från Fontsource 5.3.0, inklusive OFL-licenserna i denna mapp. Det steget behövs efter varje ny standardexport för att bevara externa typsnitt som inbäddade data.
 
 Alla bilder av Kunskapsgymmet, och filmen med svarskontrollen, görs med Node 22+ och en installerad Chrome eller Edge. Inget annat behövs:
 
 ```sh
 node scripts/verktygspresentation/capture-kg.mjs ../kunskapsgymmet
-node scripts/verktygspresentation/granska.mjs <mapp för granskningsbilder>
+node scripts/verktygspresentation/granska.mjs kunskapsgymmet-elev <mapp för granskningsbilder>
 ```
 
 Lägg till `elev`, `koppla`, `larare`, `grupp` eller `matte` för att bara ta om en del. De nya måtten hamnar i `regions.json` och förs in i manuset. `package.py` läser cachemappen ur miljövariabeln `SCEN_CACHE`; använd `PYTHONUTF8=1` på Windows.
@@ -99,7 +108,7 @@ Det skriver över underlaget i `bilder/verktygspresentation/vandring/`. `regions
 
 ## Verifiering
 
-Samtliga 103 scener och 258 visningslägen är kontrollerade den 2 december 2026 i den fristående filen vid 1920 × 1080 med `granska.mjs`: bilder laddas, filmer spelas till slutet, texter ryms, ramar håller sig på skärmen och inga JavaScript-fel registreras. Kontrollerna nedan kördes på oktoberversionen:
+Alla scener och visningslägen i båda versionerna är kontrollerade den 3 december 2026 i de fristående filerna vid 1920 × 1080 med `granska.mjs`: bilder laddas, filmer spelas till slutet, texter ryms, ramar håller sig på skärmen och inga JavaScript-fel registreras. Kontrollerna nedan kördes på oktoberversionen:
 
 ```sh
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/verktygspresentation/review.py

@@ -1,10 +1,10 @@
-// Går igenom varje scen och klicksteg i den fristående exporten. node scripts/verktygspresentation/granska.mjs <utmapp>
+// Går igenom varje scen och klicksteg i en fristående export. node scripts/verktygspresentation/granska.mjs kunskapsgymmet-elev <utmapp>
 import { mkdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { oppnaChrome, paus } from './cdp.mjs';
-const UT = resolve(process.argv[2]); mkdirSync(UT, { recursive: true });
+const UT = resolve(process.argv[3]); mkdirSync(UT, { recursive: true });
 const c = await oppnaChrome(), p = await c.sida({ filer: { 'scen.test': resolve('dist') }, bredd: 1920, hojd: 1080, skala: 1 });
-await p.ga('http://scen.test/kunskapsgymmet-och-uppgiftslabbet.html');
+await p.ga('http://scen.test/' + process.argv[2] + '.html');
 await p.vanta('!!window.Scen&&!!document.getElementById("scen-data")', 60000);
 await p.js(`(()=>{window.D=JSON.parse(document.getElementById('scen-data').textContent);window.P=Scen.player(document.getElementById('scen-root'),D,{mode:'present',images:D.images,speaker:true});})()`);
 const n = await p.js('D.slides.length'), fel = []; let lagen = 0;

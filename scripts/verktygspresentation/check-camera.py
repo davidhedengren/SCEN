@@ -8,7 +8,7 @@ with sync_playwright() as p:
         c=browser.new_context(viewport={'width':1280,'height':720},reduced_motion=motion)
         c.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:5173/') else r.abort())
         page=c.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
-        page.goto('http://127.0.0.1:5173/dist/kunskapsgymmet-och-uppgiftslabbet.html')
+        page.goto('http://127.0.0.1:5173/dist/kunskapsgymmet-larare.html')
         page.evaluate("""theme=>{window.d=JSON.parse(document.getElementById('scen-data').textContent);
           d.theme.id=theme;window.tour=d.slides.find(s=>s.imageDirection?.mode==='guided'&&!s.video);
           tour={...tour,imageDirection:{...tour.imageDirection,restore:true},title:'En lång rubrik om att orientera sig i en komplex helbild',items:[

@@ -2,8 +2,9 @@
 from browser import ROOT, fetch, fonts_css
 import json
 import re
+import sys
 
-target=ROOT/'dist/kunskapsgymmet-och-uppgiftslabbet.html'
+target=ROOT/'dist'/(sys.argv[1]+'.html')  # kunskapsgymmet-elev eller kunskapsgymmet-larare
 html=target.read_text()
 html=re.sub(r'<link[^>]+href="https://fonts\.(?:googleapis|gstatic)\.com[^>]*>', '', html)
 html=re.sub(r'<style id="presentation-fonts">.*?</style>', '', html, flags=re.S)

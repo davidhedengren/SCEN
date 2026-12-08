@@ -44,6 +44,14 @@ bakgrund: fokusljus
 
 ---
 
+[avsnitt]
+etikett: Del 1
+rubrik: Övervakad inlärning
+övergång: svep
+bakgrund: nätverk
+
+---
+
 [egen: bild-och-forklaring]
 rubrik: Övervakad inlärning (Supervised learning)
 text: Övervakad inlärning används i problem som **klassificering** eller **regression**
@@ -195,6 +203,14 @@ bakgrund: fokusljus
 
 ---
 
+[avsnitt]
+etikett: Del 2
+rubrik: Linjär regression
+övergång: svep
+bakgrund: nätverk
+
+---
+
 [text-bild]
 rubrik: Linjär regression
 text: Linjär regression är en matematisk modell som används för att förutsäga ett **kontinuerligt värde** (output) baserat på en eller flera **indata** (input-variabler).
@@ -269,14 +285,15 @@ bakgrund: fokusljus
 
 ---
 
-[egen: bild-och-forklaring]
+[egen: begrepp-i-bild]
 rubrik: Exempel – Förutsäga huspriser
 bild: bilder/maskininlarning/hustabell.svg
 alt: Tabell med fyra hus: storlek, antal rum, pool och pris i tusentals kronor.
 övergång: tona
 bakgrund: fokusljus
-- Efter träning skulle formeln kunna se ut såhär: | y = 15x₁ + 120x₂ + 800x₃ + 200
-- Vilken faktor verkar påverka priset mest?
+- Efter träning skulle formeln kunna se ut såhär: | bilder/maskininlarning/hustabell-modell.svg | y = 15x₁ + 120x₂ + 800x₃ + 200
+- Vilken faktor verkar påverka priset mest? | bilder/maskininlarning/hustabell-modell.svg |
+> Tabellen visar vad formeln förutsäger för de fyra husen: 2980, 1760, 3400 och 2030 tkr. Modellen ligger nära men träffar inte exakt.
 > Poolen har störst vikt (800), men storleken bidrar mest till priset: 15 · 100 = 1500 för ett hus på 100 m². En vikt måste jämföras med storleken på indatan.
 
 ---
@@ -284,8 +301,8 @@ bakgrund: fokusljus
 [egen: bild-och-forklaring]
 rubrik: Exempel – Förutsäga huspriser
 text: y = w₁x₁ + w₂x₂ + w₃x₃ + b
-bild: bilder/maskininlarning/hustabell-1.svg
-alt: Hustabellen med första huset markerat: 100 m², 4 rum, pool, 2500 tkr.
+bild: bilder/maskininlarning/hustabell-fel-1.svg
+alt: Hustabellen med första huset markerat: 100 m², 4 rum, pool, 2500 tkr. Under tabellen jämförs verkligt pris 2500 tkr med förutsagt 1800 tkr; felet är 700 tkr.
 övergång: tona
 bakgrund: fokusljus
 - Startar slumpmässigt | Modellen sätter först vikterna och bias till slumpmässiga värden, t.ex.\\nw₁ = 10     w₂ = 50     w₃ = 500     b = 100
@@ -298,8 +315,8 @@ bakgrund: fokusljus
 [egen: bild-och-forklaring]
 rubrik: Exempel – Förutsäga huspriser
 text: y = w₁x₁ + w₂x₂ + w₃x₃ + b
-bild: bilder/maskininlarning/hustabell-2.svg
-alt: Hustabellen med andra huset markerat: 80 m², 3 rum, ingen pool, 1800 tkr.
+bild: bilder/maskininlarning/hustabell-fel-2.svg
+alt: Hustabellen med andra huset markerat: 80 m², 3 rum, ingen pool, 1800 tkr. Under tabellen jämförs verkligt pris 1800 tkr med förutsagt 1350 tkr; felet är 450 tkr.
 övergång: tona
 bakgrund: fokusljus
 - Nya vikter | w₁ = 12     w₂ = 80     w₃ = 600     b = 150
@@ -318,6 +335,14 @@ alt: Orange-symbolen, en glad apelsin med glasögon.
 övergång: svep
 bakgrund: nätverk
 - Följ instruktionen ”Aktivitet – Linjär regression med diabetes dataset” på Teams
+
+---
+
+[avsnitt]
+etikett: Del 3
+rubrik: Klassificering
+övergång: svep
+bakgrund: nätverk
 
 ---
 
@@ -386,6 +411,46 @@ bakgrund: fokusljus
 
 ---
 
+[egen: resonemang-i-bild]
+rubrik: Facit – Breast Cancer-datasetet
+bild: bilder/maskininlarning/orange-utrakning-0.svg
+alt: Breast Cancer-matrisen i miniatyr och uträkningen av accuracy, precision och recall.
+övergång: tona
+bakgrund: fokusljus
+- Accuracy | bilder/maskininlarning/orange-utrakning-1.svg | 96% av förutsägelserna var korrekta
+- Precision | bilder/maskininlarning/orange-utrakning-2.svg | 96% av tumörerna som klassificerades som elakartade var elakartade
+- Recall | bilder/maskininlarning/orange-utrakning-3.svg | 93% av de elakartade tumörerna hittades
+> Rutorna som formeln använder tänds i matrisen: accuracy SP och SN, precision SP och FP, recall SP och FN.
+
+---
+
+[två-tal]
+rubrik: Kan accuracy lura?
+text: 444 av de 683 tumörerna är godartade. En modell som alltid svarar ”godartad” får alltså hög accuracy utan att ha lärt sig något, och den hittar inte en enda elakartad tumör (recall = 0).
+övergång: tona
+bakgrund: fokusljus
+- 96% | accuracy för modellen i Orange
+- 65% | accuracy för en modell som alltid svarar ”godartad”
+> 444/683 ≈ 0,650. När klasserna är olika stora säger accuracy lite om hur bra modellen är på den mindre klassen. Därför behövs precision och recall.
+
+---
+
+[jämförelse]
+rubrik: Precision eller recall – vilket är viktigast?
+övergång: tona
+bakgrund: fokusljus
+vänster: Recall viktigast
+- Exempel: cancerscreening
+- En missad tumör (FN) är värre än ett falskt larm (FP)
+- Hellre några extra undersökningar än en missad sjukdom
+höger: Precision viktigast
+- Exempel: spamfilter
+- Ett viktigt mejl i skräpposten (FP) är värre än lite spam i inkorgen (FN)
+- Hellre släppa igenom lite spam än att tappa ett viktigt mejl
+> Ofta finns en avvägning: en modell som säger ”positiv” oftare får högre recall men lägre precision, och tvärtom.
+
+---
+
 [egen: bild-och-forklaring]
 rubrik: Aktivitet – Rekommendationssystem med kNN
 övergång: svep
@@ -413,6 +478,14 @@ alt: Sigmoidkurva med tumörstorlek på x-axeln och elakartad ja eller nej på y
 övergång: tona
 bakgrund: fokusljus
 - y ≈ 0,4 | bilder/maskininlarning/logistisk-1.svg | 0,4 < 0,5 så den klassificeras som ”Nej” med 60% säkerhet
+
+---
+
+[avsnitt]
+etikett: Del 4
+rubrik: Oövervakad inlärning
+övergång: svep
+bakgrund: nätverk
 
 ---
 

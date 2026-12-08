@@ -46,4 +46,4 @@ Filer vars namn börjar med punkt kan försvinna vid uppladdningen. Den här fil
 - **Bilder:** ladda upp dem till en mapp i `bilder/` och skriv `bild: bilder/mapp/fil.jpg` i manuset.
 - **Ny egen mall:** välj **Spara som fil** under Mallar. Ladda upp filen till `mallar/` och lägg till filnamnet i `mallar/index.json`.
 
-`scen.html` uppdateras inte av sig själv när du ändrar i repot. Den kan byggas om med `node scripts/scen.mjs bygg` på en dator som har Node, eller av Claude.
+`scen.html` (alla presentationer i en fil att dubbelklicka på) ligger inte i repot, eftersom den blir för stor för GitHub. Bygg den vid behov med `node scripts/scen.mjs bygg` på en dator som har Node, eller be Claude. En enskild presentation laddar du ner från Scen med **Spara på datorn → Presentation (.html)**.

@@ -40,7 +40,7 @@ band: ja
 bakgrund: fokusljus
 - Övervakad inlärning | Algoritmer tränas på märkt data, där rätt svar redan är känt.\\n• Använder indata och känd utdata (etiketter)\\nEx. Klassificering, regression
 - Oövervakad inlärning | Algoritmer söker efter dolda mönster och strukturer i omärkt data (inga fördefinierade etiketter)\\nEx. Klustring
-- Förstärkningsinlärning | Algoritmer lär sig genom interaktion med en dynamisk miljö.\\n• Baseras på belöningar och straff\\nEx. Spel och robotik
+- Förstärknings­inlärning | Algoritmer lär sig genom interaktion med en dynamisk miljö.\\n• Baseras på belöningar och straff\\nEx. Spel och robotik
 
 ---
 

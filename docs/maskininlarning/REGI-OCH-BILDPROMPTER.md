@@ -1,6 +1,6 @@
 # Maskininlärning – regi och bildprompter
 
-Manuset bygger på David Hedengrens *Maskininlärning.pptx* och följer originalet bild för bild. Rubriker och brödtext är originalets. Engelska begrepp (True Positive …) visas tillsammans med de svenska första gången (scen 8). Därefter används bokens förkortningar: SP, SN, FP och FN.
+Manuset bygger på David Hedengrens *Maskininlärning.pptx* och följer originalet bild för bild. Rubriker och brödtext är originalets. Rubriker och begrepp har det svenska namnet först och det engelska inom parentes första gången, till exempel *Sant positiva, SP (true positive, TP)* och *Gradientnedstigning (gradient descent)*. Accuracy, precision och recall står på engelska. Därefter används bokens förkortningar: SP, SN, FP och FN.
 
 ## Klickregi
 

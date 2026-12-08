@@ -113,11 +113,11 @@ bild: bilder/maskininlarning/matris-alla.svg
 alt: En matris med riktiga värden i raderna och förutsagda värden i kolumnerna: sant positiva, falskt negativa, falskt positiva och sant negativa.
 övergång: tona
 bakgrund: fokusljus
-- True Positive (TP) · sant positiva (SP) | bilder/maskininlarning/matris-tp.svg | Detta är när modellen **korrekt förutspår en positiv klass**. Till exempel, om modellen förutspår att en patient har en sjukdom och patienten faktiskt har sjukdomen.
-- True Negative (TN) · sant negativa (SN) | bilder/maskininlarning/matris-tn.svg | Detta är när modellen **korrekt förutspår en negativ klass**. Till exempel, om modellen förutspår att en patient inte har en sjukdom och patienten faktiskt inte har sjukdomen.
-- False Positive (FP) · falskt positiva (FP) | bilder/maskininlarning/matris-fp.svg | Detta är när modellen **felaktigt förutspår en positiv klass**. Till exempel, om modellen förutspår att en patient har en sjukdom men patienten faktiskt inte har sjukdomen. Detta kallas också för ett ”falskt larm”.
-- False Negative (FN) · falskt negativa (FN) | bilder/maskininlarning/matris-fn.svg | Detta är när modellen **felaktigt förutspår en negativ klass**. Till exempel, om modellen förutspår att en patient inte har en sjukdom men patienten faktiskt har sjukdomen. Detta kallas också för ett ”missat fall”.
-> Engelska och svenska begrepp visas här tillsammans. Därefter används de svenska förkortningarna SP, SN, FP och FN.
+- Sant positiva, SP (true positive, TP) | bilder/maskininlarning/matris-tp.svg | Detta är när modellen **korrekt förutspår en positiv klass**. Till exempel, om modellen förutspår att en patient har en sjukdom och patienten faktiskt har sjukdomen.
+- Sant negativa, SN (true negative, TN) | bilder/maskininlarning/matris-tn.svg | Detta är när modellen **korrekt förutspår en negativ klass**. Till exempel, om modellen förutspår att en patient inte har en sjukdom och patienten faktiskt inte har sjukdomen.
+- Falskt positiva, FP (false positive) | bilder/maskininlarning/matris-fp.svg | Detta är när modellen **felaktigt förutspår en positiv klass**. Till exempel, om modellen förutspår att en patient har en sjukdom men patienten faktiskt inte har sjukdomen. Detta kallas också för ett ”falskt larm”.
+- Falskt negativa, FN (false negative) | bilder/maskininlarning/matris-fn.svg | Detta är när modellen **felaktigt förutspår en negativ klass**. Till exempel, om modellen förutspår att en patient inte har en sjukdom men patienten faktiskt har sjukdomen. Detta kallas också för ett ”missat fall”.
+> De engelska begreppen står inom parentes första gången. Därefter används de svenska förkortningarna SP, SN, FP och FN.
 
 ---
 
@@ -140,9 +140,9 @@ rubrik: Utvärderingsmått
 text: För att mäta hur bra en modell presterar används olika utvärderingsmått. Vi kommer behandla:
 övergång: tona
 bakgrund: fokusljus
-- Accuracy (träffsäkerhet) | bilder/maskininlarning/matt-accuracy.svg | Accuracy mäter hur stor andel av modellens förutsägelser som är korrekta.
-- Precision (precision) | bilder/maskininlarning/matt-precision.svg | Precision mäter andelen av de förutspådda positiva fallen som faktiskt är korrekta. Med andra ord, det visar modellens **förmåga att undvika falska positiva**.
-- Recall (sensitivitet) | bilder/maskininlarning/matt-recall.svg | Recall mäter andelen av de faktiska positiva fallen som modellen korrekt identifierar. Alltså hur bra modellen är på att **undvika falska negativa**
+- Accuracy | bilder/maskininlarning/matt-accuracy.svg | Accuracy mäter hur stor andel av modellens förutsägelser som är korrekta.
+- Precision | bilder/maskininlarning/matt-precision.svg | Precision mäter andelen av de förutspådda positiva fallen som faktiskt är korrekta. Med andra ord, det visar modellens **förmåga att undvika falska positiva**.
+- Recall | bilder/maskininlarning/matt-recall.svg | Recall mäter andelen av de faktiska positiva fallen som modellen korrekt identifierar. Alltså hur bra modellen är på att **undvika falska negativa**
 
 ---
 
@@ -189,7 +189,7 @@ alt: Ett nätverk av noder och förbindelser i blått och grönt.
 bakgrund: fokusljus
 - Beslutsträd
 - Linjär regression
-- k-nearest neighbors (kNN) (närmaste granne-metoden)
+- k närmaste grannar (kNN)
 - Naive Bayes-klassificerare
 - Logistisk regression
 
@@ -229,8 +229,8 @@ bakgrund: fokusljus
 ---
 
 [egen: bild-och-forklaring]
-rubrik: Gradient descent (gradientnedstigning)
-text: **Gradient descent** är en metod för att iterativt (gradvist) förbättra en AI-modell.
+rubrik: Gradientnedstigning
+text: **Gradientnedstigning** (gradient descent) är en metod för att iterativt (gradvist) förbättra en AI-modell.
 Det är en av de mest grundläggande och effektiva optimeringsmetoderna som används för att träna modeller inom maskininlärning (inte bara vid regression)
 bild: bilder/maskininlarning/ny-gradient.webp
 alt: En vandrare med lykta går nedför en dimmig sluttning mot dalens lysande botten.
@@ -347,8 +347,8 @@ bakgrund: fokusljus
 ---
 
 [egen: resonemang-i-bild]
-rubrik: k-nearest neighbors (kNN)
-text: k-nearest neighbors väljer den vanligaste klassen av **de k närmaste** datapunkterna.
+rubrik: k närmaste grannar (kNN)
+text: k närmaste grannar (k-nearest neighbors, kNN) väljer den vanligaste klassen av **de k närmaste** datapunkterna.
 bild: bilder/maskininlarning/knn-0.svg
 alt: Röda och blå träningspunkter och en ny vit datapunkt nära gränsen mellan dem.
 övergång: tona
@@ -371,8 +371,8 @@ bakgrund: nätverk
 ---
 
 [egen: bild-och-forklaring]
-rubrik: Klassificeringsmatris för Breast Cancer datasetet
-text: Beräkna Accuracy, Precision och Recall utifrån klassificeringsmatrisen
+rubrik: Klassificeringsmatris för Breast Cancer-datasetet
+text: Beräkna accuracy, precision och recall utifrån klassificeringsmatrisen
 bild: bilder/maskininlarning/orange-matris.svg
 alt: Klassificeringsmatris från Orange. Benign: 435 rätt och 9 som malign. Malign: 16 som benign och 223 rätt. Totalt 683.
 övergång: tona
@@ -395,7 +395,7 @@ bakgrund: nätverk
 ---
 
 [egen: bild-och-forklaring]
-rubrik: Klassificering med Logistisk regression
+rubrik: Klassificering med logistisk regression
 bild: bilder/maskininlarning/sigmoid-formel.svg
 alt: En S-formad sigmoidkurva och formeln f(x) = 1 / (1 + e^(−x)).
 övergång: svep

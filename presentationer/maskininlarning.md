@@ -98,10 +98,10 @@ bild: bilder/maskininlarning/ny-lada.webp
 alt: En kub med kretsar som symboliserar den tränade modellen.
 övergång: tona
 bakgrund: fokusljus
-- | bilder/maskininlarning/ny-test-1.webp | Hund
-- | bilder/maskininlarning/ny-test-2.webp | Katt
-- | bilder/maskininlarning/ny-test-3.webp | Katt
-- | bilder/maskininlarning/ny-test-4.webp | Katt
+- rätt | bilder/maskininlarning/ny-test-1.webp | Hund
+- rätt | bilder/maskininlarning/ny-test-2.webp | Katt
+- rätt | bilder/maskininlarning/ny-test-3.webp | Katt
+- fel | bilder/maskininlarning/ny-test-4.webp | Katt
 > Varje klick skickar en testbild genom modellen. Den sista hunden klassificeras felaktigt som katt.
 
 ---

@@ -124,14 +124,14 @@ bakgrund: fokusljus
 [egen: begrepp-i-bild]
 rubrik: Klassificeringsmatris (confusion matrix)
 text: Vi tittar på en klassificeringsmatris för vår modell som klassificerar hundar och katter. Vi vill se hur bra modellen klassificerar katter, så vi kallar katter för den ”positiva” klassen.
-bild: bilder/maskininlarning/kattmatris-alla.svg
-alt: Kattmodellens matris: 2 sant positiva, 0 falskt negativa, 1 falskt positiv och 1 sant negativ.
+bild: bilder/maskininlarning/kattmatris-svar-alla.svg
+alt: Modellens svar på de fyra testbilderna (hund, katt, katt, och en chihuahua som felaktigt blev katt) ovanför kattmodellens matris: 2 sant positiva, 0 falskt negativa, 1 falskt positiv och 1 sant negativ.
 övergång: tona
 bakgrund: fokusljus
-- Sant positiva (SP) | bilder/maskininlarning/kattmatris-tp.svg | Antalet gånger modellen klassificerade en katt (positiv klass) som en katt.
-- Sant negativa (SN) | bilder/maskininlarning/kattmatris-tn.svg | Antalet gånger modellen klassificerade en hund (negativ klass) som en hund.
-- Falskt positiva (FP) | bilder/maskininlarning/kattmatris-fp.svg | Antalet gånger modellen klassificerade en hund (negativ klass) som en katt (positiv klass)
-- Falskt negativa (FN) | bilder/maskininlarning/kattmatris-fn.svg | Antalet gånger modellen klassificerade en katt (positiv klass) som en hund (negativ klass)
+- Sant positiva (SP) | bilder/maskininlarning/kattmatris-svar-tp.svg | Antalet gånger modellen klassificerade en katt (positiv klass) som en katt.
+- Sant negativa (SN) | bilder/maskininlarning/kattmatris-svar-tn.svg | Antalet gånger modellen klassificerade en hund (negativ klass) som en hund.
+- Falskt positiva (FP) | bilder/maskininlarning/kattmatris-svar-fp.svg | Antalet gånger modellen klassificerade en hund (negativ klass) som en katt (positiv klass)
+- Falskt negativa (FN) | bilder/maskininlarning/kattmatris-svar-fn.svg | Antalet gånger modellen klassificerade en katt (positiv klass) som en hund (negativ klass)
 
 ---
 

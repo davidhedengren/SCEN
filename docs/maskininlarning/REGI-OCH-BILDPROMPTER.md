@@ -1,67 +1,140 @@
 # Maskininlärning – regi och bildprompter
 
-Manuset bygger på David Hedengrens *Maskininlärning.pptx*. I klassrummet kan genomgången delas efter kattmodellen, efter regression och efter logistisk regression. De fyra aktiviteterna fungerar som arbetsstopp.
+Manuset bygger på David Hedengrens *Maskininlärning.pptx* och följer originalet bild för bild. Rubriker och brödtext är originalets. Engelska begrepp (True Positive …) visas tillsammans med de svenska första gången (scen 8). Därefter används bokens förkortningar: SP, SN, FP och FN.
 
-## Klickregi i klassrummet
+## Klickregi
 
-- **Scen 6.** Visa det första kortet och låt klassen läsa etiketten. Högerpil skickar kortet längs banan in i kuben. De följande sex klicken matar in ett nytt märkt exempel vardera.
-- **Scen 7 och 11.** Under testet passerar fyra omärkta fotografier kuben i originalets ordning. Vänta in svaret efter varje klick. Stanna vid den lilla hunden och låt eleverna beskriva felet innan matrisen visas. På scen 11 får de pröva sin egen regel på nakenkatten före klicket.
-- **Scen 8 och 22.** Följ samma diagram medan loggen skriver ut ett beslut i taget. Vid kNN, be om en gissning innan den tredje grannens röst avgör.
-- **Scen 18.** Starta klippet med högerpil. Linjen rör sig genom lägena i originalets regressionsdiagram medan det lodräta felet för en utvald punkt förändras. Mellanlägena är en visuell interpolation. Nästa klick öppnar diskussionsfrågan.
-- **Scen 30.** Starta klippet och följ först en punkt, sedan ett kryss. Förbindelser visar tilldelningen, kryssen flyttar sig till medelvärdena och vita ringar fångar punkter som byter grupp. Vänta in det stabila slutläget innan nästa klick.
+- **Scen 6 · Träning.** Sju märkta bilder ligger i en hög. Varje klick skickar nästa bild med etikett längs pilen in i *Algoritm*-lådan, som lyser starkare för varje exempel.
+- **Scen 7 · Testning.** Fyra bilder utan etikett passerar den tränade modellen och landar i en svarslista. Stanna vid den sista: chihuahuan klassas som *Katt*. Låt klassen se felet innan matrisen visas.
+- **Scen 8–10 · Matris och mått.** Ett begrepp per klick. Rutan i matrisen tänds, förklaringen fälls ut och tidigare begrepp tonas ned.
+- **Scen 11 · Uträkning.** Accuracy, precision och recall räknas ut en rad i taget med kattmodellens matris i hörnet.
+- **Scen 12 · Tillämpning.** Nakenkatten passerar modellen.
+- **Scen 18–23 · Regression.** Gradientnedstigningen och husexemplet följer originalets steg.
+- **Scen 26–27 · kNN.** Frågepunkten, sedan k = 1 och k = 3.
+- **Scen 35–36 · K-means.** Tilldela och flytta växlar i nio klick tills inga punkter byter kluster. Klustringen är exakt uträknad.
 
 ## Från PowerPoint till SCEN
 
-| Originalbild | SCEN | Vad eleverna arbetar med |
+| SCEN | Mall | Innehåll |
 |---|---|---|
-| 1–3 | 1–3 | Titelroboten, frågan om en katt och tre sätt att lära från data. |
-| 4–5 | 4–5 | Två sorters målvärden och skillnaden mellan träning, test och användning. |
-| 6–7 | 6–7 | Originalets sju märkta träningsbilder och fyra separata testbilder. |
-| 8–11 | 8–10 | Katt är positiv klass. Läs först en rad, sedan en kolumn. Rösta före uträkningen. |
-| 12–14 | 11–12 | Nakenkatten prövar klassens regler. Kuben leder vidare till algoritmerna. |
-| 15–16 | 13, 15 | En respektive flera indatavariabler. Vikter och konstantterm tänds i uttrycken. |
-| 17–18 | 18 | Gradientnedstigning och originalets diagram över linjer efter olika antal iterationer. |
-| 19–21 | 14–17, 19 | Alla fyra hus, de två första förutsägelserna och en tolkning av en möjlig modell. |
-| 22 | 20 | Linjär regression i Orange med Diabetes och instruktionen i Teams. |
-| 23–25 | 21–22 | Originalets rödblå punktfält. En fråga med en blå granne, sedan ett fall där k ändrar beslutet. |
-| 26–28 | 23–26 | Orange-aktivitet, originalmatrisens 683 prov, uträknat facit och rekommendationssystem med kNN. |
-| 29–30 | 27 | Sigmoidkurva, beslutsgräns och originalets modellvärde 0,40. |
-| 31–32 | 28–29 | Originalets robot och omärkta punktmoln öppnar samtalet om klustring. |
-| 33–38 | 30–31 | Tilldelning, flyttning och ny tilldelning på ett fast punktfält. Sedan avståndsformeln. |
-| 39 | 32–33 | Iris-aktiviteten följs av en ny avslutningsfråga om när artetiketter behövs. |
+| 1–3 | titel, text-bild, kort | Titel, *Vad är maskininlärning?*, de tre typerna |
+| 4–5 | bild-och-forklaring | Övervakad inlärning: klassificering och regression, sedan träning, testning och tillämpning |
+| 6–7 | inmatning (ny mall) | Träningsdata matas in i lådan; testbilder klassificeras |
+| 8–10 | begrepp-i-bild (ny mall) | Klassificeringsmatris, kattmatris, utvärderingsmått |
+| 11 | resonemang-i-bild | Uträkning av accuracy, precision och recall |
+| 12–13 | inmatning, fri | Tillämpning med nakenkatten; *Algoritm?* |
+| 14–23 | bild-och-forklaring, text-bild, formel | Algoritmer, linjär regression, gradientnedstigning, huspriser |
+| 24 | bild-och-forklaring | Aktivitet: linjär regression i Orange |
+| 25–29 | text-bild, resonemang-i-bild, bild-och-forklaring | Närmsta granne, kNN, Orange-aktivitet, Breast Cancer-matrisen |
+| 30 | bild-och-forklaring | Aktivitet: rekommendationssystem med kNN |
+| 31–32 | bild-och-forklaring, resonemang-i-bild | Logistisk regression |
+| 33–37 | bild-och-forklaring, resonemang-med-logg | Oövervakad inlärning, k-means, Iris-aktiviteten |
 
-**Bildregi.** I kNN-fälten följer markeringarna avstånden i originalets punktfigur. Rött och blått skiljs även med cirklar och romber. I k-means återkommer originalets 30 datapunkter. Två valda startcentrum, nya klustertilldelningar och medelpunkter är beräknade för utkastet. Ett spår visar hur varje centroid glider till gruppens medelpunkt. En ring markerar en datapunkt som bytt kluster. I Orange-matrisen och kattmatrisen går facit längs raderna i båda fallen.
+## Att bestämma tillsammans
 
-**Originalets övriga motiv.** Robotporträttet bakom definitionen, de horisontella banden med dataströmmar, personen framför en skärm, nätverket bakom algoritmerna och de böjda ljusbanorna bakom husen fungerar som kapitelmarkörer i PowerPointen. I det här utkastet får rubriken och temats bakgrund bära samma funktion. Kuben, djurfotografierna, Orange-symbolen, de två öppningsrobotarna och de figurer som bär data finns med. Pilar, etiketter, matrisrutor och flödesscheman har fått motsvarigheter i SCEN:s klicksteg, diagram och tabeller.
+1. **Orange-matrisen (scen 29).** Rättad: med elakartad som positiv klass pekar SP på 223 och SN på 435. I originalet var de omkastade.
+2. **Precision och recall (scen 10–11).** Recall har falskt negativa i nämnaren och precision är 2/3 ≈ 0,67.
+3. **K-means (scen 36).** Klustringen är exakt uträknad från originalets 30 punkter och två startcentroider. Det krävs fyra flyttar innan inga punkter byter kluster (2, 8 och 4 byten), så scenen har nio klicksteg i stället för fem. De extra stegen återanvänder originalets formuleringar.
+4. **Originalbilder som inte används:** bandbilden som kapitelmarkör, ljusbanorna bakom husexemplet, nätverksbilden på logistisk regression och kNN, originalets röda pilar (ersatta av mallarnas pilar).
+
+## Nya bilder
+
+De genererade bilderna ligger i `bilder/maskininlarning/` med prefixet `ny-`. Originalbilderna ligger kvar.
+
+| Bild | Fil |
+|---|---|
+| 1 Titel (bildregi, hero) | ny-titel |
+| 2 Vad är maskininlärning? | ny-vad-ar-ml |
+| 3 De tre typerna (band) | ny-tre-typer |
+| 4–5 Övervakad inlärning | ny-overvakad |
+| 6, 7, 12, 13 Lådan | ny-lada |
+| 6, 7, 12 Djurkort | ny-trana-1 … 7, ny-test-1 … 4, ny-nakenkatt (uppdelade ur ett rutnät) |
+| 18 Gradient descent | ny-gradient |
+| 25 Närmaste granne | ny-granne |
+| 33 Oövervakad inlärning | ny-oovervakad |
+
+Mallen *Bild och förklaring* ger nu breda fotografier en bildkolumn på upp till 740 px. Diagram (SVG) och bilder under 560 px behåller den gamla bredden, så andra presentationer påverkas inte.
 
 ## Bildprompter
 
-Prompterna är för alternativa bilder vid en senare bildsättning. Varje prompt kan användas separat. Text, klassetiketter, axlar och uträkningar sätts i presentationen.
+Bilderna i utkastet är originalets. Prompterna nedan ger en sammanhållen serie som passar temat *natt* (mörk marinblå bakgrund, turkos accent, varm bärnstensfärgad detalj). Prompterna är på engelska eftersom de flesta bildgeneratorer ger jämnast resultat så. Text, siffror och etiketter sätts alltid i presentationen, aldrig i bilden.
 
-### A · Titelbild till scen 1
+**Lägg till detta stilblock sist i varje prompt (utom djurfotona i C):**
 
-> Fotografera ett ljust arbetsbord i en svensk gymnasiesal snett ovanifrån. På bordet ligger lösa matta fotografier av olika katter och hundar, några redan sorterade i två högar. En hand håller ett nytt fotografi precis ovanför mellanrummet. Låt handen, fotografiet och de två högarna bilda ett tydligt blickfång. Naturligt sidoljus, dämpat blågrönt och varmt papper. Stående 4:5, motivet fungerar även beskuret till en kvadrat. Inga texter, logotyper, datorskärmar eller grafiska överlägg.
+> Style: cinematic editorial 3D illustration, deep midnight-navy background (#070D17), cool teal light (#3DD6D0) as the main accent with one small warm amber highlight (#FFB547), soft volumetric light, subtle film grain, calm and premium, lots of negative space. No text, no letters, no numbers, no logos, no watermark, no UI elements.
 
-### B · Modellens låda till scen 12
+Spara bilderna som PNG i `bilder/maskininlarning/` med filnamnen nedan och kör `python scripts/till-webp.py`. Originalbilderna ligger kvar tills vi bestämt att de ska bytas.
 
-> En enda liten genomskinlig kub av optiskt glas på ett mörkblått laboratoriebord. Inuti löper tunna ledningar med ett varmt ljus genom mitten. På bordet till vänster ligger en svagt oskarp djurbild som anknyter till bildklassificering. Studioporträtt av ett fysiskt föremål, ren silhuett, väl avskilt från bakgrunden. Kvadratiskt utsnitt, hela kuben synlig, ingen text, inga pilar eller logotyper.
+### A · Titelbild – scen 1 (`ny-titel.png`, 16:9)
 
-### C · Bildserie för träning, test och användning i scenerna 6, 7 och 11
+> A single small glowing glass cube floating in darkness on the right third of the frame. Hundreds of tiny photographs of cats and dogs drift towards it from the left like a slow stream of particles, becoming smaller and brighter as they approach. Inside the cube, faint lines of light form a pattern. The left half of the image stays dark and empty for the title.
 
-> Skapa ett enda naturtroget studiofoto av [DJUR]. Fotografera hela djuret i ögonhöjd på en matt varmvit bakgrund. Mjukt ljus från vänster, naturlig päls eller hud, samma kameravinkel och skala i hela serien. Lämna marginal runt öron, tassar och svans. Kvadratiskt format. Inga tillbehör, bokstäver, etiketter eller ramar.
+*Varför:* knyter titeln direkt till presentationens bärande bild – data som matas in i lådan.
 
-För träningsserien används fyra olika katter och tre olika hundar. För testserien används två nya katter och två nya hundar. För tillämpningen byts motivet ut mot en ljus nakenkatt med stora öron. Bygg korten med separata bilder så att text och facit går att ändra.
+### B · Lådan – scen 6, 7, 12 och 13 (`ny-lada.png`, 1:1, transparent bakgrund)
 
-### D · Huspriser i scenerna 14–19
+Den viktigaste bilden. Den används som algoritm i träningen och som tränad modell i testet, och den glöder i mallen när data matas in.
 
-> Redaktionellt arkitekturfotografi av en ordinär svensk villa med två plan och en liten utomhuspool vid altanen. Betrakta huset snett från trädgården så att både byggnadens volym och poolen går att uppfatta. Vardaglig miljö, mulet dagsljus, dämpade gröna och blå toner. Liggande 16:9, inga människor, prisetiketter, husnummer eller mäklarlogotyper.
+> A single cube-shaped machine learning model, front three-quarter view, centered, fully visible with even margins. Smoked dark glass with brushed metal edges. Inside, a dense lattice of fine teal light filaments and tiny nodes, brightest in the core, with one small amber spark at the center. A narrow intake slot on the left face. Product-render lighting, crisp edges, soft reflection underneath. Isolated on a transparent background (PNG with alpha), no floor, no shadow outside the cube.
 
-Bilden kan introducera de tre egenskaperna före hustabellen. Exakta mått och priser hämtas ur tabellen.
+*Tips:* klarar generatorn inte transparens, be om *“isolated on a pure black background”*. Jag kan frilägga bilden.
 
-### E · Irisprover vid aktiviteten i scen 32
+### C · Träning, test och tillämpning – scen 6, 7 och 12 (1:1, en bild per djur)
 
-> Makrofotografi ovanifrån av tre irisblommor lagda var för sig på ett mörkt provbord, med tydligt synliga kronblad och foderblad i något olika proportioner. En enkel linjal ligger bredvid som diskret storleksreferens utan läsbara siffror. Mjukt riktat dagsljus, realistiska växtdelar, naturvetenskaplig läroboksfotografi. Liggande 3:2. Inga artnamn, diagram eller tryckta etiketter.
+Korten i mallen har vit bakgrund, så en ljus och enhetlig studiomiljö ger en lugn serie. Generera bilderna en och en med samma grundprompt:
 
-## Redaktionell notering
+> Studio photograph of [ANIMAL], whole animal visible, sitting, eye level, centered with generous margin. Plain soft off-white seamless backdrop, soft diffused light from the left, gentle shadow, sharp focus on the eyes, natural fur. Square format. Consistent framing for a series. No props, no collar tags, no text.
 
-I kattexemplet är precisionen 2/3, avrundat cirka 67 %. Recall är TP / (TP + FN), vilket ger 2 / (2 + 0) = 100 %. Uttrycket med FP i nämnaren på originalbild 11 och avrundningen till 66 % har rättats efter avstämning med David.
+| Fil | [ANIMAL] |
+|---|---|
+| `trana-1-katt.png` | a grey tabby cat |
+| `trana-2-hund.png` | a golden retriever |
+| `trana-3-katt.png` | a black cat with green eyes |
+| `trana-4-hund.png` | a black-and-white border collie |
+| `trana-5-katt.png` | a ginger cat |
+| `trana-6-hund.png` | a brown dachshund |
+| `trana-7-katt.png` | a white Persian cat |
+| `test-1.png` | a fluffy beagle puppy |
+| `test-2.png` | a brown tabby cat lying down |
+| `test-3.png` | a small grey kitten |
+| `test-4.png` | **a tiny fawn chihuahua with large upright pointed ears, sitting upright with its tail curled around its paws, its compact silhouette resembling a cat** |
+| `nakenkatt.png` | a hairless Sphynx cat with large ears and wrinkled skin |
+
+*Varför chihuahuan ser ut så:* modellens fel ska kännas begripligt. Stora spetsiga öron och en kattlik sittställning gör att klassen förstår varför modellen tar miste.
+
+### D · Vad är maskininlärning? – scen 2 (`ny-vad-ar-ml.png`, 4:5)
+
+> A pair of hands, made of soft teal light, sorting a scattered pile of small photographs on a dark table into two neat stacks. One photo is held mid-air between the stacks. The scene suggests learning a rule from many examples rather than following instructions.
+
+### E · De tre typerna – scen 3 (`ny-tre-typer.png`, 3:1 bred banderoll)
+
+> A wide panoramic strip divided into three seamless zones from left to right. Left: small glowing tiles, each with a tiny colored tag attached (learning from labeled examples). Center: untagged glowing points that drift together into three loose groups (finding structure without labels). Right: a small glowing marble choosing a path through a simple maze, with a faint amber glow at the exit (learning from reward). Same lighting across the whole strip.
+
+### F · Övervakad inlärning – scen 4–5 (`ny-overvakad.png`, 4:5)
+
+> A teacher-like figure seen from behind, silhouetted, holding up one photo card with a small colored tag while a glowing cube on the desk in front of them receives a stream of similarly tagged cards. Warm desk lamp as the amber accent, everything else in cool teal and navy.
+
+### G · Gradientnedstigning – scen 18 (`ny-gradient.png`, 4:5)
+
+> A lone hiker with a small amber lantern descending a misty valley at night, taking careful steps downhill. The fog is so thick that only the slope right at their feet is visible. The terrain is a smooth curved landscape with faint teal contour lines, and the lowest point of the valley glows softly in the distance.
+
+*Varför:* modellen ser bara lutningen där den står och tar små steg nedåt mot det minsta felet.
+
+### H · Närmsta granne – scen 25 (`ny-granne.png`, 4:5)
+
+> Top-down view of a small night-time neighborhood. Houses have softly glowing roofs, some teal and some amber. One new house in the middle has an unlit roof. Faint circles of light spread from it to its three nearest neighbors.
+
+### I · Oövervakad inlärning – scen 33 (`ny-oovervakad.png`, 4:5)
+
+> Dozens of smooth pebbles, shells and glass beads without any labels on a dark surface. Without any hand touching them, they have drifted into three loose groups by shape and color. Soft teal light from above, one amber bead slightly apart from the groups.
+
+### J · Valfri: Rekommendationssystem – scen 30 (`ny-rekommendation.png`, 16:9)
+
+Originalet har ingen bild här. Om scenen behöver en:
+
+> A long shelf of blank film and music covers in muted colors stretching into darkness. A few covers that are similar to one highlighted cover glow teal, as if recommended. Left half of the frame dark for text.
+
+### Bilder som behålls
+
+- **Orange-symbolen** på aktivitetsbilderna. Den är verktygets egen symbol och visar direkt vilket program eleverna ska öppna.
+- **Diagram, matriser och tabeller** är ritade i SVG utifrån originalets data och ska inte ersättas av genererade bilder.

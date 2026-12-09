@@ -302,31 +302,31 @@ bakgrund: fokusljus
 
 ---
 
-[egen: bild-och-forklaring]
+[egen: begrepp-i-bild]
 rubrik: Exempel – Förutsäga huspriser
 text: y = w₁x₁ + w₂x₂ + w₃x₃ + b
-bild: bilder/maskininlarning/hustabell-fel-1.svg
-alt: Hustabellen med första huset markerat: 100 m², 4 rum, pool, 2500 tkr. Under tabellen jämförs verkligt pris 2500 tkr med förutsagt 1800 tkr; felet är 700 tkr.
+bild: bilder/maskininlarning/hustabell-fel-1-0.svg
+alt: Hustabellen med första huset markerat: 100 m², 4 rum, pool, 2500 tkr. Under tabellen visas det verkliga priset; det förutsagda priset och felet visas när felet beräknas.
 övergång: tona
 bakgrund: fokusljus
-- Startar slumpmässigt | Modellen sätter först vikterna och bias till slumpmässiga värden, t.ex.\\nw₁ = 10     w₂ = 50     w₃ = 500     b = 100
-- Beräknar felet | Modellen beräknar skillnaden mellan det verkliga priset och det förutsagda priset för det första huset:\\nVerkligt pris: 2500 tkr\\nFörutsagt pris: y = 10 · 100 + 50 · 4 + 500 · 1 + 100 = 1800 tkr\\nFel: 2500 − 1800 = 700
-- Justerar vikterna | Felet är positivt, vilket betyder att modellen underskattar. Vikterna ökas något till nästa iteration för att bättre anpassa sig till datan. Exempelvis:\\nw₁ = 12     w₂ = 80     w₃ = 600     b = 150
-- ↻ | Modellen går tillbaka till steg två och beräknar felet med de nya vikterna för nästa datapunkt (hus)
+- Startar slumpmässigt | bilder/maskininlarning/hustabell-fel-1-0.svg | Modellen sätter först vikterna och bias till slumpmässiga värden, t.ex.\\nw₁ = 10     w₂ = 50     w₃ = 500     b = 100
+- Beräknar felet | bilder/maskininlarning/hustabell-fel-1.svg | Modellen beräknar skillnaden mellan det verkliga priset och det förutsagda priset för det första huset:\\nVerkligt pris: 2500 tkr\\nFörutsagt pris: y = 10 · 100 + 50 · 4 + 500 · 1 + 100 = 1800 tkr\\nFel: 2500 − 1800 = 700
+- Justerar vikterna | bilder/maskininlarning/hustabell-fel-1.svg | Felet är positivt, vilket betyder att modellen underskattar. Vikterna ökas något till nästa iteration för att bättre anpassa sig till datan. Exempelvis:\\nw₁ = 12     w₂ = 80     w₃ = 600     b = 150
+- ↻ | bilder/maskininlarning/hustabell-fel-1.svg | Modellen går tillbaka till steg två och beräknar felet med de nya vikterna för nästa datapunkt (hus)
 
 ---
 
-[egen: bild-och-forklaring]
+[egen: begrepp-i-bild]
 rubrik: Exempel – Förutsäga huspriser
 text: y = w₁x₁ + w₂x₂ + w₃x₃ + b
-bild: bilder/maskininlarning/hustabell-fel-2.svg
-alt: Hustabellen med andra huset markerat: 80 m², 3 rum, ingen pool, 1800 tkr. Under tabellen jämförs verkligt pris 1800 tkr med förutsagt 1350 tkr; felet är 450 tkr.
+bild: bilder/maskininlarning/hustabell-fel-2-0.svg
+alt: Hustabellen med andra huset markerat: 80 m², 3 rum, ingen pool, 1800 tkr. Under tabellen visas det verkliga priset; det förutsagda priset och felet visas när felet beräknas.
 övergång: tona
 bakgrund: fokusljus
-- Nya vikter | w₁ = 12     w₂ = 80     w₃ = 600     b = 150
-- Beräknar felet | Skillnaden mellan verkligt pris och förutsagt pris för andra huset:\\nVerkligt pris: 1800 tkr\\nFörutsagt pris: y = 12 · 80 + 80 · 3 + 600 · 0 + 150 = 1350 tkr\\nFel: 1800 − 1350 = 450
-- Justerar vikterna | Modellen underskattar fortfarande och vikterna ökas ytterligare till nästa datapunkt. Exempelvis:\\nw₁ = 14     w₂ = 90     w₃ = 600     b = 180
-- ↻ | Denna process fortsätter tills alla datapunkter är analyserade och modellen har lärt sig att minimera felet
+- Nya vikter | bilder/maskininlarning/hustabell-fel-2-0.svg | w₁ = 12     w₂ = 80     w₃ = 600     b = 150
+- Beräknar felet | bilder/maskininlarning/hustabell-fel-2.svg | Skillnaden mellan verkligt pris och förutsagt pris för andra huset:\\nVerkligt pris: 1800 tkr\\nFörutsagt pris: y = 12 · 80 + 80 · 3 + 600 · 0 + 150 = 1350 tkr\\nFel: 1800 − 1350 = 450
+- Justerar vikterna | bilder/maskininlarning/hustabell-fel-2.svg | Modellen underskattar fortfarande och vikterna ökas ytterligare till nästa datapunkt. Exempelvis:\\nw₁ = 14     w₂ = 90     w₃ = 600     b = 180
+- ↻ | bilder/maskininlarning/hustabell-fel-2.svg | Denna process fortsätter tills alla datapunkter är analyserade och modellen har lärt sig att minimera felet
 > w₃ står kvar på 600 eftersom det andra huset saknar pool (x₃ = 0). Vid gradientnedstigning ändras en vikt bara när dess indata inte är 0.
 
 ---
@@ -368,8 +368,8 @@ bakgrund: fokusljus
 [egen: resonemang-i-bild]
 rubrik: Närmaste granne-klassificerare
 text: Vi tittar på följande dataset:
-bild: bilder/maskininlarning/granne-0.svg
-alt: Röda och blå träningspunkter och en ny vit datapunkt bland de blå.
+bild: bilder/maskininlarning/granne-data.svg
+alt: Röda och blå träningspunkter. Den nya datapunkten visas i nästa steg.
 övergång: tona
 bakgrund: fokusljus
 - Vilken klass skulle algoritmen ge denna datapunkt? | bilder/maskininlarning/granne-0.svg |
@@ -515,7 +515,11 @@ bild: bilder/maskininlarning/kluster-k3-0.svg
 alt: Ett punktmoln med vita datapunkter utan etiketter.
 övergång: tona
 bakgrund: fokusljus
-- k representerar antalet grupper (kluster) datan ska delas in i | bilder/maskininlarning/kluster-k3-1.svg | Här är k = 3 eftersom datan delas in i 3 kluster
+- k representerar antalet grupper (kluster) datan ska delas in i | bilder/maskininlarning/kluster-k3-0.svg |
+- | bilder/maskininlarning/kluster-k3-c1.svg |
+- | bilder/maskininlarning/kluster-k3-c2.svg |
+- | bilder/maskininlarning/kluster-k3-1.svg |
+- | bilder/maskininlarning/kluster-k3-1.svg | Här är k = 3 eftersom datan delas in i 3 kluster
 
 ---
 
@@ -523,8 +527,8 @@ bakgrund: fokusljus
 rubrik: K-means-algoritmen
 text: Först bestäms värdet på k (hur många kluster datan ska delas in i). Algoritmen placerar sedan k **centroider** slumpmässigt och upprepar följande steg:
 – En centroid är ett klusters mittpunkt (dvs. medelpunkten av alla datapunkter i klustret)
-bild: bilder/maskininlarning/kmeans-1.svg
-alt: Trettio vita datapunkter och två centroider, ett rött och ett blått kryss.
+bild: bilder/maskininlarning/kmeans-0.svg
+alt: Trettio vita datapunkter. Centroiderna sätts ut på nästa bild.
 övergång: tona
 bakgrund: fokusljus
 - 1. Tilldela | varje datapunkt det kluster vars centroid är närmast

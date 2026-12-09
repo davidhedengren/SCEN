@@ -11,8 +11,10 @@ Manuset bygger på David Hedengrens *Maskininlärning.pptx* och följer original
 - **Scen 13 · Tillämpning.** Nakenkatten passerar modellen.
 - **Scen 14 · Algoritm?** Lådan med frågan leder in i algoritmerna på scen 15.
 - **Scen 20–21 · Gradientnedstigning.** Linjen flyttas iteration för iteration. En felmätare visar hur medelkvadratfelet minskar: 48,7 → 19,8 → 5,6 → 1,2. Värdena är uträknade från diagrammets punkter och linjer.
-- **Scen 23–25 · Huspriser.** Först formeln efter träning och vad den förutsäger för alla fyra husen. Sedan markeras ett hus i taget, och felet visas som skillnaden mellan två staplar.
-- **Scen 29–30 · kNN.** Frågepunkten, sedan k = 1 och k = 3.
+- **Scen 23–25 · Huspriser.** Först formeln efter träning och vad den förutsäger för alla fyra husen. Sedan markeras ett hus i taget. Det verkliga priset syns direkt; det förutsagda priset och felet, skillnaden mellan staplarna, visas först när felet beräknas, som i originalet.
+- **Scen 29–30 · Närmaste granne och kNN.** Först bara träningsdatan, sedan frågepunkten, sedan svaret. På kNN-bilden k = 1 och k = 3.
+- **Scen 41 · K-means-klustring.** Klustren ringas in ett i taget, som i originalet, innan k = 3 förklaras.
+- **Scen 42 · K-means-algoritmen.** Bara datapunkterna syns. Centroiderna sätts ut när scen 43 börjar, efter texten om att vi sätter ut två centroider.
 - **Scen 33 · Facit.** Accuracy, precision och recall för Breast Cancer-matrisen, en i taget, med de använda rutorna tända.
 - **Scen 43 · K-means.** Den första tilldelningen visas som i originalet: tre exempelpunkter markeras en i taget, linjen till den röda och sedan den blå centroiden ritas, och punkten får sin färg. Därefter färgas resten. I nästa tilldelning pekar en pil först på en punkt som byter kluster. Sedan växlar tilldela och flytta tills inga punkter byter kluster. Klustringen är exakt uträknad.
 

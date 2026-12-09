@@ -432,12 +432,12 @@ bakgrund: fokusljus
 
 [två-tal]
 rubrik: Kan accuracy lura?
-text: 444 av de 683 tumörerna är godartade. En modell som alltid svarar ”godartad” får alltså hög accuracy utan att ha lärt sig något, och den hittar inte en enda elakartad tumör (recall = 0).
+text: Tänk dig 1 000 tumörer där 900 är godartade och 100 är elakartade. En modell som alltid svarar ”godartad” har rätt i nio fall av tio utan att ha lärt sig något.
 övergång: tona
 bakgrund: fokusljus
-- 96% | accuracy för modellen i Orange
-- 65% | accuracy för en modell som alltid svarar ”godartad”
-> 444/683 ≈ 0,650. När klasserna är olika stora säger accuracy lite om hur bra modellen är på den mindre klassen. Därför behövs precision och recall.
+- 90% | accuracy: 900 av 1 000 svar är rätt
+- 0% | recall: modellen hittar ingen av de 100 elakartade tumörerna
+> Ett tänkt exempel. Accuracy = 900/1000 = 0,90. Recall = 0/(0 + 100) = 0, eftersom alla 100 elakartade blir FN. Precision går inte att räkna ut, eftersom modellen aldrig svarar ”elakartad”. Ju ovanligare den ena klassen är, desto mer missvisande blir accuracy. I Breast Cancer-datasetet är 444 av 683 tumörer godartade, så samma knep ger där 65 %. Därför behövs precision och recall.
 
 ---
 

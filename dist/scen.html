@@ -5396,7 +5396,9 @@ function renderSlide(sl, i, deck, img) {
           const zm = p.length > 3 && /^utzoom\s*:/i.test(p[p.length - 1]) ? numericTuple(p.pop().replace(/^utzoom\s*:/i, ''), [50, 50, 4], 3) : null;
           const zoom = zoomAttr(zm);
           /* rörelse: skrivmaskin skriver fram stegets text tecken för tecken i snabb takt, som algoritmens tankar. Annars byts bara bilden. */
-          return `<figure class="image-step"${zoom}${steps ? st(bodyA === 'type' ? 'typefast' : 'none') : ''}><img src="${esc(img(p[1] || ''))}" alt="${esc(plain(p[0] || ''))}"><figcaption><b>${fmt(p[0] || '')}</b><span>${fmt(p.slice(2).join(' | '))}</span></figcaption></figure>`;
+          /* Utan etikett och text är steget tyst: det byter bara bild. Mallens CSS kan dölja raden med [data-tyst]. */
+          const tyst = !p[0] && !p.slice(2).join('').trim() ? ' data-tyst' : '';
+          return `<figure class="image-step"${zoom}${tyst}${steps ? st(bodyA === 'type' ? 'typefast' : 'none') : ''}><img src="${esc(img(p[1] || ''))}" alt="${esc(plain(p[0] || ''))}"><figcaption><b>${fmt(p[0] || '')}</b><span>${fmt(p.slice(2).join(' | '))}</span></figcaption></figure>`;
         }).join('') : '',
         prövningar: uses('prövningar') ? its.map(t => {
           const p = t.split('|').map(x => x.trim());

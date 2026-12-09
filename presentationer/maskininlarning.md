@@ -540,16 +540,30 @@ bild: bilder/maskininlarning/kmeans-1.svg
 alt: Trettio vita datapunkter och två centroider, ett rött och ett blått kryss.
 övergång: tona
 bakgrund: fokusljus
-- 1. Tilldela | bilder/maskininlarning/kmeans-2.svg | För varje datapunkt beräknas avståndet till samtliga centroider. Ofta används det euklidiska avståndet: d = √((xᵢ − x꜀)² + (yᵢ − y꜀)²), där (xᵢ, yᵢ) är datapunktens koordinater och (x꜀, y꜀) centroidens koordinater
+- 1. Tilldela | bilder/maskininlarning/kmeans-2-1.svg | För varje datapunkt beräknas avståndet till samtliga centroider.
+- 1. Tilldela | bilder/maskininlarning/kmeans-2-2.svg | Ofta används det euklidiska avståndet: d = √((xᵢ − x꜀)² + (yᵢ − y꜀)²), där (xᵢ, yᵢ) är datapunktens koordinater och (x꜀, y꜀) centroidens koordinater
+- | bilder/maskininlarning/kmeans-2-3.svg |
+- | bilder/maskininlarning/kmeans-2-4.svg |
+- | bilder/maskininlarning/kmeans-2-5.svg |
+- | bilder/maskininlarning/kmeans-2-6.svg |
+- | bilder/maskininlarning/kmeans-2-7.svg |
+- | bilder/maskininlarning/kmeans-2-8.svg |
+- | bilder/maskininlarning/kmeans-2-9.svg |
+- | bilder/maskininlarning/kmeans-2-10.svg |
+- | bilder/maskininlarning/kmeans-2-11.svg |
+- | bilder/maskininlarning/kmeans-2-12.svg |
+- | bilder/maskininlarning/kmeans-2.svg |
 - 2. Flytta | bilder/maskininlarning/kmeans-3.svg | Medelpunkten för de röda och blå datapunkterna beräknas och centroiderna flyttas till medelpunkten
-- 1. Tilldela | bilder/maskininlarning/kmeans-4.svg | Nu kan flera datapunkter vara närmare en annan centroid och byter därför kluster. Vi ser t.ex. att denna datapunkt nu tillhör det röda klustret
+- 1. Tilldela | bilder/maskininlarning/kmeans-4-1.svg | Nu kan flera datapunkter vara närmare en annan centroid och byter därför kluster. Vi ser t.ex. att denna datapunkt nu tillhör det röda klustret
+- | bilder/maskininlarning/kmeans-4-2.svg |
+- 1. Tilldela | bilder/maskininlarning/kmeans-4.svg | Efter att ha beräknat den närmsta centroiden för alla datapunkter igen kan det se ut såhär:
 - 2. Flytta | bilder/maskininlarning/kmeans-5.svg | Centroiderna flyttas återigen till medelpunkten av datapunkterna som tillhör det klustret
 - 1. Tilldela | bilder/maskininlarning/kmeans-6.svg | Nu kan flera datapunkter vara närmare en annan centroid och byter därför kluster.
 - 2. Flytta | bilder/maskininlarning/kmeans-7.svg | Centroiderna flyttas återigen till medelpunkten av datapunkterna som tillhör det klustret
 - 1. Tilldela | bilder/maskininlarning/kmeans-8.svg | Nu kan flera datapunkter vara närmare en annan centroid och byter därför kluster.
 - 2. Flytta | bilder/maskininlarning/kmeans-9.svg | Centroiderna flyttas återigen till medelpunkten av datapunkterna som tillhör det klustret
 - 1. Tilldela | bilder/maskininlarning/kmeans-10.svg | Återigen beräknas avståndet för varje datapunkt till samtliga centroider. Algoritmen är klar när inga datapunkter byter kluster och centroiderna slutar flytta på sig
-> Punkterna och startcentroiderna är originalets. Klustringen är exakt uträknad med euklidiskt avstånd: 2, 8 och 4 punkter byter kluster i de tre första omtilldelningarna, i den fjärde inga. Ringarna markerar punkter som bytt kluster sedan förra tilldelningen.
+> Punkterna och startcentroiderna är originalets. Klustringen är exakt uträknad med euklidiskt avstånd: 2, 8 och 4 punkter byter kluster i de tre första omtilldelningarna, i den fjärde inga. Ringarna markerar punkter som bytt kluster sedan förra tilldelningen. Den första tilldelningen visas som i originalet: tre exempelpunkter får en linje till varje centroid och sedan sin färg, därefter färgas resten.
 
 ---
 

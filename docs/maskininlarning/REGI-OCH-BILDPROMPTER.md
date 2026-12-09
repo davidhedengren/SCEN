@@ -14,7 +14,7 @@ Manuset bygger på David Hedengrens *Maskininlärning.pptx* och följer original
 - **Scen 23–25 · Huspriser.** Först formeln efter träning och vad den förutsäger för alla fyra husen. Sedan markeras ett hus i taget, och felet visas som skillnaden mellan två staplar.
 - **Scen 29–30 · kNN.** Frågepunkten, sedan k = 1 och k = 3.
 - **Scen 33 · Facit.** Accuracy, precision och recall för Breast Cancer-matrisen, en i taget, med de använda rutorna tända.
-- **Scen 43 · K-means.** Tilldela och flytta växlar i nio klick tills inga punkter byter kluster. Klustringen är exakt uträknad.
+- **Scen 43 · K-means.** Den första tilldelningen visas som i originalet: tre exempelpunkter markeras en i taget, linjen till den röda och sedan den blå centroiden ritas, och punkten får sin färg. Därefter färgas resten. I nästa tilldelning pekar en pil först på en punkt som byter kluster. Sedan växlar tilldela och flytta tills inga punkter byter kluster. Klustringen är exakt uträknad.
 
 ## Från PowerPoint till SCEN
 

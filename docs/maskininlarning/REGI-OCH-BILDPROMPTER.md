@@ -4,7 +4,7 @@ Manuset bygger på David Hedengrens *Maskininlärning.pptx* och följer original
 
 ## Klickregi
 
-- **Scen 7 · Träning.** Sju märkta bilder ligger i en hög. Varje klick skickar nästa bild med etikett längs pilen in i *Algoritm*-lådan, som lyser starkare för varje exempel.
+- **Scen 7 · Träning.** Sju märkta bilder ligger i en hög. Varje klick skickar nästa bild med etikett längs pilen, upp över *Algoritm*-lådan och ner i den. Lådan lyser starkare för varje exempel.
 - **Scen 8 · Testning.** Fyra bilder utan etikett passerar den tränade modellen och landar i en svarslista. Etiketten blir grön (✓) när svaret är rätt och röd (✗) när det är fel. Stanna vid den sista: chihuahuan klassas som *Katt*. Låt klassen se felet innan matrisen visas.
 - **Scen 9–11 · Matris och mått.** Ett begrepp per klick. Rutan i matrisen tänds, förklaringen fälls ut och tidigare begrepp tonas ned. På scen 10 visar en miniatyr av testsvaren varifrån siffrorna kommer.
 - **Scen 12 · Uträkning.** Accuracy, precision och recall räknas ut en rad i taget. Minimatrisen i hörnet tänder rutorna som formeln använder.

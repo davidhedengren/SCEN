@@ -47,6 +47,8 @@ bakgrund: fokusljus
 [avsnitt]
 etikett: Del 1
 rubrik: Övervakad inlärning
+bild: bilder/maskininlarning/ny-del-1.webp
+alt: En ström av märkta bildkort flyter in i den glödande lådan.
 övergång: svep
 bakgrund: nätverk
 
@@ -191,8 +193,8 @@ bakgrund: fokusljus
 rubrik: Algoritmer inom övervakad inlärning
 text: En **algoritm** är en tydlig och systematisk uppsättning av instruktioner eller regler som används för att lösa ett problem eller utföra en specifik uppgift.
 Inom övervakad inlärning används algoritmer som exempelvis
-bild: bilder/maskininlarning/natverk.webp
-alt: Ett nätverk av noder och förbindelser i blått och grönt.
+bild: bilder/maskininlarning/ny-algoritmer.webp
+alt: Lådan öppnas och fem symboler för algoritmer stiger upp ur den.
 övergång: tona
 bakgrund: fokusljus
 - Beslutsträd
@@ -206,6 +208,8 @@ bakgrund: fokusljus
 [avsnitt]
 etikett: Del 2
 rubrik: Linjär regression
+bild: bilder/maskininlarning/ny-del-2.webp
+alt: En rak ljusstråle går från lådan genom ett moln av lysande punkter.
 övergång: svep
 bakgrund: nätverk
 
@@ -214,8 +218,8 @@ bakgrund: nätverk
 [text-bild]
 rubrik: Linjär regression
 text: Linjär regression är en matematisk modell som används för att förutsäga ett **kontinuerligt värde** (output) baserat på en eller flera **indata** (input-variabler).
-bild: bilder/maskininlarning/natverk.webp
-alt: Ett nätverk av noder och förbindelser i blått och grönt.
+bild: bilder/maskininlarning/ny-linjar-regression.webp
+alt: En rak ljusstråle genom lysande punkter, med tunna trådar som visar avståndet från varje punkt till linjen.
 övergång: tona
 bakgrund: fokusljus
 - Inom maskininlärning används regression för att förutsäga värden där många variabler påverkar resultatet (exempelvis om vi ska förutsäga fastighetspriser)
@@ -341,6 +345,8 @@ bakgrund: nätverk
 [avsnitt]
 etikett: Del 3
 rubrik: Klassificering
+bild: bilder/maskininlarning/ny-del-3.webp
+alt: Kulor faller ner i lådan och sorteras i två skålar, en turkos och en bärnstensfärgad.
 övergång: svep
 bakgrund: nätverk
 
@@ -484,6 +490,8 @@ bakgrund: fokusljus
 [avsnitt]
 etikett: Del 4
 rubrik: Oövervakad inlärning
+bild: bilder/maskininlarning/ny-del-4.webp
+alt: Stenar, snäckor och glaskulor har samlats i tre grupper runt lådan.
 övergång: svep
 bakgrund: nätverk
 

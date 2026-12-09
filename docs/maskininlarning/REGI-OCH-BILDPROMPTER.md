@@ -44,8 +44,8 @@ Manuset bygger på David Hedengrens *Maskininlärning.pptx* och följer original
 2. **Precision och recall (scen 11–12).** Recall har falskt negativa i nämnaren och precision är 2/3 ≈ 0,67.
 3. **K-means (scen 43).** Klustringen är exakt uträknad från originalets 30 punkter och två startcentroider. Det krävs fyra flyttar innan inga punkter byter kluster (2, 8 och 4 byten), så scenen har nio klicksteg i stället för fem. De extra stegen återanvänder originalets formuleringar.
 4. **Nya faktabilder (scen 33–35).** Facit till Breast Cancer-matrisen, *Kan accuracy lura?* och *Precision eller recall – vilket är viktigast?*. Siffrorna kommer från matrisen: 444 av 683 tumörer är godartade, så en modell som alltid svarar ”godartad” får 65 % accuracy och recall 0.
-5. **Avsnittsbilder (scen 4, 16, 27, 39)** markerar de fyra delarna. De har animerad bakgrund tills kapitelbilderna (K nedan) är genererade.
-6. **Originalbilder som inte används:** bandbilden som kapitelmarkör, ljusbanorna bakom husexemplet, nätverksbilden på logistisk regression och kNN, originalets röda pilar (ersatta av mallarnas pilar). Nätverksbilden på scen 15 och 17 byts när L och M nedan är genererade.
+5. **Avsnittsbilder (scen 4, 16, 27, 39)** markerar de fyra delarna. Kapitelbilderna visar samma låda i fyra situationer.
+6. **Originalbilder som inte används:** bandbilden som kapitelmarkör, ljusbanorna bakom husexemplet, nätverksbilden på logistisk regression och kNN, originalets röda pilar (ersatta av mallarnas pilar). Nätverksbilden på scen 15 och 17 är ersatt av L och M nedan. Filen ligger kvar i mappen.
 
 ## Nya bilder
 
@@ -62,12 +62,15 @@ De genererade bilderna ligger i `bilder/maskininlarning/` med prefixet `ny-`. Or
 | 20 Gradientnedstigning | ny-gradient |
 | 28 Närmaste granne | ny-granne |
 | 40 Oövervakad inlärning | ny-oovervakad |
+| 4, 16, 27, 39 Kapitelbilder | ny-del-1 … 4 |
+| 15 Algoritmer | ny-algoritmer (beskuren till kvadrat, den tomma högra halvan borttagen) |
+| 17 Linjär regression | ny-linjar-regression |
 
 Mallen *Bild och förklaring* ger nu breda fotografier en bildkolumn på upp till 740 px. Diagram (SVG) och bilder under 560 px behåller den gamla bredden, så andra presentationer påverkas inte.
 
 ## Bildprompter
 
-Prompterna A–J är redan genererade. K–M återstår. Prompterna ger en sammanhållen serie som passar temat *natt* (mörk marinblå bakgrund, turkos accent, varm bärnstensfärgad detalj). Prompterna är på engelska eftersom de flesta bildgeneratorer ger jämnast resultat så. Text, siffror och etiketter sätts alltid i presentationen, aldrig i bilden.
+Alla bilder utom den valfria J är genererade. Prompterna ger en sammanhållen serie som passar temat *natt* (mörk marinblå bakgrund, turkos accent, varm bärnstensfärgad detalj). Prompterna är på engelska eftersom de flesta bildgeneratorer ger jämnast resultat så. Text, siffror och etiketter sätts alltid i presentationen, aldrig i bilden.
 
 **Lägg till detta stilblock sist i varje prompt (utom djurfotona i C):**
 

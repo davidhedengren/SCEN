@@ -22,12 +22,12 @@ hastighet: slow
 
 [text-bild]
 rubrik: Vad är maskininlärning?
-text: Maskininlärning är en gren av AI som skapar system som kan lära och förbättra sig baserat på data, utan uttrycklig programmering.
+text: Maskininlärning är en del av AI där datorn lär sig av data, i stället för att någon programmerar exakt vad den ska göra.
 bild: bilder/maskininlarning/ny-vad-ar-ml.webp
 alt: Två händer av ljus sorterar fotografier av katter och hundar i två högar.
 övergång: tona
 bakgrund: fokusljus
-- Dessa system använder sig av **mycket data** och avancerade algoritmer som kan identifiera mönster, göra förutsägelser och fatta beslut, utan mänsklig inblandning.
+- Systemen behöver **mycket data**. Med hjälp av algoritmer hittar de mönster, gör förutsägelser och fattar beslut, utan att en människa behöver hjälpa till.
 
 ---
 
@@ -38,9 +38,9 @@ alt: Märkta bilder, omärkta punkter som bildar grupper och en kula som hittar 
 band: ja
 övergång: tona
 bakgrund: fokusljus
-- Övervakad inlärning | Algoritmer tränas på märkt data, där rätt svar redan är känt.\\n• Använder indata och känd utdata (etiketter)\\nEx. Klassificering, regression
-- Oövervakad inlärning | Algoritmer söker efter dolda mönster och strukturer i omärkt data (inga fördefinierade etiketter)\\nEx. Klustring
-- Förstärknings­inlärning | Algoritmer lär sig genom interaktion med en dynamisk miljö.\\n• Baseras på belöningar och straff\\nEx. Spel och robotik
+- Övervakad inlärning | Algoritmen tränas på märkt data, alltså data där rätt svar redan finns.\\n• Varje exempel har ett känt svar (en etikett)\\nEx. Klassificering, regression
+- Oövervakad inlärning | Algoritmen letar själv efter mönster i data som saknar etiketter (det finns inga rätta svar)\\nEx. Klustring
+- Förstärknings­inlärning | Algoritmen lär sig genom att pröva sig fram i en miljö.\\n• Den får belöning när det går bra och straff när det går dåligt\\nEx. Spel och robotik
 
 ---
 
@@ -56,13 +56,13 @@ bakgrund: nätverk
 
 [egen: bild-och-forklaring]
 rubrik: Övervakad inlärning (Supervised learning)
-text: Övervakad inlärning används i problem som **klassificering** eller **regression**
+text: Övervakad inlärning används till två sorters problem: **klassificering** och **regression**
 bild: bilder/maskininlarning/ny-overvakad.webp
 alt: En person håller upp ett märkt fotografi av en hund medan märkta bilder strömmar in i en lysande kub.
 övergång: tona
 bakgrund: fokusljus
-- Klassificeringsproblem | Modellen förutsäger vilken **kategori** en given datapunkt tillhör, t.ex. e-postfiltrering, bildigenkänning, sentimentanalys
-- Regressionsproblem | Modellen förutsäger ett kontinuerligt **värde** baserat på indata, t.ex. att förutspå bostadspriser, antal klick i webbreklam, försäkringsersättningar osv
+- Klassificeringsproblem | Modellen avgör vilken **kategori** något hör till, t.ex. om ett mejl är skräppost, vad en bild föreställer eller om en recension är positiv eller negativ
+- Regressionsproblem | Modellen förutsäger ett **värde** (ett tal), t.ex. vad en bostad kostar, hur många som klickar på en annons eller hur stor en försäkringsersättning blir
 
 ---
 
@@ -72,17 +72,17 @@ bild: bilder/maskininlarning/ny-overvakad.webp
 alt: En person håller upp ett märkt fotografi av en hund medan märkta bilder strömmar in i en lysande kub.
 övergång: tona
 bakgrund: fokusljus
-- Träning | Algoritmen tränas på en stor mängd data där både in- och utdata är kända så att den kan lära sig att identifiera mönster och förstå sambandet mellan in- och utdata
-- Testning och utvärdering | Den tränade modellen testas på nya, okända data för att utvärdera dess prestanda och förmåga att göra korrekta förutsägelser.
-- Tillämpning | Den optimerade modellen kan sedan tillämpas på ny, osedd data för att lösa problem och fatta beslut baserade på nya inputdata.
+- Träning | Algoritmen tränas på många exempel där vi redan vet rätt svar. Den letar efter mönster och lär sig hur indata och utdata hänger ihop.
+- Testning och utvärdering | Modellen testas på ny data som den inte har sett förut, för att se hur bra den är på att göra förutsägelser.
+- Tillämpning | Nu kan modellen användas på riktigt. Den får ny data och gör förutsägelser eller fattar beslut utifrån den.
 
 ---
 
 [egen: inmatning]
 etikett: Träningsdata med etiketter (input)
 rubrik: Träning
-text: Datan delas slumpmässigt upp i träningsdata och testdata. (en vanlig fördelning är 80/20, alltså 80% av datan blir träningsdata och 20% testdata)
-Under träningsfasen matas algoritmen med input (data) och dess motsvarande output (etiketter) för att lära sig mönster och skapa en modell.
+text: Först delas datan slumpmässigt upp i träningsdata och testdata. Ofta blir 80% träningsdata och 20% testdata.
+Under träningen får algoritmen se varje exempel tillsammans med rätt svar (etiketten). Så lär den sig mönster och blir en modell.
 svar: Algoritm
 bild: bilder/maskininlarning/ny-lada.webp
 alt: En kub med kretsar som symboliserar algoritmen.
@@ -102,7 +102,7 @@ bakgrund: fokusljus
 [egen: inmatning]
 etikett: Testdata
 rubrik: Testning och utvärdering
-text: Under testfasen används den färdigtränade modellen för att göra förutsägelser på ny data (testdata), där modellens prestanda utvärderas.
+text: Nu får den färdigtränade modellen göra förutsägelser på testdatan, som den aldrig har sett. Vi jämför med rätt svar för att se hur bra modellen är.
 svar: Tränad modell
 bild: bilder/maskininlarning/ny-lada.webp
 alt: En kub med kretsar som symboliserar den tränade modellen.
@@ -118,41 +118,41 @@ bakgrund: fokusljus
 
 [egen: begrepp-i-bild]
 rubrik: Klassificeringsmatris (confusion matrix)
-text: En klassificeringsmatris används för att utvärdera hur bra en klassificeringsmodell presterar genom att **visa vad modellen har gjort rätt** och **vad den har gjort fel**. Den visar resultaten av en klassificeringsmodell i en matris med fyra delar:
+text: En klassificeringsmatris visar hur bra en modell är på att klassificera. Den visar **vad modellen har gjort rätt** och **vad den har gjort fel**, uppdelat i fyra rutor:
 bild: bilder/maskininlarning/matris-alla.svg
 alt: En matris med riktiga värden i raderna och förutsagda värden i kolumnerna: sant positiva, falskt negativa, falskt positiva och sant negativa.
 övergång: tona
 bakgrund: fokusljus
-- Sant positiva, SP (true positive, TP) | bilder/maskininlarning/matris-tp.svg | Detta är när modellen **korrekt förutspår en positiv klass**. Till exempel, om modellen förutspår att en patient har en sjukdom och patienten faktiskt har sjukdomen.
-- Sant negativa, SN (true negative, TN) | bilder/maskininlarning/matris-tn.svg | Detta är när modellen **korrekt förutspår en negativ klass**. Till exempel, om modellen förutspår att en patient inte har en sjukdom och patienten faktiskt inte har sjukdomen.
-- Falskt positiva, FP (false positive) | bilder/maskininlarning/matris-fp.svg | Detta är när modellen **felaktigt förutspår en positiv klass**. Till exempel, om modellen förutspår att en patient har en sjukdom men patienten faktiskt inte har sjukdomen. Detta kallas också för ett ”falskt larm”.
-- Falskt negativa, FN (false negative) | bilder/maskininlarning/matris-fn.svg | Detta är när modellen **felaktigt förutspår en negativ klass**. Till exempel, om modellen förutspår att en patient inte har en sjukdom men patienten faktiskt har sjukdomen. Detta kallas också för ett ”missat fall”.
+- Sant positiva, SP (true positive, TP) | bilder/maskininlarning/matris-tp.svg | Modellen säger **positiv, och det stämmer**. Exempel: modellen säger att patienten har sjukdomen, och det har patienten.
+- Sant negativa, SN (true negative, TN) | bilder/maskininlarning/matris-tn.svg | Modellen säger **negativ, och det stämmer**. Exempel: modellen säger att patienten inte har sjukdomen, och det har patienten inte.
+- Falskt positiva, FP (false positive) | bilder/maskininlarning/matris-fp.svg | Modellen säger **positiv, men det stämmer inte**. Exempel: modellen säger att patienten har sjukdomen, men patienten är frisk. Kallas också ”falskt larm”.
+- Falskt negativa, FN (false negative) | bilder/maskininlarning/matris-fn.svg | Modellen säger **negativ, men det stämmer inte**. Exempel: modellen säger att patienten är frisk, men patienten har sjukdomen. Kallas också ”missat fall”.
 > De engelska begreppen står inom parentes första gången. Därefter används de svenska förkortningarna SP, SN, FP och FN.
 
 ---
 
 [egen: begrepp-i-bild]
 rubrik: Klassificeringsmatris (confusion matrix)
-text: Vi tittar på en klassificeringsmatris för vår modell som klassificerar hundar och katter. Vi vill se hur bra modellen klassificerar katter, så vi kallar katter för den ”positiva” klassen.
+text: Nu gör vi en klassificeringsmatris för vår modell som skiljer på hundar och katter. Vi vill veta hur bra den är på att känna igen katter, så katt får vara den ”positiva” klassen.
 bild: bilder/maskininlarning/kattmatris-svar-alla.svg
 alt: Modellens svar på de fyra testbilderna (hund, katt, katt, och en chihuahua som felaktigt blev katt) ovanför kattmodellens matris: 2 sant positiva, 0 falskt negativa, 1 falskt positiv och 1 sant negativ.
 övergång: tona
 bakgrund: fokusljus
-- Sant positiva (SP) | bilder/maskininlarning/kattmatris-svar-tp.svg | Antalet gånger modellen klassificerade en katt (positiv klass) som en katt.
-- Sant negativa (SN) | bilder/maskininlarning/kattmatris-svar-tn.svg | Antalet gånger modellen klassificerade en hund (negativ klass) som en hund.
-- Falskt positiva (FP) | bilder/maskininlarning/kattmatris-svar-fp.svg | Antalet gånger modellen klassificerade en hund (negativ klass) som en katt (positiv klass)
-- Falskt negativa (FN) | bilder/maskininlarning/kattmatris-svar-fn.svg | Antalet gånger modellen klassificerade en katt (positiv klass) som en hund (negativ klass)
+- Sant positiva (SP) | bilder/maskininlarning/kattmatris-svar-tp.svg | Hur många katter modellen kallade katt.
+- Sant negativa (SN) | bilder/maskininlarning/kattmatris-svar-tn.svg | Hur många hundar modellen kallade hund.
+- Falskt positiva (FP) | bilder/maskininlarning/kattmatris-svar-fp.svg | Hur många hundar modellen kallade katt.
+- Falskt negativa (FN) | bilder/maskininlarning/kattmatris-svar-fn.svg | Hur många katter modellen kallade hund.
 
 ---
 
 [egen: begrepp-i-bild]
 rubrik: Utvärderingsmått
-text: För att mäta hur bra en modell presterar används olika utvärderingsmått. Vi kommer behandla:
+text: Det finns olika mått på hur bra en modell är. Vi går igenom tre:
 övergång: tona
 bakgrund: fokusljus
-- Accuracy | bilder/maskininlarning/matt-accuracy.svg | Accuracy mäter hur stor andel av modellens förutsägelser som är korrekta.
-- Precision | bilder/maskininlarning/matt-precision.svg | Precision mäter andelen av de förutspådda positiva fallen som faktiskt är korrekta. Med andra ord, det visar modellens **förmåga att undvika falska positiva**.
-- Recall | bilder/maskininlarning/matt-recall.svg | Recall mäter andelen av de faktiska positiva fallen som modellen korrekt identifierar. Alltså hur bra modellen är på att **undvika falska negativa**
+- Accuracy | bilder/maskininlarning/matt-accuracy.svg | Accuracy mäter hur stor andel av alla förutsägelser som är rätt.
+- Precision | bilder/maskininlarning/matt-precision.svg | Precision mäter hur ofta modellen har rätt när den säger positiv. Den visar hur bra modellen är på att **undvika falskt positiva**.
+- Recall | bilder/maskininlarning/matt-recall.svg | Recall mäter hur stor andel av alla positiva fall som modellen hittar. Den visar hur bra modellen är på att **undvika falskt negativa**.
 
 ---
 
@@ -163,15 +163,15 @@ alt: Kattmodellens klassificeringsmatris med 2 och 0 i översta raden och 1 och 
 övergång: tona
 bakgrund: fokusljus
 - Accuracy | bilder/maskininlarning/utrakning-1.svg | 75% av förutsägelserna var korrekta
-- Precision | bilder/maskininlarning/utrakning-2.svg | 67% av de som klassificerades som katter var faktiskt katter
-- Recall | bilder/maskininlarning/utrakning-3.svg | 100% av alla katter klassificerades rätt
+- Precision | bilder/maskininlarning/utrakning-2.svg | 67% av djuren som modellen kallade katt var katter
+- Recall | bilder/maskininlarning/utrakning-3.svg | Modellen hittade 100% av katterna
 > Precision är 2/3 ≈ 0,67. Recall har falskt negativa i nämnaren: 2 / (2 + 0) = 1.
 
 ---
 
 [egen: inmatning]
 rubrik: Tillämpning
-text: När en tränad modell har utvärderats kan den användas för att göra förutsägelser på ny data. Modellen analyserar inskickad input och genererar en output baserad på de mönster den har lärt sig under träningen.
+text: När modellen är testad kan den användas på ny data. Den får en indata och ger ett svar utifrån mönstren den lärde sig under träningen.
 svar: Tränad modell
 bild: bilder/maskininlarning/ny-lada.webp
 alt: En kub med kretsar som symboliserar den tränade modellen.
@@ -191,8 +191,8 @@ bakgrund: fokusljus
 
 [egen: bild-och-forklaring]
 rubrik: Algoritmer inom övervakad inlärning
-text: En **algoritm** är en tydlig och systematisk uppsättning av instruktioner eller regler som används för att lösa ett problem eller utföra en specifik uppgift.
-Inom övervakad inlärning används algoritmer som exempelvis
+text: En **algoritm** är en tydlig instruktion, steg för steg, för hur man löser ett problem eller gör en uppgift.
+Några algoritmer som används vid övervakad inlärning:
 bild: bilder/maskininlarning/ny-algoritmer.webp
 alt: Lådan öppnas och fem symboler för algoritmer stiger upp ur den.
 övergång: tona
@@ -217,12 +217,12 @@ bakgrund: nätverk
 
 [text-bild]
 rubrik: Linjär regression
-text: Linjär regression är en matematisk modell som används för att förutsäga ett **kontinuerligt värde** (output) baserat på en eller flera **indata** (input-variabler).
+text: Linjär regression är en matematisk modell som förutsäger ett **värde** (ett tal, t.ex. ett pris) utifrån en eller flera **indata**.
 bild: bilder/maskininlarning/ny-linjar-regression.webp
 alt: En rak ljusstråle genom lysande punkter, med tunna trådar som visar avståndet från varje punkt till linjen.
 övergång: tona
 bakgrund: fokusljus
-- Inom maskininlärning används regression för att förutsäga värden där många variabler påverkar resultatet (exempelvis om vi ska förutsäga fastighetspriser)
+- I maskininlärning används den när många saker påverkar resultatet, till exempel när man vill förutsäga vad ett hus kostar.
 
 ---
 
@@ -240,25 +240,25 @@ bakgrund: fokusljus
 [formel]
 rubrik: Linjär regression
 formel: y = w₁ · x₁ + w₂ · x₂ + w₃ · x₃ + ⋯ + wₙ · xₙ + b
-slutsats: Under träningen justerar modellen vikterna (w) och bias (b) för att minimera felet mellan förutsägelser och de verkliga värdena i träningsdatan.
+slutsats: Under träningen ändrar modellen vikterna (w) och bias (b) lite i taget, så att förutsägelserna hamnar så nära de verkliga värdena som möjligt.
 övergång: tona
 bakgrund: fokusljus
-- w₁ · x₁ + w₂ · x₂ + w₃ · x₃ + ⋯ + wₙ · xₙ | När vi har fler variabler i input, får varje variabel en tillhörande **vikt**, (w), som beskriver hur mycket den påverkar resultatet.
+- w₁ · x₁ + w₂ · x₂ + w₃ · x₃ + ⋯ + wₙ · xₙ | Med flera indata får varje indata en egen **vikt** (w). Vikten visar hur mycket den påverkar resultatet.
 - b | bias
 
 ---
 
 [egen: bild-och-forklaring]
 rubrik: Gradientnedstigning
-text: **Gradientnedstigning** (gradient descent) är en metod för att iterativt (gradvist) förbättra en AI-modell.
-Det är en av de mest grundläggande och effektiva optimeringsmetoderna som används för att träna modeller inom maskininlärning (inte bara vid regression)
+text: **Gradientnedstigning** (gradient descent) är ett sätt att göra en AI-modell lite bättre i taget.
+Det är en av de viktigaste metoderna för att träna modeller i maskininlärning, inte bara vid regression.
 bild: bilder/maskininlarning/ny-gradient.webp
 alt: En vandrare med lykta går nedför en dimmig sluttning mot dalens lysande botten.
 övergång: tona
 bakgrund: fokusljus
-- Startar slumpmässigt | Modellen börjar med att sätta vikterna (w) och bias (b) till slumpmässiga värden.
-- Justerar vikterna | Modellen beräknar åt vilket håll och hur mycket vikterna ska justeras baserat på den aktuella datapunkten för att minska felet mellan förutsägelsen och det verkliga värdet.
-- Itererar | När modellen behandlar nya datapunkter förbättras vikterna hela tiden och linjen anpassas gradvis bättre till datan.
+- Startar slumpmässigt | Modellen börjar med slumpmässiga värden på vikterna (w) och bias (b).
+- Justerar vikterna | Modellen jämför sin förutsägelse med det verkliga värdet för en datapunkt. Sedan räknar den ut hur vikterna ska ändras för att felet ska bli mindre.
+- Upprepar | Samma sak görs för nästa datapunkt, och nästa. Varje varv kallas en iteration. Vikterna blir bättre och linjen passar datan allt bättre.
 > När vikterna justeras efter en datapunkt i taget kallas metoden stokastisk gradientnedstigning.
 
 ---
@@ -282,7 +282,7 @@ formel: y = w₁x₁ + w₂x₂ + w₃x₃ + b
 slutsats: Formeln för linjär regression är: y = w₁x₁ + w₂x₂ + w₃x₃ + b
 övergång: tona
 bakgrund: fokusljus
-- y | Du vill bygga en modell för att förutsäga priset på ett hus (y) baserat på tre faktorer (x₁, x₂, x₃)
+- y | Du vill bygga en modell som förutsäger vad ett hus kostar (y) utifrån tre saker (x₁, x₂, x₃)
 - x₁ | Storlek i m²
 - x₂ | Antal rum
 - x₃ | Om det finns pool (1 = ja, 0 = nej)
@@ -295,7 +295,7 @@ bild: bilder/maskininlarning/hustabell.svg
 alt: Tabell med fyra hus: storlek, antal rum, pool och pris i tusentals kronor.
 övergång: tona
 bakgrund: fokusljus
-- Efter träning skulle formeln kunna se ut såhär: | bilder/maskininlarning/hustabell-modell.svg | y = 15x₁ + 120x₂ + 800x₃ + 200
+- Efter träningen kan formeln se ut så här: | bilder/maskininlarning/hustabell-modell.svg | y = 15x₁ + 120x₂ + 800x₃ + 200
 - Vilken faktor verkar påverka priset mest? | bilder/maskininlarning/hustabell-modell.svg |
 > Tabellen visar vad formeln förutsäger för de fyra husen: 2980, 1760, 3400 och 2030 tkr. Modellen ligger nära men träffar inte exakt.
 > Poolen har störst vikt (800), men storleken bidrar mest till priset: 15 · 100 = 1500 för ett hus på 100 m². En vikt måste jämföras med storleken på indatan.
@@ -309,10 +309,10 @@ bild: bilder/maskininlarning/hustabell-fel-1-0.svg
 alt: Hustabellen med första huset markerat: 100 m², 4 rum, pool, 2500 tkr. Under tabellen visas det verkliga priset; det förutsagda priset och felet visas när felet beräknas.
 övergång: tona
 bakgrund: fokusljus
-- Startar slumpmässigt | bilder/maskininlarning/hustabell-fel-1-0.svg | Modellen sätter först vikterna och bias till slumpmässiga värden, t.ex.\\nw₁ = 10     w₂ = 50     w₃ = 500     b = 100
-- Beräknar felet | bilder/maskininlarning/hustabell-fel-1.svg | Modellen beräknar skillnaden mellan det verkliga priset och det förutsagda priset för det första huset:\\nVerkligt pris: 2500 tkr\\nFörutsagt pris: y = 10 · 100 + 50 · 4 + 500 · 1 + 100 = 1800 tkr\\nFel: 2500 − 1800 = 700
-- Justerar vikterna | bilder/maskininlarning/hustabell-fel-1.svg | Felet är positivt, vilket betyder att modellen underskattar. Vikterna ökas något till nästa iteration för att bättre anpassa sig till datan. Exempelvis:\\nw₁ = 12     w₂ = 80     w₃ = 600     b = 150
-- ↻ | bilder/maskininlarning/hustabell-fel-1.svg | Modellen går tillbaka till steg två och beräknar felet med de nya vikterna för nästa datapunkt (hus)
+- Startar slumpmässigt | bilder/maskininlarning/hustabell-fel-1-0.svg | Modellen börjar med slumpmässiga värden på vikterna och bias, t.ex.\\nw₁ = 10     w₂ = 50     w₃ = 500     b = 100
+- Beräknar felet | bilder/maskininlarning/hustabell-fel-1.svg | Modellen räknar ut hur långt ifrån det verkliga priset den hamnar för det första huset:\\nVerkligt pris: 2500 tkr\\nFörutsagt pris: y = 10 · 100 + 50 · 4 + 500 · 1 + 100 = 1800 tkr\\nFel: 2500 − 1800 = 700
+- Justerar vikterna | bilder/maskininlarning/hustabell-fel-1.svg | Felet är positivt, alltså blev modellens pris för lågt. Därför ökas vikterna lite inför nästa hus, till exempel:\\nw₁ = 12     w₂ = 80     w₃ = 600     b = 150
+- ↻ | bilder/maskininlarning/hustabell-fel-1.svg | Modellen går tillbaka till steg två och räknar ut felet för nästa hus med de nya vikterna
 
 ---
 
@@ -324,9 +324,9 @@ alt: Hustabellen med andra huset markerat: 80 m², 3 rum, ingen pool, 1800 tkr. 
 övergång: tona
 bakgrund: fokusljus
 - Nya vikter | bilder/maskininlarning/hustabell-fel-2-0.svg | w₁ = 12     w₂ = 80     w₃ = 600     b = 150
-- Beräknar felet | bilder/maskininlarning/hustabell-fel-2.svg | Skillnaden mellan verkligt pris och förutsagt pris för andra huset:\\nVerkligt pris: 1800 tkr\\nFörutsagt pris: y = 12 · 80 + 80 · 3 + 600 · 0 + 150 = 1350 tkr\\nFel: 1800 − 1350 = 450
-- Justerar vikterna | bilder/maskininlarning/hustabell-fel-2.svg | Modellen underskattar fortfarande och vikterna ökas ytterligare till nästa datapunkt. Exempelvis:\\nw₁ = 14     w₂ = 90     w₃ = 600     b = 180
-- ↻ | bilder/maskininlarning/hustabell-fel-2.svg | Denna process fortsätter tills alla datapunkter är analyserade och modellen har lärt sig att minimera felet
+- Beräknar felet | bilder/maskininlarning/hustabell-fel-2.svg | Felet för det andra huset:\\nVerkligt pris: 1800 tkr\\nFörutsagt pris: y = 12 · 80 + 80 · 3 + 600 · 0 + 150 = 1350 tkr\\nFel: 1800 − 1350 = 450
+- Justerar vikterna | bilder/maskininlarning/hustabell-fel-2.svg | Priset blev fortfarande för lågt, så vikterna ökas lite till inför nästa hus, till exempel:\\nw₁ = 14     w₂ = 90     w₃ = 600     b = 180
+- ↻ | bilder/maskininlarning/hustabell-fel-2.svg | Så fortsätter det, hus efter hus, tills modellen har gått igenom all data och felen har blivit så små som möjligt
 > w₃ står kvar på 600 eftersom det andra huset saknar pool (x₃ = 0). Vid gradientnedstigning ändras en vikt bara när dess indata inte är 0.
 
 ---
@@ -354,38 +354,38 @@ bakgrund: nätverk
 
 [text-bild]
 rubrik: Närmaste granne-klassificerare
-text: En annan vanlig algoritm inom övervakad inlärning är **närmaste granne-klassificerare** och används oftast vid klassificeringsproblem (ibland även vid regression)
+text: En annan vanlig algoritm i övervakad inlärning är **närmaste granne-klassificeraren**. Den används mest för klassificering, men ibland också för regression.
 bild: bilder/maskininlarning/ny-granne.webp
 alt: Ett villaområde ovanifrån där ett nytt hus är förbundet med sina tre närmaste grannar.
 bild-vänster: ja
 övergång: svep
 bakgrund: fokusljus
-- Algoritmen, givet en input, väljer den klass som den närmaste datapunkten tillhör.
-- En av de enklaste klassificerarna eftersom den inte kräver någon träning.
+- En ny datapunkt får samma klass som den datapunkt som ligger närmast.
+- Den är en av de enklaste klassificerarna, eftersom den inte behöver någon träning.
 
 ---
 
 [egen: resonemang-i-bild]
 rubrik: Närmaste granne-klassificerare
-text: Vi tittar på följande dataset:
+text: Titta på den här datan:
 bild: bilder/maskininlarning/granne-data.svg
 alt: Röda och blå träningspunkter. Den nya datapunkten visas i nästa steg.
 övergång: tona
 bakgrund: fokusljus
-- Vilken klass skulle algoritmen ge denna datapunkt? | bilder/maskininlarning/granne-0.svg |
+- Vilken klass får den nya datapunkten? | bilder/maskininlarning/granne-0.svg |
 - Blå | bilder/maskininlarning/granne-1.svg | eftersom den närmaste grannen är blå
 
 ---
 
 [egen: resonemang-i-bild]
 rubrik: k närmaste grannar (kNN)
-text: k närmaste grannar (k-nearest neighbors, kNN) väljer den vanligaste klassen av **de k närmaste** datapunkterna.
+text: k närmaste grannar (k-nearest neighbors, kNN) tittar på **de k närmaste** datapunkterna och väljer den klass som är vanligast bland dem.
 bild: bilder/maskininlarning/knn-0.svg
 alt: Röda och blå träningspunkter och en ny vit datapunkt nära gränsen mellan dem.
 övergång: tona
 bakgrund: fokusljus
-- k = 1 | bilder/maskininlarning/knn-1.svg | Om vi väljer k = 1 klassificeras testdatan som röd
-- k = 3 | bilder/maskininlarning/knn-3.svg | Om vi väljer k = 3 klassificeras testdatan som blå
+- k = 1 | bilder/maskininlarning/knn-1.svg | Med k = 1 blir den nya datapunkten röd
+- k = 3 | bilder/maskininlarning/knn-3.svg | Med k = 3 blir den nya datapunkten blå
 
 ---
 
@@ -396,8 +396,8 @@ bild: bilder/maskininlarning/orange.webp
 alt: Orange-symbolen, en glad apelsin med glasögon.
 övergång: svep
 bakgrund: nätverk
-- Du kommer att arbeta med datasetet **”Breast Cancer Wisconsin”**, som är inbyggt i Orange.
-- Datasetet innehåller medicinsk information om tumörer från patienter och används för att förutsäga om en tumör är **godartad (benign)** eller **elakartad (malignant)** baserat på egenskaper hos cellerna i ett vävnadsprov.
+- Du ska arbeta med datasetet **”Breast Cancer Wisconsin”**, som finns inbyggt i Orange.
+- Datasetet innehåller uppgifter om tumörer hos patienter. Utifrån hur cellerna i ett vävnadsprov ser ut ska modellen avgöra om en tumör är **godartad (benign)** eller **elakartad (malignant)**.
 
 ---
 
@@ -408,10 +408,10 @@ bild: bilder/maskininlarning/orange-matris.svg
 alt: Klassificeringsmatris från Orange. Benign: 435 rätt och 9 som malign. Malign: 16 som benign och 223 rätt. Totalt 683.
 övergång: tona
 bakgrund: fokusljus
-- Sant positiva (SP) | Modellen klassificerar korrekt en tumör som elakartad (positiv)
-- Sant negativa (SN) | Modellen klassificerar korrekt en tumör som godartad (negativ)
-- Falskt positiva (FP) | Modellen klassificerar felaktigt en godartad tumör som elakartad
-- Falskt negativa (FN) | Modellen klassificerar felaktigt en elakartad tumör som godartad
+- Sant positiva (SP) | Modellen säger elakartad (positiv), och tumören är elakartad
+- Sant negativa (SN) | Modellen säger godartad (negativ), och tumören är godartad
+- Falskt positiva (FP) | Modellen säger elakartad, men tumören är godartad
+- Falskt negativa (FN) | Modellen säger godartad, men tumören är elakartad
 > Elakartad (malign) är positiv klass: SP = 223, SN = 435, FP = 9, FN = 16. I originalet satt SP och SN omkastade.
 > Facit: Accuracy = (223 + 435) / 683 = 658/683 ≈ 0,963. Precision = 223 / (223 + 9) = 223/232 ≈ 0,961. Recall = 223 / (223 + 16) = 223/239 ≈ 0,933.
 
@@ -424,7 +424,7 @@ alt: Breast Cancer-matrisen i miniatyr och uträkningen av accuracy, precision o
 övergång: tona
 bakgrund: fokusljus
 - Accuracy | bilder/maskininlarning/orange-utrakning-1.svg | 96% av förutsägelserna var korrekta
-- Precision | bilder/maskininlarning/orange-utrakning-2.svg | 96% av tumörerna som klassificerades som elakartade var elakartade
+- Precision | bilder/maskininlarning/orange-utrakning-2.svg | 96% av tumörerna som modellen kallade elakartade var elakartade
 - Recall | bilder/maskininlarning/orange-utrakning-3.svg | 93% av de elakartade tumörerna hittades
 > Rutorna som formeln använder tänds i matrisen: accuracy SP och SN, precision SP och FP, recall SP och FN.
 
@@ -471,9 +471,9 @@ bild: bilder/maskininlarning/sigmoid-formel.svg
 alt: En S-formad sigmoidkurva och formeln f(x) = 1 / (1 + e^(−x)).
 övergång: svep
 bakgrund: fokusljus
-- Logistisk regression används ofta för att dela in data i två klasser (binär klassificering). T.ex. om en tumör är elakartad eller godartad.
-- Den tar inputdata och använder en matematisk funktion som kallas sigmoid-funktion, eller logistisk funktion, för att beräkna **sannolikheten** att en datapunkt tillhör en viss klass.
-- I fallet med tumörerna klassificerar modellen en datapunkt som ”elakartad” (1) om sannolikheten är större än 50%, annars klassificeras den som ”godartad” (0).
+- Logistisk regression används ofta när något ska delas in i två klasser (binär klassificering), till exempel om en tumör är elakartad eller godartad.
+- Modellen räknar ut **sannolikheten** att en datapunkt tillhör en viss klass. Till det använder den sigmoidfunktionen, som också kallas den logistiska funktionen.
+- För tumörerna gäller: är sannolikheten större än 50% blir svaret ”elakartad” (1), annars ”godartad” (0).
 
 ---
 
@@ -503,19 +503,19 @@ bild: bilder/maskininlarning/ny-oovervakad.webp
 alt: Stenar, snäckor och glaspärlor som har grupperat sig i tre högar, och en orange pärla för sig själv.
 övergång: svep
 bakgrund: nätverk
-- Träning | Datan har inga fördefinierade etiketter eller kategorier.\\nAlgoritmen identifierar mönster och strukturer i datan.
-- Klustring | Algoritmer kan gruppera data i kluster baserat på likheter, vilket kan avslöja intressanta insikter och samband.
+- Träning | Datan har inga etiketter, alltså inga rätta svar.\\nAlgoritmen letar själv efter mönster i datan.
+- Klustring | Algoritmen delar in datan i grupper (kluster) där det som liknar varandra hamnar tillsammans. Då kan man upptäcka samband man inte kände till.
 
 ---
 
 [egen: resonemang-i-bild]
 rubrik: K-means-klustring
-text: K-means är en algoritm för **klustring**, en form av oövervakad inlärning som används för att dela in data i grupper baserat på likheter
+text: K-means är en algoritm för **klustring**. Den delar in data i grupper där punkterna liknar varandra.
 bild: bilder/maskininlarning/kluster-k3-0.svg
 alt: Ett punktmoln med vita datapunkter utan etiketter.
 övergång: tona
 bakgrund: fokusljus
-- k representerar antalet grupper (kluster) datan ska delas in i | bilder/maskininlarning/kluster-k3-0.svg |
+- k är antalet grupper (kluster) som datan ska delas in i | bilder/maskininlarning/kluster-k3-0.svg |
 - | bilder/maskininlarning/kluster-k3-c1.svg |
 - | bilder/maskininlarning/kluster-k3-c2.svg |
 - | bilder/maskininlarning/kluster-k3-1.svg |
@@ -525,15 +525,15 @@ bakgrund: fokusljus
 
 [egen: bild-och-forklaring]
 rubrik: K-means-algoritmen
-text: Först bestäms värdet på k (hur många kluster datan ska delas in i). Algoritmen placerar sedan k **centroider** slumpmässigt och upprepar följande steg:
-– En centroid är ett klusters mittpunkt (dvs. medelpunkten av alla datapunkter i klustret)
+text: Först väljer man k, alltså hur många kluster datan ska delas in i. Sedan placerar algoritmen ut k **centroider** på slumpmässiga platser och upprepar två steg:
+– En centroid är mittpunkten i ett kluster (medelpunkten av alla datapunkter i klustret)
 bild: bilder/maskininlarning/kmeans-0.svg
 alt: Trettio vita datapunkter. Centroiderna sätts ut på nästa bild.
 övergång: tona
 bakgrund: fokusljus
-- 1. Tilldela | varje datapunkt det kluster vars centroid är närmast
-- 2. Flytta | varje centroid till medelpunkten (genomsnittet) av alla datapunkter som tillhör det klustret
-- (För den här datamängden kanske 2 är ett bra värde på k, så vi sätter ut 2 centroider)
+- 1. Tilldela | varje datapunkt till klustret med den närmaste centroiden
+- 2. Flytta | varje centroid till mitten (medelpunkten) av datapunkterna i sitt kluster
+- (Här verkar k = 2 passa bra, så vi sätter ut 2 centroider)
 
 ---
 
@@ -544,8 +544,8 @@ bild: bilder/maskininlarning/kmeans-1.svg
 alt: Trettio vita datapunkter och två centroider, ett rött och ett blått kryss.
 övergång: tona
 bakgrund: fokusljus
-- 1. Tilldela | bilder/maskininlarning/kmeans-2-1.svg | För varje datapunkt beräknas avståndet till samtliga centroider.
-- 1. Tilldela | bilder/maskininlarning/kmeans-2-2.svg | Ofta används det euklidiska avståndet: d = √((xᵢ − x꜀)² + (yᵢ − y꜀)²), där (xᵢ, yᵢ) är datapunktens koordinater och (x꜀, y꜀) centroidens koordinater
+- 1. Tilldela | bilder/maskininlarning/kmeans-2-1.svg | För varje datapunkt räknar vi ut avståndet till alla centroider.
+- 1. Tilldela | bilder/maskininlarning/kmeans-2-2.svg | Avståndet räknas oftast med avståndsformeln (euklidiskt avstånd): d = √((xᵢ − x꜀)² + (yᵢ − y꜀)²), där (xᵢ, yᵢ) är datapunktens koordinater och (x꜀, y꜀) centroidens koordinater
 - | bilder/maskininlarning/kmeans-2-3.svg |
 - | bilder/maskininlarning/kmeans-2-4.svg |
 - | bilder/maskininlarning/kmeans-2-5.svg |
@@ -557,16 +557,16 @@ bakgrund: fokusljus
 - | bilder/maskininlarning/kmeans-2-11.svg |
 - | bilder/maskininlarning/kmeans-2-12.svg |
 - | bilder/maskininlarning/kmeans-2.svg |
-- 2. Flytta | bilder/maskininlarning/kmeans-3.svg | Medelpunkten för de röda och blå datapunkterna beräknas och centroiderna flyttas till medelpunkten
-- 1. Tilldela | bilder/maskininlarning/kmeans-4-1.svg | Nu kan flera datapunkter vara närmare en annan centroid och byter därför kluster. Vi ser t.ex. att denna datapunkt nu tillhör det röda klustret
+- 2. Flytta | bilder/maskininlarning/kmeans-3.svg | Vi räknar ut mitten av de röda och av de blå punkterna och flyttar centroiderna dit
+- 1. Tilldela | bilder/maskininlarning/kmeans-4-1.svg | Nu kan några datapunkter ligga närmare den andra centroiden, och då byter de kluster. Den här punkten hör till exempel nu till det röda klustret
 - | bilder/maskininlarning/kmeans-4-2.svg |
-- 1. Tilldela | bilder/maskininlarning/kmeans-4.svg | Efter att ha beräknat den närmsta centroiden för alla datapunkter igen kan det se ut såhär:
-- 2. Flytta | bilder/maskininlarning/kmeans-5.svg | Centroiderna flyttas återigen till medelpunkten av datapunkterna som tillhör det klustret
-- 1. Tilldela | bilder/maskininlarning/kmeans-6.svg | Nu kan flera datapunkter vara närmare en annan centroid och byter därför kluster.
-- 2. Flytta | bilder/maskininlarning/kmeans-7.svg | Centroiderna flyttas återigen till medelpunkten av datapunkterna som tillhör det klustret
-- 1. Tilldela | bilder/maskininlarning/kmeans-8.svg | Nu kan flera datapunkter vara närmare en annan centroid och byter därför kluster.
-- 2. Flytta | bilder/maskininlarning/kmeans-9.svg | Centroiderna flyttas återigen till medelpunkten av datapunkterna som tillhör det klustret
-- 1. Tilldela | bilder/maskininlarning/kmeans-10.svg | Återigen beräknas avståndet för varje datapunkt till samtliga centroider. Algoritmen är klar när inga datapunkter byter kluster och centroiderna slutar flytta på sig
+- 1. Tilldela | bilder/maskininlarning/kmeans-4.svg | När alla punkter har fått sin närmaste centroid igen ser det ut så här:
+- 2. Flytta | bilder/maskininlarning/kmeans-5.svg | Centroiderna flyttas igen till mitten av sitt kluster
+- 1. Tilldela | bilder/maskininlarning/kmeans-6.svg | Några punkter ligger nu närmare den andra centroiden och byter kluster.
+- 2. Flytta | bilder/maskininlarning/kmeans-7.svg | Centroiderna flyttas igen till mitten av sitt kluster
+- 1. Tilldela | bilder/maskininlarning/kmeans-8.svg | Några punkter ligger nu närmare den andra centroiden och byter kluster.
+- 2. Flytta | bilder/maskininlarning/kmeans-9.svg | Centroiderna flyttas igen till mitten av sitt kluster
+- 1. Tilldela | bilder/maskininlarning/kmeans-10.svg | Vi räknar ut avstånden igen. Nu byter ingen punkt kluster, och centroiderna står still. Då är algoritmen klar.
 > Punkterna och startcentroiderna är originalets. Klustringen är exakt uträknad med euklidiskt avstånd: 2, 8 och 4 punkter byter kluster i de tre första omtilldelningarna, i den fjärde inga. Ringarna markerar punkter som bytt kluster sedan förra tilldelningen. Den första tilldelningen visas som i originalet: tre exempelpunkter får en linje till varje centroid och sedan sin färg, därefter färgas resten.
 
 ---

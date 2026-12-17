@@ -345,7 +345,7 @@ bakgrund: fokusljus
 [egen: regression]
 rubrik: Vår modell efter fyra hus
 text: y = **15** · **x₁** + **100** · **x₂** + **650** · **x₃** + **200**
-etikett: Vi stannar efter ett varv. I praktiken går modellen ofta igenom alla hus flera gånger. För varje varv justeras vikterna och bias för att minska felen.
+etikett: Vi stannar efter ett varv. En riktig modell går ofta igenom alla hus om och om igen. Under träningen justeras vikterna och bias för att minska felen.
 bild: bilder/maskininlarning/hustabell-modell.svg
 alt: Verkliga och förutsagda priser för de fyra husen samt felet för varje hus i tusentals kronor.
 övergång: tona

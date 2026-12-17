@@ -276,16 +276,16 @@ bakgrund: fokusljus
 
 ---
 
-[formel]
-rubrik: Exempel – Förutsäga huspriser
-formel: y = w₁x₁ + w₂x₂ + w₃x₃ + b
-slutsats: Formeln för linjär regression är: y = w₁x₁ + w₂x₂ + w₃x₃ + b
+[egen: bild-och-forklaring]
+rubrik: Vad kostar ett hus?
+text: Vi tränar en enkel modell på fyra hus. Målet är att förutsäga priset på ett nytt hus med hjälp av tre indata.
+bild: bilder/maskininlarning/hustabell.svg
+alt: Fyra hus med kända försäljningspriser i tusentals kronor.
 övergång: tona
 bakgrund: fokusljus
-- y | Du vill bygga en modell som förutsäger vad ett hus kostar (y) utifrån tre saker (x₁, x₂, x₃)
-- x₁ | Storlek i m²
-- x₂ | Antal rum
-- x₃ | Om det finns pool (1 = ja, 0 = nej)
+- x₁ · Storlek | Det första huset är 100 m².
+- x₂ · Antal rum | Det har fyra rum.
+- x₃ · Pool | Vi skriver 1 för ja och 0 för nej. Det första huset har pool och får därför värdet 1.
 
 ---
 

@@ -119,6 +119,21 @@ assert.equal(Scen.normalizeImageDirection({imageDirection:{maxZoom:100}}).maxZoo
 assert.equal(Scen.normalizeImageDirection({imageDirection:{maxZoom:-1}}).maxZoom,1);
 console.log('OK: kompakt textband, maxzoom, manus-roundtrip och bevarade standardvärden.');
 
+const chapterSlide=Manus.parse(`[bildregi]
+etikett: Träna själv
+bild: test.png
+bildläge: vandring
+textband: kapitel
+återställ: nej
+- a | Kurs | 25 | 30 | 20 | 10 | Välj kurs`).slides[0];
+const chapterRound=Manus.parse(Manus.stringify({title:'Kapitel',slides:[chapterSlide]})).slides[0];
+assert.equal(chapterRound.imageDirection.copy,'chapter');
+const chapterHtml=Scen.renderSlide(chapterRound,0,deck);
+assert.match(chapterHtml,/data-guided-copy="chapter"/);
+assert.match(chapterHtml,/data-dramaturgy-state="overview"/);
+assert.match(chapterHtml,/data-dramaturgy-focus="1"/);
+assert.match(chapterHtml,/<span class="ir-chapter">Träna själv<\/span>/);
+
 const firstFocus=Manus.parse(`[bildregi]
 bild: test.png
 bildläge: vandring

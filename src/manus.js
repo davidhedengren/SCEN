@@ -89,7 +89,10 @@ const Manus = (() => {
         const target = s.imageDirection = s.imageDirection || {};
         if (['focus','start','end','safe','shade'].includes(field)) target[field] = v.split(/[\s,]+/).map(Number).filter(Number.isFinite);
         else if (field === 'maxZoom') target.maxZoom = Number(v.replace(',', '.'));
-        else if (field === 'copy') target.copy = ['kompakt','compact'].includes(v.toLowerCase()) ? 'compact' : 'normal';
+        else if (field === 'copy') {
+          const band = v.toLowerCase();
+          target.copy = ['kapitel','chapter'].includes(band) ? 'chapter' : ['kompakt','compact'].includes(band) ? 'compact' : 'normal';
+        }
         else if (field === 'startFocus') target.startFocus = yes(v);
         else if (field === 'restore') target.restore = !['nej','false','none'].includes(v.toLowerCase());
         else if (field === 'mode') target.mode = ({ hero:'hero',cinematic:'hero',detalj:'detail',detail:'detail',vandring:'guided',guided:'guided',spotlight:'spotlight',annotation:'spotlight',reveal:'reveal',mask:'reveal',levande:'live',live:'live' })[v.toLowerCase()] || 'hero';
@@ -219,7 +222,7 @@ const Manus = (() => {
     put('videoFocus', s.videoFocus);
     if ((s.image || s.video) && s.alt) put('alt', s.alt);
     if (L === 'bildregi' && s.imageDirection) Object.entries(IMAGE_DIRECTION_OUT).forEach(([field,label]) => {
-      const v=s.imageDirection[field]; if(v==null||v==='') return; out.push(`${label}: ${['restore','startFocus'].includes(field)?(v?'ja':'nej'):field==='copy'?(v==='compact'?'kompakt':'normal'):Array.isArray(v)?v.join(' '):v}`);
+      const v=s.imageDirection[field]; if(v==null||v==='') return; out.push(`${label}: ${['restore','startFocus'].includes(field)?(v?'ja':'nej'):field==='copy'?(v==='compact'?'kompakt':v==='chapter'?'kapitel':'normal'):Array.isArray(v)?v.join(' '):v}`);
     });
     if (L === 'egen' && s.imageDirection && Array.isArray(s.imageDirection.start) && s.imageDirection.start.length) out.push(`startutsnitt: ${s.imageDirection.start.join(' ')}`);
     if ((L === 'ordbild' || L === 'bildfält') && s.imageDirection && Array.isArray(s.imageDirection.focus) && s.imageDirection.focus.length) out.push(`fokuspunkt: ${s.imageDirection.focus.join(' ')}`);

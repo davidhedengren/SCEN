@@ -203,13 +203,18 @@
 .scen [data-guided-copy="compact"] .ir-detail b{font-size:25px}
 .scen [data-guided-copy="compact"] .ir-detail p{font-size:24px;line-height:1.25}
 .scen:has(.slide.active[data-guided-copy="compact"]) .sc-counter{right:40px;bottom:24px;padding:6px 10px;border-radius:8px;background:var(--bg);color:var(--muted);font-size:20px}
-/* Direkt visning behåller avsnittets etikett i fokusbandet. */
-.scen [data-guided-start="focus"] .ir-detail>div{padding:18px 26px;gap:30px;min-height:88px;border-radius:10px}
-.scen [data-guided-start="focus"] .ir-chapter{font:600 19px/1.2 var(--font);letter-spacing:.07em;color:var(--muted);max-width:22%;flex:none;border-right:1px solid var(--muted);padding-right:28px}
-.scen [data-guided-start="focus"] .ir-detail b{font:700 34px/1.1 var(--font-display,var(--font));letter-spacing:-.02em;max-width:36%}
-.scen [data-guided-start="focus"] .ir-detail p{font-size:29px;line-height:1.2}
-.scen [data-guided-start="focus"][data-guided-caption="bottom"] .ir-detail>div{padding-right:132px}
-.scen:has(.slide.active[data-guided-start="focus"]) .sc-counter{right:50px;bottom:43px;padding:6px 10px;background:var(--bg);color:var(--muted);font-size:22px;border-radius:8px}
+/* Kapitel behåller etiketten vid övergången från helbild till detalj. */
+.scen [data-guided-copy="chapter"] .ir-guided-frame{box-shadow:0 0 0 5000px rgba(4,9,16,.43)}
+.scen [data-guided-copy="chapter"] .ir-copy{left:32px;bottom:20px;width:max-content;max-width:calc(100% - 180px);min-height:0;gap:22px;padding:14px 20px;border-radius:10px}
+.scen [data-guided-copy="chapter"] .ir-copy h2,.scen [data-guided-copy="chapter"] .ir-copy h2.long{font-size:32px;max-width:none;flex:0 1 auto}
+.scen [data-guided-copy="chapter"] .ir-kicker{font:600 19px/1.2 var(--font);letter-spacing:.07em}
+.scen [data-guided-copy="chapter"] .ir-detail{left:32px;right:32px;bottom:20px}
+.scen :is([data-guided-start="focus"],[data-guided-copy="chapter"]) .ir-detail>div{padding:18px 26px;gap:30px;min-height:88px;border-radius:10px}
+.scen :is([data-guided-start="focus"],[data-guided-copy="chapter"]) .ir-chapter{font:600 19px/1.2 var(--font);letter-spacing:.07em;color:var(--muted);max-width:22%;flex:none;border-right:1px solid var(--muted);padding-right:28px}
+.scen :is([data-guided-start="focus"],[data-guided-copy="chapter"]) .ir-detail b{font:700 34px/1.1 var(--font-display,var(--font));letter-spacing:-.02em;max-width:36%}
+.scen :is([data-guided-start="focus"],[data-guided-copy="chapter"]) .ir-detail p{font-size:29px;line-height:1.2}
+.scen :is([data-guided-start="focus"],[data-guided-copy="chapter"])[data-guided-caption="bottom"] .ir-detail>div{padding-right:132px}
+.scen:has(.slide.active:is([data-guided-start="focus"],[data-guided-copy="chapter"])) .sc-counter{right:50px;bottom:43px;padding:6px 10px;background:var(--bg);color:var(--muted);font-size:22px;border-radius:8px}
 .scen [data-body-motion="none"] .ir-guided-frame,.scen.static .ir-guided-frame{transition:none!important}
 @media(prefers-reduced-motion:reduce){.scen .ir-guided-frame{transition:none!important}}
 .scen [data-layout="bildregi"][data-image-mode="reveal"] .ir-detail{z-index:4;transform:none;background-color:#0d1118;background-image:linear-gradient(135deg,rgba(255,255,255,.035),transparent 52%),linear-gradient(90deg,transparent 0 92%,rgba(255,255,255,.045));border-right:1px solid rgba(255,255,255,.12);opacity:1!important}

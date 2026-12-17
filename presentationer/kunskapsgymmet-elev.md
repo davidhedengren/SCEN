@@ -16,37 +16,69 @@ rubrikrörelse: ingen
 
 [bildregi]
 etikett: 01 · TRÄNA SJÄLV
-rubrik: Välj kurs på startsidan
-bild: bilder/verktygspresentation/vandring/kg-bas-kursval.webp
-alt: Välj kurs på startsidan. Vi börjar med Fysik nivå 1. Du kan träna utan ett pass från läraren.
+rubrik: På startsidan hittar du dina kurser
+bild: bilder/verktygspresentation/vandring/kg-bas-start.webp
+alt: På startsidan hittar du dina kurser. Under Din träning ser du först matematikkurserna.
 bildläge: vandring
-direktfokus: ja
+steg: nej
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Välj din kurs | 31.62 | 50 | 36.75 | 18.89 | Vi börjar med Fysik nivå 1. Du kan träna utan ett pass från läraren.
-> Första gången väljer du Elev. Du kan också ange skola och klass. Vi börjar med egen träning utan tilldelat pass. Bläddra nedåt på startsidan för att hitta fysikkurserna.
+> Under Din träning ser du först matematikkurserna. Första gången väljer du Elev. Du kan också ange skola och klass. Visa var kurserna börjar och bläddra sedan ned till fysik.
 
 ---
 
 [bildregi]
 etikett: 01 · TRÄNA SJÄLV
-rubrik: Välj s–t-diagram i kapitlet Rörelse
-bild: bilder/verktygspresentation/vandring/kg-bas-omrade.webp
-alt: Välj s–t-diagram i kapitlet Rörelse. Välj s–t-diagram för att få den första uppgiften.
+rubrik: Längre ned på sidan finns fysikkurserna
+bild: bilder/verktygspresentation/vandring/kg-bas-kursval.webp
+alt: Längre ned på sidan finns fysikkurserna. Vi börjar med Fysik nivå 1. Du kan träna utan ett pass från läraren.
 bildläge: vandring
-direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Öppna Rörelse | 40.3 | 42.2 | 54 | 25.8 | Välj s–t-diagram för att få den första uppgiften.
-> Öppna kapitlet Rörelse och visa områdena. Det går att börja direkt på ett område. Vi kommer tillbaka till Genomgångar senare.
+- steg1 | Välj din kurs | 31.62 | 50 | 36.75 | 18.89 | Vi börjar med Fysik nivå 1. Du kan träna utan ett pass från läraren.
+> Vi börjar med egen träning utan tilldelat pass. Peka ut Fysik nivå 1 till vänster.
+
+---
+
+[bildregi]
+etikett: 01 · TRÄNA SJÄLV
+rubrik: På kurssidan väljer du kapitel
+bild: bilder/verktygspresentation/vandring/kg-bas-kapitel.webp
+alt: På kurssidan väljer du kapitel. I varje kapitel finns genomgångar och områden du kan träna på.
+bildläge: vandring
+återställ: nej
+textband: kapitel
+maxzoom: 1.35
+beskärning: cover
+övergång: tona
+rubrikrörelse: ingen
+- steg1 | Öppna Rörelse | 40.31 | 50.03 | 54.13 | 7.1 | I varje kapitel finns genomgångar och områden du kan träna på.
+> Följ kapitlen nedåt i listan. Vi ska ta reda på hur snabbt ett föremål rör sig.
+
+---
+
+[bildregi]
+etikett: 01 · TRÄNA SJÄLV
+rubrik: Vad vill du träna på i Rörelse?
+bild: bilder/verktygspresentation/vandring/kg-bas-omrade.webp
+alt: Vad vill du träna på i Rörelse? Den första uppgiften öppnas när du väljer området.
+bildläge: vandring
+återställ: nej
+textband: kapitel
+maxzoom: 1.55
+beskärning: cover
+övergång: tona
+rubrikrörelse: ingen
+- steg1 | Välj s–t-diagram | 39 | 49.94 | 13.71 | 6.44 | Den första uppgiften öppnas när du väljer området.
+> Visa Genomgångar överst och de olika områdena nedanför. Börja med ett område och återkom till genomgångarna efter uppgiften.
 
 ---
 
@@ -54,30 +86,28 @@ rubrikrörelse: ingen
 etikett: 01 · TRÄNA SJÄLV
 rubrik: Hur snabbt rör sig föremålet?
 bild: bilder/verktygspresentation/vandring/kg-st-uppgift.webp
-alt: Hur snabbt rör sig föremålet? Läs av läget vid 0 och 6 sekunder. Vad har förändrats?
+alt: Hur snabbt rör sig föremålet? Vilket läge har föremålet vid 0 sekunder och vid 6 sekunder?
 bildläge: vandring
-direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.86
+textband: kapitel
+maxzoom: 1.8
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Hur snabbt rör sig föremålet? | 50 | 48.4 | 31 | 32 | Läs av läget vid 0 och 6 sekunder. Vad har förändrats?
+- steg1 | Läs av diagrammet | 50 | 48.4 | 31 | 32 | Vilket läge har föremålet vid 0 sekunder och vid 6 sekunder?
 > Ge eleverna tid att läsa av båda axlarna i uppgift 3.242. Fråga var linjen börjar och slutar. Låt dem göra en egen uträkning på papper innan du visar ledtråden.
 
 ---
 
 [bildregi]
 etikett: 01 · TRÄNA SJÄLV
-rubrik: Ta hjälp utan att se lösningen
+rubrik: Under svarsfältet kan du be om hjälp
 bild: bilder/verktygspresentation/vandring/kg-st-ledtrad-knapp.webp
-alt: Ta hjälp utan att se lösningen. Välj Visa ledtråd om du vill ha hjälp med nästa steg.
+alt: Under svarsfältet kan du be om hjälp. Välj Visa ledtråd om du vill ha hjälp med nästa steg.
 bildläge: vandring
-direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.35
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
@@ -94,8 +124,8 @@ alt: Räkna från startläget. Föremålet har flyttat sig 25 − 4 = 21 meter.
 bildläge: vandring
 direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
@@ -112,8 +142,8 @@ bild: bilder/verktygspresentation/vandring/kg-st-svara-xp.webp
 alt: Vad händer när du väljer Kontrollera? Ett grönt fält visar att svaret är rätt. Följ XP-mätaren högst upp.
 bildläge: vandring
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
@@ -128,16 +158,16 @@ filmsteg: spela
 etikett: 01 · TRÄNA SJÄLV
 rubrik: Se resultatet och öppna lösningen
 bild: bilder/verktygspresentation/vandring/kg-st-ratt.webp
-alt: Se resultatet och öppna lösningen. Med ledtråd får vi halva poängen. Välj Visa lösning för att jämföra.
+alt: Se resultatet och öppna lösningen. Ledtråden halverar poängen. Välj Visa lösning för att jämföra.
 bildläge: vandring
 direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Rätt svar ger 4 XP här | 50 | 78.6 | 53.6 | 15.4 | Med ledtråd får vi halva poängen. Välj Visa lösning för att jämföra.
+- steg1 | Vi får 4 XP | 50 | 78.6 | 53.6 | 15.4 | Ledtråden halverar poängen. Välj Visa lösning för att jämföra.
 > Belöningen beror på uppgiften och vilket stöd du har använt. Här går elevens totala XP från 560 till 564. XP är träningspoäng. Välj Visa lösning även om svaret blev rätt.
 
 ---
@@ -148,14 +178,14 @@ rubrik: Varför blir det inte 25 delat med 6?
 bild: bilder/verktygspresentation/vandring/kg-st-losning.webp
 alt: Varför blir det inte 25 delat med 6? Förändringen i läge delad med tiden ger (25 − 4) / 6 = 3,5 m/s.
 bildläge: vandring
-direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
 - steg1 | Jämför med din uträkning | 50 | 73 | 51.8 | 32 | Förändringen i läge delad med tiden ger (25 − 4) / 6 = 3,5 m/s.
+- steg2 | Tillbaka till kursen | 24.42 | 4.28 | 5.3 | 5.2 | Välj Avsluta uppe till vänster. Vi ska titta på ett löst exempel i samma kapitel.
 > Be en elev förklara varför 25 delat med 6 blir fel. 25 meter är slutläget. Förflyttningen är 21 meter. Visa hur den fullständiga lösningen förklarar skillnaden. Välj Avsluta uppe till vänster för att återgå till kursen.
 
 ---
@@ -166,10 +196,9 @@ rubrik: Hitta ett löst exempel i samma kapitel
 bild: bilder/verktygspresentation/vandring/kg-st-genomgang-knapp.webp
 alt: Hitta ett löst exempel i samma kapitel. Öppna Genomgångar i kapitlet Rörelse.
 bildläge: vandring
-direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
@@ -180,14 +209,30 @@ rubrikrörelse: ingen
 
 [bildregi]
 etikett: 01 · TRÄNA SJÄLV
+rubrik: Bläddra bland genomgångarna
+bild: bilder/verktygspresentation/vandring/kg-st-bladdra.webp
+alt: Bläddra bland genomgångarna. Välj den femte genomgången, Läs ett läge–tid-diagram.
+bildläge: vandring
+återställ: nej
+textband: kapitel
+maxzoom: 1.35
+beskärning: cover
+övergång: tona
+rubrikrörelse: ingen
+- steg1 | Bläddra med högerpilen | 68.56 | 17.67 | 3.25 | 5.78 | Välj den femte genomgången, Läs ett läge–tid-diagram.
+> Använd högerpilen i fönstret för att gå till den femte av sex genomgångar. I presentationen hoppar vi direkt dit.
+
+---
+
+[bildregi]
+etikett: 01 · TRÄNA SJÄLV
 rubrik: Läs ett läge–tid-diagram
 bild: bilder/verktygspresentation/vandring/kg-st-genomgang.webp
 alt: Läs ett läge–tid-diagram. Efter 4 sekunder är läget 8 meter. Vilken hastighet har vagnen?
 bildläge: vandring
-direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
@@ -204,8 +249,8 @@ alt: Repetera metoden och träna vidare. 8 / 4 = 2 m/s. Välj Träna det här f�
 bildläge: vandring
 direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
@@ -230,10 +275,9 @@ rubrik: Hitta tränaren på kurssidan
 bild: bilder/verktygspresentation/vandring/kg-bas-tranare-knapp.webp
 alt: Hitta tränaren på kurssidan. Välj Visa passet för att se vad tränaren föreslår.
 bildläge: vandring
-direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
@@ -248,10 +292,9 @@ rubrik: Se förslaget och välj kapitel
 bild: bilder/verktygspresentation/vandring/kg-kurs.webp
 alt: Se förslaget och välj kapitel. Välj kapitel med Ändra. Byt pass visar fler sätt att träna.
 bildläge: vandring
-direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
@@ -268,8 +311,8 @@ alt: Vilket pass passar dig? Välj Teknikpass. Repetitionspass tar upp sådant d
 bildläge: vandring
 direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
@@ -280,19 +323,19 @@ rubrikrörelse: ingen
 
 [bildregi]
 etikett: 02 · NÄSTA PASS
-rubrik: Hitta uppdragsboken och din utveckling
+rubrik: Hitta uppdragsboken på kurssidan
 bild: bilder/verktygspresentation/vandring/kg-kurs.webp
-alt: Hitta uppdragsboken och din utveckling. Öppna boken för dagens uppdrag. Utveckling visar hur det går i hela kursen.
+alt: Hitta uppdragsboken på kurssidan. Välj bokomslaget till höger om tränarens förslag för att se dagens uppdrag.
 bildläge: vandring
 direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.25
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Två sätt att följa träningen | 73.6 | 28.8 | 26.5 | 16.4 | Öppna boken för dagens uppdrag. Utveckling visar hur det går i hela kursen.
-> Peka ut bokomslaget vid tränaren och länken Utveckling vid elevens nivå. Vi börjar med boken.
+- steg1 | Öppna uppdragsboken | 63.44 | 28.22 | 5.5 | 13.78 | Välj bokomslaget till höger om tränarens förslag för att se dagens uppdrag.
+> Stäng listan över pass och peka ut bokomslaget bredvid tränarens förslag.
 
 ---
 
@@ -302,15 +345,32 @@ rubrik: Följ dagens uppdrag i uppdragsboken
 bild: bilder/verktygspresentation/vandring/kg-uppdragsbok.webp
 alt: Följ dagens uppdrag i uppdragsboken. Du har klarat 2 av 5 uppgifter. Välj Fortsätt för att göra nästa.
 bildläge: vandring
-direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Uppdragsboken | 50 | 49.6 | 60 | 64 | Du har klarat 2 av 5 uppgifter. Välj Fortsätt för att göra nästa.
+- steg1 | Dagens huvuduppdrag | 35.31 | 46.89 | 26.38 | 18.59 | Du har klarat 2 av 5 uppgifter. Välj Fortsätt för att göra nästa.
 > Öppna boken via omslaget vid tränaren. Fortsätt tar dig till träningen. På högersidan finns fler uppdrag med egna mål och belöningar. Under boken kan du bläddra mellan dagar.
+
+---
+
+[bildregi]
+etikett: 02 · NÄSTA PASS
+rubrik: Tillbaka på kurssidan
+bild: bilder/verktygspresentation/vandring/kg-kurs.webp
+alt: Tillbaka på kurssidan. Här kan du följa dina framsteg i hela kursen.
+bildläge: vandring
+direktfokus: ja
+återställ: nej
+textband: kapitel
+maxzoom: 1.2
+beskärning: cover
+övergång: tona
+rubrikrörelse: ingen
+- steg1 | Välj Utveckling | 82.69 | 24.56 | 6.2 | 4.8 | Här kan du följa dina framsteg i hela kursen.
+> Stäng uppdragsboken. Titta på rutan till höger om boken, vid elevens nivå.
 
 ---
 
@@ -320,10 +380,9 @@ rubrik: Se vad du har tränat på
 bild: bilder/verktygspresentation/vandring/kg-utveckling.webp
 alt: Se vad du har tränat på. Växla mellan Grunderna, Tillämpning och Utmaning för att följa dina framsteg.
 bildläge: vandring
-direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
@@ -335,14 +394,31 @@ rubrikrörelse: ingen
 
 [bildregi]
 etikett: 02 · NÄSTA PASS
+rubrik: Hitta topplistan på kurssidan
+bild: bilder/verktygspresentation/vandring/kg-kurs.webp
+alt: Hitta topplistan på kurssidan. Knappen finns högst upp, bredvid ditt konto.
+bildläge: vandring
+direktfokus: ja
+återställ: nej
+textband: kapitel
+maxzoom: 1.2
+beskärning: cover
+övergång: tona
+rubrikrörelse: ingen
+- steg1 | Öppna Topplistan | 77.14 | 3.78 | 7.96 | 5.11 | Knappen finns högst upp, bredvid ditt konto.
+> Stäng Min utveckling. Visa var Topplistan finns bredvid kontoknappen högst upp.
+
+---
+
+[bildregi]
+etikett: 02 · NÄSTA PASS
 rubrik: Välj vad du vill se på topplistan
 bild: bilder/verktygspresentation/vandring/kg-topplista.webp
 alt: Välj vad du vill se på topplistan. Visa dagens, veckans eller månadens XP, eller se alla tiders resultat.
 bildläge: vandring
-direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
@@ -360,8 +436,8 @@ alt: Jämför klassernas träning. Här ser du klassens samlade XP och hur mång
 bildläge: vandring
 direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
@@ -373,10 +449,44 @@ rubrikrörelse: ingen
 [avsnitt]
 etikett: 03 · HJÄLPMEDEL
 rubrik: Vad kan jag ta hjälp av?
-text: Vi öppnar en uppgift i Matematik nivå 2 och tittar på verktygen vid svarsfältet.
+text: Vi byter till Matematik nivå 2 och provar miniräknaren och formelbladet.
 övergång: tona
 rubrikrörelse: ingen
 > Välj Matematik nivå 2 på startsidan och sedan Starta passet. Exemplet visar en linjär funktion. Tillgången till miniräknare beror på uppgiften.
+
+---
+
+[bildregi]
+etikett: 03 · HJÄLPMEDEL
+rubrik: Tillbaka på startsidan byter vi kurs
+bild: bilder/verktygspresentation/vandring/kg-matte-val.webp
+alt: Tillbaka på startsidan byter vi kurs. Vi ska se vilka hjälpmedel du kan använda medan du räknar.
+bildläge: vandring
+återställ: nej
+textband: kapitel
+maxzoom: 1.35
+beskärning: cover
+övergång: tona
+rubrikrörelse: ingen
+- steg1 | Välj Matematik nivå 2 | 50 | 49.76 | 24.5 | 18.89 | Vi ska se vilka hjälpmedel du kan använda medan du räknar.
+> Visa hur logotypen uppe till vänster tar oss tillbaka till startsidan. Här väljer vi en matematikkurs.
+
+---
+
+[bildregi]
+etikett: 03 · HJÄLPMEDEL
+rubrik: Starta ett pass med tränaren
+bild: bilder/verktygspresentation/vandring/kg-matte-kurs.webp
+alt: Starta ett pass med tränaren. När den första uppgiften öppnas hittar du hjälpmedlen vid svarsfältet.
+bildläge: vandring
+återställ: nej
+textband: kapitel
+maxzoom: 1.35
+beskärning: cover
+övergång: tona
+rubrikrörelse: ingen
+- steg1 | Välj Starta passet | 19.67 | 45.89 | 9.96 | 6.44 | När den första uppgiften öppnas hittar du hjälpmedlen vid svarsfältet.
+> Här använder vi det grundpass som tränaren föreslår i Matematik nivå 2.
 
 ---
 
@@ -386,10 +496,9 @@ rubrik: Hitta hjälpmedlen vid svarsfältet
 bild: bilder/verktygspresentation/vandring/kg-hjalpmedel.webp
 alt: Hitta hjälpmedlen vid svarsfältet. Miniräknaren syns när du får använda den. Formelbladet ligger bredvid.
 bildläge: vandring
-direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
@@ -404,10 +513,9 @@ rubrik: Räkna med uppgiften kvar på skärmen
 bild: bilder/verktygspresentation/vandring/kg-miniraknare.webp
 alt: Räkna med uppgiften kvar på skärmen. Skriv ett uttryck och räkna utan att lämna uppgiften.
 bildläge: vandring
-direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
@@ -422,10 +530,9 @@ rubrik: Slå upp en formel medan du räknar
 bild: bilder/verktygspresentation/vandring/kg-formelblad.webp
 alt: Slå upp en formel medan du räknar. Bläddra, zooma med plus och minus eller öppna bladet som PDF.
 bildläge: vandring
-direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
@@ -440,10 +547,9 @@ rubrik: Få återkoppling på din egen lösning
 bild: bilder/verktygspresentation/vandring/kg-ai-knapp.webp
 alt: Få återkoppling på din egen lösning. Välj Få feedback på din lösning på startsidan eller efter svarskontrollen.
 bildläge: vandring
-direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
@@ -458,10 +564,9 @@ rubrik: Visa både uppgiften och hur du räknade
 bild: bilder/verktygspresentation/vandring/kg-ai.webp
 alt: Visa både uppgiften och hur du räknade. Lägg in uppgiften som text eller bild och upp till fyra foton av lösningen.
 bildläge: vandring
-direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
@@ -487,15 +592,31 @@ rubrik: Hitta min lärare på startsidan
 bild: bilder/verktygspresentation/vandring/kg-koppla-start.webp
 alt: Hitta min lärare på startsidan. Välj Hitta min lärare på startsidan och sök efter din skola.
 bildläge: vandring
-direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.35
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
 - steg1 | 1. Sök efter läraren | 82.7 | 39.3 | 9 | 5 | Välj Hitta min lärare på startsidan och sök efter din skola.
 > Samma val finns i kontomenyn uppe till höger. Välj skola i listan. Har du redan valt skola kommer du direkt till lärarna.
+
+---
+
+[bildregi]
+etikett: 04 · LÄRARENS GRUPP
+rubrik: Vilken skola går du på?
+bild: bilder/verktygspresentation/vandring/kg-koppla-skola.webp
+alt: Vilken skola går du på? Skriv skolans namn i sökrutan om listan är lång.
+bildläge: vandring
+återställ: nej
+textband: kapitel
+maxzoom: 1.55
+beskärning: cover
+övergång: tona
+rubrikrörelse: ingen
+- steg1 | Välj din skola | 50 | 47.56 | 30.38 | 8.33 | Skriv skolans namn i sökrutan om listan är lång.
+> Skolorna i listan är påhittade. Om du redan har valt skola kommer du direkt till skolans lärare.
 
 ---
 
@@ -507,8 +628,8 @@ alt: Gå med i rätt undervisningsgrupp. Nu kan läraren följa din träning. H�
 bildläge: vandring
 direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
@@ -519,14 +640,31 @@ rubrikrörelse: ingen
 
 [bildregi]
 etikett: 04 · LÄRARENS GRUPP
-rubrik: Gå med via lärarens länk
-bild: bilder/verktygspresentation/vandring/kg-koppla-klar.webp
-alt: Gå med via lärarens länk. När du är inloggad går du med direkt. Bekräftelsen visar vilken grupp du tillhör.
+rubrik: Kontrollera att du är med
+bild: bilder/verktygspresentation/vandring/kg-koppla-med.webp
+alt: Kontrollera att du är med. Välj Klar. Lärarens pass visas på startsidan när läraren har delat dem.
 bildläge: vandring
 direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
+beskärning: cover
+övergång: tona
+rubrikrörelse: ingen
+- steg1 | Nu står det Du är med | 50 | 46.3 | 30 | 6.8 | Välj Klar. Lärarens pass visas på startsidan när läraren har delat dem.
+> Visa bekräftelsen vid rätt grupp och stäng sedan fönstret. Visa de andra två vägarna som alternativ.
+
+---
+
+[bildregi]
+etikett: 04 · LÄRARENS GRUPP
+rubrik: Lärarens länk
+bild: bilder/verktygspresentation/vandring/kg-koppla-klar.webp
+alt: Lärarens länk. När du är inloggad går du med direkt. Bekräftelsen visar vilken grupp du tillhör.
+bildläge: vandring
+återställ: nej
+textband: kapitel
+maxzoom: 1.35
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
@@ -541,10 +679,9 @@ rubrik: Välj klass så att läraren kan lägga till dig
 bild: bilder/verktygspresentation/vandring/kg-koppla-klass.webp
 alt: Välj klass så att läraren kan lägga till dig. Ange skola och klass. Läraren kan sedan lägga till klassen i gruppen.
 bildläge: vandring
-direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
@@ -555,18 +692,35 @@ rubrikrörelse: ingen
 
 [bildregi]
 etikett: 04 · LÄRARENS GRUPP
-rubrik: Se vilka lärare som kan följa dig
-bild: bilder/verktygspresentation/vandring/kg-koppla-grupper.webp
-alt: Se vilka lärare som kan följa dig. Öppna kontomenyn för att se dina grupper. Här kan du också lämna en grupp.
+rubrik: Öppna kontomenyn uppe till höger
+bild: bilder/verktygspresentation/vandring/kg-koppla-meny.webp
+alt: Öppna kontomenyn uppe till höger. Här ser du vilka undervisningsgrupper du tillhör.
 bildläge: vandring
-direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.35
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Mina lärares grupper | 50 | 50 | 31 | 31 | Öppna kontomenyn för att se dina grupper. Här kan du också lämna en grupp.
+- steg1 | Välj Mina lärares grupper | 75.94 | 40.3 | 12 | 5.33 | Här ser du vilka undervisningsgrupper du tillhör.
+> Välj den runda knappen bredvid Topplistan. Här finns även Hitta min lärare och Min skola.
+
+---
+
+[bildregi]
+etikett: 04 · LÄRARENS GRUPP
+rubrik: Se vilka lärare som kan följa dig
+bild: bilder/verktygspresentation/vandring/kg-koppla-grupper.webp
+alt: Se vilka lärare som kan följa dig. Du ser vilka lärare som kan följa din träning. Här kan du också lämna en grupp.
+bildläge: vandring
+direktfokus: ja
+återställ: nej
+textband: kapitel
+maxzoom: 1.55
+beskärning: cover
+övergång: tona
+rubrikrörelse: ingen
+- steg1 | Mina lärares grupper | 50 | 50 | 31 | 31 | Du ser vilka lärare som kan följa din träning. Här kan du också lämna en grupp.
 > Välj Mina lärares grupper i kontomenyn uppe till höger. Där finns även Hitta min lärare och Min skola. Om du lämnar en grupp kan du gå med igen via sökningen eller en länk.
 
 ---
@@ -577,10 +731,9 @@ rubrik: Starta passet från din lärare
 bild: bilder/verktygspresentation/vandring/kg-bas-tilldelat.webp
 alt: Starta passet från din lärare. Läraren har valt områden och antal uppgifter. Välj Börja vid Inför Prov v.50.
 bildläge: vandring
-direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
@@ -595,10 +748,9 @@ rubrik: Fortsätt där du slutade
 bild: bilder/verktygspresentation/vandring/kg-pass-uppgift.webp
 alt: Fortsätt där du slutade. Följ passet högst upp. Om du tar en paus väljer du Fortsätt på startsidan.
 bildläge: vandring
-direktfokus: ja
 återställ: nej
-textband: kompakt
-maxzoom: 1.8
+textband: kapitel
+maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen

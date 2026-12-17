@@ -1,13 +1,13 @@
 # Kunskapsgymmet: elevversion och lärarversion
 
-- **Elevversionen** har 36 scener och kräver 40 framåtsteg från start till slut. Tidigare krävdes 118 steg.
+- **Elevversionen** har 46 scener och 79 framåtsteg från start till slut. Ursprungsversionen krävde 118 steg.
 - **Lärarversionen** har 63 scener och tar cirka 11 minuter. Den avslutas med Uppgiftslabbet.
 
 Den äldre gemensamma presentationen finns i Git (`1bc7e7d`).
 
 ## Visa eller redigera
 
-- Elev: [fristående HTML](../../dist/kunskapsgymmet-elev.html) (3,4 MB) och [manus](../../presentationer/kunskapsgymmet-elev.md).
+- Elev: [fristående HTML](../../dist/kunskapsgymmet-elev.html) (4,1 MB) och [manus](../../presentationer/kunskapsgymmet-elev.md).
 - Lärare: [fristående HTML](../../dist/kunskapsgymmet-larare.html) (cirka 17 MiB) och [manus](../../presentationer/kunskapsgymmet-larare.md).
 - I SCEN-biblioteket: **Kollegial utveckling**.
 - Både den vanliga webbappen och den inbakade appen `scen.html` är uppdaterade.
@@ -18,13 +18,13 @@ Högerpil går framåt ett klick i taget. Vänsterpil går tillbaka. **N** visar
 
 | Elevversionen | Visar |
 | --- | --- |
-| 1–12 | Träna själv. Välj kurs och område, lös en fysikuppgift och jämför med en genomgång. |
-| 13–21 | Nästa pass. Se tränarens förslag, uppdragsboken, Min utveckling och topplistorna. |
-| 22–27 | Hjälpmedel. Använd miniräknare och formelblad och be om återkoppling på en lösning. |
-| 28–35 | Lärarens grupp. Gå med via sökning, länk eller klass. Se dina grupper och starta ett tilldelat pass. |
-| 36 | Prova själv på kunskapsgymmet.se. |
+| 1–15 | Träna själv. Välj kurs och område, lös en fysikuppgift och jämför med en genomgång. |
+| 16–26 | Nästa pass. Se tränarens förslag, uppdragsboken, Min utveckling och topplistorna. |
+| 27–34 | Hjälpmedel. Använd miniräknare och formelblad och be om återkoppling på en lösning. |
+| 35–45 | Lärarens grupp. Gå med via sökning, länk eller klass. Se dina grupper och starta ett tilldelat pass. |
+| 46 | Prova själv på kunskapsgymmet.se. |
 
-**Vid visning** kan du låta eleverna läsa av diagrammet på bild 4 innan du går vidare. På bild 7 startar nästa klick filmen med svarskontrollen. Stanna gärna vid det andra diagrammet på bild 11 och låt eleverna pröva samma metod. Med **O** kan du hoppa direkt till ett avsnitt.
+**Vid visning** kan du låta eleverna läsa av diagrammet på bild 6 innan du går vidare. På bild 9 startar nästa klick filmen med svarskontrollen. Stanna gärna vid det andra diagrammet på bild 14 och låt eleverna pröva samma metod. Med **O** kan du hoppa direkt till ett avsnitt.
 
 | Lärarversionen | Visar |
 | --- | --- |
@@ -38,13 +38,13 @@ Högerpil går framåt ett klick i taget. Vänsterpil går tillbaka. **N** visar
 
 Inspelningarna, en i elevversionen och två i lärarversionen, visar faktisk svarskontroll med XP-animation (cirka fyra sekunder), fyra separata drag till ett övningsblad (cirka tolv sekunder) och knappen Redigera som öppnar dokumentet (cirka tre sekunder). De är ljudlösa och startar på presentatörens klick.
 
-I elevversionen får det viktigaste på varje sida en markering direkt. Talaranteckningarna beskriver vägen mellan vyerna. Lärarversionen visar även knapptryckningar och återvägar som Klar och Avbryt.
+Elevversionen börjar på startsidan. Visa först var kurserna ligger och följ sedan vägen via Fysik nivå 1 och Rörelse till s–t-diagram. Vid en ny vy kan du låta eleverna leta upp nästa knapp innan du visar markeringen med högerpil. Lärarversionen visar även knapptryckningar och återvägar som Klar och Avbryt.
 
 Lärarpasset heter **Inför Prov v.50** och har datum 11 december 2026. Övningsbladet i Uppgiftslabbet heter fortfarande **Energi i vardagen**. Den personliga tränaren förklaras på scenerna och i talaranteckningarna: rekommenderat pass, valda kapitel och alternativen i Byt pass.
 
 Elevexemplet är den befintliga uppgiften **3.242**, ett s–t-diagram där läget ökar från 4 m till 25 m under 6 s. Hastigheten är `(25 − 4) / (6 − 0) = 3,5 m/s`. Den befintliga ledtråden uppmärksammar att startläget inte är noll. Den fullständiga lösningen visar beräkningen och förklarar varför slutläget 25 m inte ska delas direkt med tiden.
 
-Den första uppgiften startas direkt från områdeskortet **s–t-diagram**, utan att använda personlig tränare eller tilldelat pass. Genomgången **Läs ett läge–tid-diagram** följer på bild 11 som stöd för eleven. Den är den femte av sex i Rörelse (`fy1-grund-3-07`). Samma lutningsmetod förklaras med en annan graf, 8 m på 4 s. Knappen Träna det här visas som en möjlighet att fortsätta med samma metod; i demonstrationen stängs genomgången och vi går vidare till den personliga tränaren.
+Den första uppgiften startas direkt från områdeskortet **s–t-diagram**, utan att använda personlig tränare eller tilldelat pass. Genomgången **Läs ett läge–tid-diagram** följer på bild 14 som stöd för eleven. Den är den femte av sex i Rörelse (`fy1-grund-3-07`). Samma lutningsmetod förklaras med en annan graf, 8 m på 4 s. Knappen Träna det här visas som en möjlighet att fortsätta med samma metod; i demonstrationen stängs genomgången och vi går vidare till den personliga tränaren.
 
 Det tilldelade passet **Inför Prov v.50** visas först i slutet av elevens fördjupning. Lärarversionen visar hur sådana pass skapas och följs upp. Övergången till Uppgiftslabbet är ett eget avsnitt som förklarar att verktyget här används för lärarens undervisningsmaterial och samarbete med kollegor.
 
@@ -69,7 +69,7 @@ Elevvalet är implementerat i Kunskapsgymmets riktiga formulär, medan databassv
 
 ## Kamera och manus
 
-Elevversionen använder `direktfokus: ja` för stillbilder och behåller ett separat klick för filmen. De flesta scener har `maxzoom: 1.8`. Lärarversionen börjar med helbild och använder `maxzoom: 1.65`. Båda använder `återställ: nej`, så sista markeringen följs direkt av nästa scen.
+I elevversionen börjar 30 av 41 skärmvyer med helbild. Övriga använder `direktfokus: ja` när vi återvänder till en bekant sida eller följer en ändring på samma sida. Med `textband: kapitel` syns avsnittets namn både i helbild och vid markeringar. De flesta scener har `maxzoom: 1.55`. Lärarversionen börjar med helbild och använder `maxzoom: 1.65`. Båda använder `återställ: nej`, så sista markeringen följs direkt av nästa scen.
 
 Det återanvändbara läget är **Bildregi → Vandring: zoom och markering** (`bildläge: vandring`). Se [BILDREGI.md](../BILDREGI.md). Det fungerar även för kartor, diagram, dokument och andra bildmotiv. Målområdenas koordinater står i manuset och kan ändras oberoende av motor och bildfiler.
 
@@ -115,7 +115,7 @@ Det skriver över underlaget i `bilder/verktygspresentation/vandring/`. `regions
 
 ## Verifiering
 
-Kontrollera hela den fristående elevversionen i webbläsaren. De 36 scenerna har tillsammans 41 visningslägen inklusive startbilden. Kontrollera även att filmen på bild 7 startar på klick, går att spela till slutet och återställs när du backar till stillbilden.
+Kontrollera hela den fristående elevversionen i webbläsaren. De 46 scenerna har tillsammans 80 visningslägen inklusive startbilden. Kontrollera även att filmen på bild 9 startar på klick, går att spela till slutet och återställs när du backar till stillbilden.
 
 Följande kontroller användes vid den tidigare granskningen.
 

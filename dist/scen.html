@@ -538,13 +538,18 @@ textarea.code{width:100%;border:1px solid var(--line-2);border-radius:8px;backgr
 .scen [data-guided-copy="compact"] .ir-detail b{font-size:25px}
 .scen [data-guided-copy="compact"] .ir-detail p{font-size:24px;line-height:1.25}
 .scen:has(.slide.active[data-guided-copy="compact"]) .sc-counter{right:40px;bottom:24px;padding:6px 10px;border-radius:8px;background:var(--bg);color:var(--muted);font-size:20px}
-/* Direkt visning behåller avsnittets etikett i fokusbandet. */
-.scen [data-guided-start="focus"] .ir-detail>div{padding:18px 26px;gap:30px;min-height:88px;border-radius:10px}
-.scen [data-guided-start="focus"] .ir-chapter{font:600 19px/1.2 var(--font);letter-spacing:.07em;color:var(--muted);max-width:22%;flex:none;border-right:1px solid var(--muted);padding-right:28px}
-.scen [data-guided-start="focus"] .ir-detail b{font:700 34px/1.1 var(--font-display,var(--font));letter-spacing:-.02em;max-width:36%}
-.scen [data-guided-start="focus"] .ir-detail p{font-size:29px;line-height:1.2}
-.scen [data-guided-start="focus"][data-guided-caption="bottom"] .ir-detail>div{padding-right:132px}
-.scen:has(.slide.active[data-guided-start="focus"]) .sc-counter{right:50px;bottom:43px;padding:6px 10px;background:var(--bg);color:var(--muted);font-size:22px;border-radius:8px}
+/* Kapitel behåller etiketten vid övergången från helbild till detalj. */
+.scen [data-guided-copy="chapter"] .ir-guided-frame{box-shadow:0 0 0 5000px rgba(4,9,16,.43)}
+.scen [data-guided-copy="chapter"] .ir-copy{left:32px;bottom:20px;width:max-content;max-width:calc(100% - 180px);min-height:0;gap:22px;padding:14px 20px;border-radius:10px}
+.scen [data-guided-copy="chapter"] .ir-copy h2,.scen [data-guided-copy="chapter"] .ir-copy h2.long{font-size:32px;max-width:none;flex:0 1 auto}
+.scen [data-guided-copy="chapter"] .ir-kicker{font:600 19px/1.2 var(--font);letter-spacing:.07em}
+.scen [data-guided-copy="chapter"] .ir-detail{left:32px;right:32px;bottom:20px}
+.scen :is([data-guided-start="focus"],[data-guided-copy="chapter"]) .ir-detail>div{padding:18px 26px;gap:30px;min-height:88px;border-radius:10px}
+.scen :is([data-guided-start="focus"],[data-guided-copy="chapter"]) .ir-chapter{font:600 19px/1.2 var(--font);letter-spacing:.07em;color:var(--muted);max-width:22%;flex:none;border-right:1px solid var(--muted);padding-right:28px}
+.scen :is([data-guided-start="focus"],[data-guided-copy="chapter"]) .ir-detail b{font:700 34px/1.1 var(--font-display,var(--font));letter-spacing:-.02em;max-width:36%}
+.scen :is([data-guided-start="focus"],[data-guided-copy="chapter"]) .ir-detail p{font-size:29px;line-height:1.2}
+.scen :is([data-guided-start="focus"],[data-guided-copy="chapter"])[data-guided-caption="bottom"] .ir-detail>div{padding-right:132px}
+.scen:has(.slide.active:is([data-guided-start="focus"],[data-guided-copy="chapter"])) .sc-counter{right:50px;bottom:43px;padding:6px 10px;background:var(--bg);color:var(--muted);font-size:22px;border-radius:8px}
 .scen [data-body-motion="none"] .ir-guided-frame,.scen.static .ir-guided-frame{transition:none!important}
 @media(prefers-reduced-motion:reduce){.scen .ir-guided-frame{transition:none!important}}
 .scen [data-layout="bildregi"][data-image-mode="reveal"] .ir-detail{z-index:4;transform:none;background-color:#0d1118;background-image:linear-gradient(135deg,rgba(255,255,255,.035),transparent 52%),linear-gradient(90deg,transparent 0 92%,rgba(255,255,255,.045));border-right:1px solid rgba(255,255,255,.12);opacity:1!important}
@@ -2739,7 +2744,7 @@ function normalizeImageDirection(sl) {
     const x = Number(p[2]), y = Number(p[3]), w = Number(p[4]), h = Number(p[5]);
     return { id: p[0] || `detail-${index + 1}`, label: p[1] || `Detalj ${index + 1}`, x: Number.isFinite(x) ? x : 50, y: Number.isFinite(y) ? y : 50, w: Number.isFinite(w) ? w : 16, h: Number.isFinite(h) ? h : 20, note: p.slice(6).join(' | ') };
   });
-  return { mode, startFocus: raw.startFocus === true, copy: raw.copy === 'compact' ? 'compact' : 'normal', maxZoom: raw.maxZoom != null && raw.maxZoom !== '' && Number.isFinite(Number(raw.maxZoom)) ? Math.max(1,Math.min(3,Number(raw.maxZoom))) : 2.2, restore: raw.restore !== false && !['nej','false','none'].includes(String(raw.restore).toLowerCase()), crop: raw.crop === 'contain' ? 'contain' : 'cover', focus, start, end, safe, shade, direction: dirMap[String(raw.direction || 'none').toLowerCase()] || 'none', speed: speedMap[String(raw.speed || 'slow').toLowerCase()] || 'slow', details };
+  return { mode, startFocus: raw.startFocus === true, copy: ['compact','chapter'].includes(raw.copy) ? raw.copy : 'normal', maxZoom: raw.maxZoom != null && raw.maxZoom !== '' && Number.isFinite(Number(raw.maxZoom)) ? Math.max(1,Math.min(3,Number(raw.maxZoom))) : 2.2, restore: raw.restore !== false && !['nej','false','none'].includes(String(raw.restore).toLowerCase()), crop: raw.crop === 'contain' ? 'contain' : 'cover', focus, start, end, safe, shade, direction: dirMap[String(raw.direction || 'none').toLowerCase()] || 'none', speed: speedMap[String(raw.speed || 'slow').toLowerCase()] || 'slow', details };
 }
 function imageBrief(sl, defaults) {
   if (!sl || (!sl.image && !sl.imageDirection && !sl.imageBrief)) return null;
@@ -3296,7 +3301,8 @@ function renderSlide(sl, i, deck, img) {
       const direct = steps && d.mode === 'guided' && d.startFocus && d.details.length > 0 &&
         !(sl.video && sl.videoFocus === d.details[0].id);
       if (direct) attrs += ' data-guided-start="focus"';
-      const chapter = direct && sl.caption ? `<span class="ir-chapter">${fmt(sl.caption)}</span>` : '';
+      const showChapter = direct || (d.mode === 'guided' && d.copy === 'chapter');
+      const chapter = showChapter && sl.caption ? `<span class="ir-chapter">${fmt(sl.caption)}</span>` : '';
       const detailNodes = d.details.map((o, index) => {
         const scale = Math.max(1.16, Math.min(2.1, 72 / Math.max(o.w, o.h, 12)));
         return `<div class="ir-detail${o.x > 58 ? ' ir-detail-left' : ''}${o.y > 64 ? ' ir-detail-up' : ''}${o.y < 42 ? ' ir-detail-down' : ''}" data-image-detail-id="${esc(o.id)}" data-dramaturgy-item data-dramaturgy-focus="${direct ? index : index + 1}" data-image-x="${o.x}" data-image-y="${o.y}" data-image-w="${o.w}" data-image-h="${o.h}" data-image-scale="${scale.toFixed(3)}" style="--detail-x:${o.x}%;--detail-y:${o.y}%;--detail-w:${o.w}%;--detail-h:${o.h}%"${steps && (!direct || index > 0) ? st('none') : ''}><i aria-hidden="true"></i><div>${chapter}<b>${fmt(o.label)}</b>${o.note ? `<p>${fmt(o.note)}</p>` : ''}</div></div>`;
@@ -6943,7 +6949,10 @@ const Manus = (() => {
         const target = s.imageDirection = s.imageDirection || {};
         if (['focus','start','end','safe','shade'].includes(field)) target[field] = v.split(/[\s,]+/).map(Number).filter(Number.isFinite);
         else if (field === 'maxZoom') target.maxZoom = Number(v.replace(',', '.'));
-        else if (field === 'copy') target.copy = ['kompakt','compact'].includes(v.toLowerCase()) ? 'compact' : 'normal';
+        else if (field === 'copy') {
+          const band = v.toLowerCase();
+          target.copy = ['kapitel','chapter'].includes(band) ? 'chapter' : ['kompakt','compact'].includes(band) ? 'compact' : 'normal';
+        }
         else if (field === 'startFocus') target.startFocus = yes(v);
         else if (field === 'restore') target.restore = !['nej','false','none'].includes(v.toLowerCase());
         else if (field === 'mode') target.mode = ({ hero:'hero',cinematic:'hero',detalj:'detail',detail:'detail',vandring:'guided',guided:'guided',spotlight:'spotlight',annotation:'spotlight',reveal:'reveal',mask:'reveal',levande:'live',live:'live' })[v.toLowerCase()] || 'hero';
@@ -7073,7 +7082,7 @@ const Manus = (() => {
     put('videoFocus', s.videoFocus);
     if ((s.image || s.video) && s.alt) put('alt', s.alt);
     if (L === 'bildregi' && s.imageDirection) Object.entries(IMAGE_DIRECTION_OUT).forEach(([field,label]) => {
-      const v=s.imageDirection[field]; if(v==null||v==='') return; out.push(`${label}: ${['restore','startFocus'].includes(field)?(v?'ja':'nej'):field==='copy'?(v==='compact'?'kompakt':'normal'):Array.isArray(v)?v.join(' '):v}`);
+      const v=s.imageDirection[field]; if(v==null||v==='') return; out.push(`${label}: ${['restore','startFocus'].includes(field)?(v?'ja':'nej'):field==='copy'?(v==='compact'?'kompakt':v==='chapter'?'kapitel':'normal'):Array.isArray(v)?v.join(' '):v}`);
     });
     if (L === 'egen' && s.imageDirection && Array.isArray(s.imageDirection.start) && s.imageDirection.start.length) out.push(`startutsnitt: ${s.imageDirection.start.join(' ')}`);
     if ((L === 'ordbild' || L === 'bildfält') && s.imageDirection && Array.isArray(s.imageDirection.focus) && s.imageDirection.focus.length) out.push(`fokuspunkt: ${s.imageDirection.focus.join(' ')}`);
@@ -8634,7 +8643,7 @@ function renderInsp() {
     h += `<div class="fld"><label for="f-image-mode">Bildläge</label><select id="f-image-mode" data-t="image-mode">${opt({hero:'Helbild',detail:'Detaljresa',guided:'Vandring: zoom och markering',spotlight:'Spotlight',reveal:'Avslöja',live:'Levande bild'},d.mode)}</select><span class="hint">Levande bild: stillbild först, zoom på första klicket och film på nästa. Filmen stannar vid slutet.</span></div>`;
     if (['detail','guided','spotlight'].includes(d.mode)) h += `<label class="chk"><input type="checkbox" data-t="image-restore"${d.restore ? ' checked' : ''}> Återgå till helbild efter sista fokussteget</label>`;
     if (d.mode === 'guided') h += `<label class="chk"><input type="checkbox" data-t="image-start-focus"${d.startFocus ? ' checked' : ''}> Visa första markeringen direkt (utom vid filmstart)</label>`;
-    if (d.mode === 'guided') h += `<div class="row2"><div class="fld"><label for="f-guided-copy">Textband</label><select id="f-guided-copy" data-t="image-copy">${opt({normal:'Normal',compact:'Kompakt'},d.copy)}</select></div><div class="fld"><label for="f-guided-zoom">Maximal zoom</label><input id="f-guided-zoom" type="number" min="1" max="3" step="0.05" data-t="image-maxzoom" value="${d.maxZoom}"></div></div>`;
+    if (d.mode === 'guided') h += `<div class="row2"><div class="fld"><label for="f-guided-copy">Textband</label><select id="f-guided-copy" data-t="image-copy">${opt({normal:'Normal',compact:'Kompakt',chapter:'Kapitel'},d.copy)}</select></div><div class="fld"><label for="f-guided-zoom">Maximal zoom</label><input id="f-guided-zoom" type="number" min="1" max="3" step="0.05" data-t="image-maxzoom" value="${d.maxZoom}"></div></div>`;
     for (const [key,label] of [['start','Startutsnitt'],['end','Slututsnitt']]) h += `<div class="fld"><label for="f-image-${key}">${label} (x y skala)</label><input id="f-image-${key}" data-t="image-tuple" data-f="${key}" value="${esc(d[key].join(' '))}"><span class="hint">Bildens centrum i procent, följt av zoom. Exempel: 65 70 1.8.</span></div>`;
   }
   if (STEPPED.includes(L)) h += `<label class="chk"><input type="checkbox" id="f-steps" data-f="steps" data-t="check"${s.steps !== false ? ' checked' : ''}> Visa rubriker och innehåll stegvis, på klick</label>

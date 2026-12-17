@@ -1046,6 +1046,7 @@ function renderInsp() {
     const d = Scen.normalizeImageDirection(s);
     h += `<div class="fld"><label for="f-image-mode">Bildläge</label><select id="f-image-mode" data-t="image-mode">${opt({hero:'Helbild',detail:'Detaljresa',guided:'Vandring: zoom och markering',spotlight:'Spotlight',reveal:'Avslöja',live:'Levande bild'},d.mode)}</select><span class="hint">Levande bild: stillbild först, zoom på första klicket och film på nästa. Filmen stannar vid slutet.</span></div>`;
     if (['detail','guided','spotlight'].includes(d.mode)) h += `<label class="chk"><input type="checkbox" data-t="image-restore"${d.restore ? ' checked' : ''}> Återgå till helbild efter sista fokussteget</label>`;
+    if (d.mode === 'guided') h += `<label class="chk"><input type="checkbox" data-t="image-start-focus"${d.startFocus ? ' checked' : ''}> Visa första markeringen direkt (utom vid filmstart)</label>`;
     if (d.mode === 'guided') h += `<div class="row2"><div class="fld"><label for="f-guided-copy">Textband</label><select id="f-guided-copy" data-t="image-copy">${opt({normal:'Normal',compact:'Kompakt'},d.copy)}</select></div><div class="fld"><label for="f-guided-zoom">Maximal zoom</label><input id="f-guided-zoom" type="number" min="1" max="3" step="0.05" data-t="image-maxzoom" value="${d.maxZoom}"></div></div>`;
     for (const [key,label] of [['start','Startutsnitt'],['end','Slututsnitt']]) h += `<div class="fld"><label for="f-image-${key}">${label} (x y skala)</label><input id="f-image-${key}" data-t="image-tuple" data-f="${key}" value="${esc(d[key].join(' '))}"><span class="hint">Bildens centrum i procent, följt av zoom. Exempel: 65 70 1.8.</span></div>`;
   }
@@ -1075,6 +1076,7 @@ function onInspInput(e) {
   const el = e.target; const t = el.dataset.t; if (!t || !deck) return;
   const s = deck.slides[cur];
   if (t === 'image-mode') (s.imageDirection ||= {}).mode = el.value;
+  else if (t === 'image-start-focus') (s.imageDirection ||= {}).startFocus = el.checked;
   else if (t === 'image-restore') (s.imageDirection ||= {}).restore = el.checked;
   else if (t === 'image-copy') (s.imageDirection ||= {}).copy = el.value;
   else if (t === 'image-maxzoom') { const z=Number(el.value); if(!Number.isFinite(z)||z<1||z>3)return; (s.imageDirection ||= {}).maxZoom=z; }

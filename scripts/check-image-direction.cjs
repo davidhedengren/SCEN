@@ -118,3 +118,25 @@ assert.equal(Scen.normalizeImageDirection({}).maxZoom,2.2);
 assert.equal(Scen.normalizeImageDirection({imageDirection:{maxZoom:100}}).maxZoom,3);
 assert.equal(Scen.normalizeImageDirection({imageDirection:{maxZoom:-1}}).maxZoom,1);
 console.log('OK: kompakt textband, maxzoom, manus-roundtrip och bevarade standardvärden.');
+
+const firstFocus=Manus.parse(`[bildregi]
+bild: test.png
+bildläge: vandring
+direktfokus: ja
+återställ: nej
+- a | Första | 25 | 30 | 20 | 10 | Direkt
+- b | Andra | 65 | 40 | 20 | 10 | På klick`).slides[0];
+const firstRound=Manus.parse(Manus.stringify({title:'Direktfokus',slides:[firstFocus]})).slides[0];
+assert.equal(firstRound.imageDirection.startFocus,true);
+const firstHtml=Scen.renderSlide(firstRound,0,deck);
+assert.deepEqual([...firstHtml.matchAll(/data-dramaturgy-focus="(\d+)"/g)].map(m=>m[1]),['0','1']);
+assert.deepEqual([...firstHtml.matchAll(/data-step="(\d+)"/g)].map(m=>m[1]),['1']);
+assert.equal(Scen.dramaturgyPhase([0,1],NaN,0,false).focus,0);
+const firstWithRestore=Scen.renderSlide({...firstRound,imageDirection:{...firstRound.imageDirection,restore:true}},0,deck);
+assert.match(firstWithRestore,/data-dramaturgy-restore data-step="2"/);
+const single=Scen.renderSlide({...firstRound,items:firstRound.items.slice(0,1)},0,deck);
+assert.ok(!single.includes('data-step="'));
+const filmFirst=Scen.renderSlide({...firstRound,video:'img:film.mp4',videoFocus:'a'},0,deck);
+assert.ok(!filmFirst.includes('data-dramaturgy-focus="0"'),'Film på första markeringen måste invänta ett klick.');
+assert.equal(Scen.normalizeImageDirection({}).startFocus,false);
+console.log('OK: direktfokus, återgång, filmstart och standardläge.');

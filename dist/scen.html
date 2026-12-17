@@ -538,6 +538,13 @@ textarea.code{width:100%;border:1px solid var(--line-2);border-radius:8px;backgr
 .scen [data-guided-copy="compact"] .ir-detail b{font-size:25px}
 .scen [data-guided-copy="compact"] .ir-detail p{font-size:24px;line-height:1.25}
 .scen:has(.slide.active[data-guided-copy="compact"]) .sc-counter{right:40px;bottom:24px;padding:6px 10px;border-radius:8px;background:var(--bg);color:var(--muted);font-size:20px}
+/* Direkt visning behåller avsnittets etikett i fokusbandet. */
+.scen [data-guided-start="focus"] .ir-detail>div{padding:18px 26px;gap:30px;min-height:88px;border-radius:10px}
+.scen [data-guided-start="focus"] .ir-chapter{font:600 19px/1.2 var(--font);letter-spacing:.07em;color:var(--muted);max-width:22%;flex:none;border-right:1px solid var(--muted);padding-right:28px}
+.scen [data-guided-start="focus"] .ir-detail b{font:700 34px/1.1 var(--font-display,var(--font));letter-spacing:-.02em;max-width:36%}
+.scen [data-guided-start="focus"] .ir-detail p{font-size:29px;line-height:1.2}
+.scen [data-guided-start="focus"][data-guided-caption="bottom"] .ir-detail>div{padding-right:132px}
+.scen:has(.slide.active[data-guided-start="focus"]) .sc-counter{right:50px;bottom:43px;padding:6px 10px;background:var(--bg);color:var(--muted);font-size:22px;border-radius:8px}
 .scen [data-body-motion="none"] .ir-guided-frame,.scen.static .ir-guided-frame{transition:none!important}
 @media(prefers-reduced-motion:reduce){.scen .ir-guided-frame{transition:none!important}}
 .scen [data-layout="bildregi"][data-image-mode="reveal"] .ir-detail{z-index:4;transform:none;background-color:#0d1118;background-image:linear-gradient(135deg,rgba(255,255,255,.035),transparent 52%),linear-gradient(90deg,transparent 0 92%,rgba(255,255,255,.045));border-right:1px solid rgba(255,255,255,.12);opacity:1!important}
@@ -2732,7 +2739,7 @@ function normalizeImageDirection(sl) {
     const x = Number(p[2]), y = Number(p[3]), w = Number(p[4]), h = Number(p[5]);
     return { id: p[0] || `detail-${index + 1}`, label: p[1] || `Detalj ${index + 1}`, x: Number.isFinite(x) ? x : 50, y: Number.isFinite(y) ? y : 50, w: Number.isFinite(w) ? w : 16, h: Number.isFinite(h) ? h : 20, note: p.slice(6).join(' | ') };
   });
-  return { mode, copy: raw.copy === 'compact' ? 'compact' : 'normal', maxZoom: raw.maxZoom != null && raw.maxZoom !== '' && Number.isFinite(Number(raw.maxZoom)) ? Math.max(1,Math.min(3,Number(raw.maxZoom))) : 2.2, restore: raw.restore !== false && !['nej','false','none'].includes(String(raw.restore).toLowerCase()), crop: raw.crop === 'contain' ? 'contain' : 'cover', focus, start, end, safe, shade, direction: dirMap[String(raw.direction || 'none').toLowerCase()] || 'none', speed: speedMap[String(raw.speed || 'slow').toLowerCase()] || 'slow', details };
+  return { mode, startFocus: raw.startFocus === true, copy: raw.copy === 'compact' ? 'compact' : 'normal', maxZoom: raw.maxZoom != null && raw.maxZoom !== '' && Number.isFinite(Number(raw.maxZoom)) ? Math.max(1,Math.min(3,Number(raw.maxZoom))) : 2.2, restore: raw.restore !== false && !['nej','false','none'].includes(String(raw.restore).toLowerCase()), crop: raw.crop === 'contain' ? 'contain' : 'cover', focus, start, end, safe, shade, direction: dirMap[String(raw.direction || 'none').toLowerCase()] || 'none', speed: speedMap[String(raw.speed || 'slow').toLowerCase()] || 'slow', details };
 }
 function imageBrief(sl, defaults) {
   if (!sl || (!sl.image && !sl.imageDirection && !sl.imageBrief)) return null;
@@ -3285,9 +3292,14 @@ function renderSlide(sl, i, deck, img) {
         attrs += ` data-image-mode="live" data-live-state="overview"`;
         break;
       }
+      // Första markeringen kan visas direkt. En film på första steget behöver alltid ett eget klick.
+      const direct = steps && d.mode === 'guided' && d.startFocus && d.details.length > 0 &&
+        !(sl.video && sl.videoFocus === d.details[0].id);
+      if (direct) attrs += ' data-guided-start="focus"';
+      const chapter = direct && sl.caption ? `<span class="ir-chapter">${fmt(sl.caption)}</span>` : '';
       const detailNodes = d.details.map((o, index) => {
         const scale = Math.max(1.16, Math.min(2.1, 72 / Math.max(o.w, o.h, 12)));
-        return `<div class="ir-detail${o.x > 58 ? ' ir-detail-left' : ''}${o.y > 64 ? ' ir-detail-up' : ''}${o.y < 42 ? ' ir-detail-down' : ''}" data-image-detail-id="${esc(o.id)}" data-dramaturgy-item data-dramaturgy-focus="${index + 1}" data-image-x="${o.x}" data-image-y="${o.y}" data-image-w="${o.w}" data-image-h="${o.h}" data-image-scale="${scale.toFixed(3)}" style="--detail-x:${o.x}%;--detail-y:${o.y}%;--detail-w:${o.w}%;--detail-h:${o.h}%"${steps ? st('none') : ''}><i aria-hidden="true"></i><div><b>${fmt(o.label)}</b>${o.note ? `<p>${fmt(o.note)}</p>` : ''}</div></div>`;
+        return `<div class="ir-detail${o.x > 58 ? ' ir-detail-left' : ''}${o.y > 64 ? ' ir-detail-up' : ''}${o.y < 42 ? ' ir-detail-down' : ''}" data-image-detail-id="${esc(o.id)}" data-dramaturgy-item data-dramaturgy-focus="${direct ? index : index + 1}" data-image-x="${o.x}" data-image-y="${o.y}" data-image-w="${o.w}" data-image-h="${o.h}" data-image-scale="${scale.toFixed(3)}" style="--detail-x:${o.x}%;--detail-y:${o.y}%;--detail-w:${o.w}%;--detail-h:${o.h}%"${steps && (!direct || index > 0) ? st('none') : ''}><i aria-hidden="true"></i><div>${chapter}<b>${fmt(o.label)}</b>${o.note ? `<p>${fmt(o.note)}</p>` : ''}</div></div>`;
       }).join('');
       let semantic = '', restore = '';
       if (d.mode === 'detail' || d.mode === 'spotlight' || d.mode === 'guided') {
@@ -6010,6 +6022,8 @@ function player(root, deck, opt) {
     slides.forEach(sec => {
       const g = new Map();
       sec.querySelectorAll('[data-step]').forEach(el => { const n = +el.dataset.step; if (!g.has(n)) g.set(n, []); g.get(n).push(el); });
+      // Låt kameran stå rätt före intoningen, även vid första besöket.
+      if (sec.dataset.guidedStart === 'focus') applyDramaturgy(sec, 0, false);
       sec._groups = [...g.keys()].sort((a, b) => a - b).map(k => g.get(k));
     });
   }
@@ -6855,9 +6869,9 @@ const Manus = (() => {
     'övergång': 'transition', bakgrund: 'bg', 'miljö': 'env', 'märke': 'badge', 'källrad': 'credit', rubrikrörelse: 'ta', 'rörelse': 'ba', visa: 'reveal', rubrikrad: 'header', mall: 'tpl', aktiv: 'active', siffra: 'number', slutsats: 'text', max: 'max', mitten: 'text'
   };
   const OUT_KEY = { video: 'film', videoFocus: 'filmsteg', scale: 'skala', conclusion: 'slutsats', max: 'max', active: 'aktiv', title: 'rubrik', text: 'text', caption: 'etikett', answer: 'svar', example: 'exempel', number: 'tal', minutes: 'tid', image: 'bild', alt: 'alt', lt: 'vänster', rt: 'höger', ret: 'retur', start: 'start', end: 'slut', question: 'fråga', cause: 'orsak', effect: 'konsekvens', condition: 'villkor', alternative: 'alternativ', source: 'källa', whole: 'helhet', reservation: 'reservation', common: 'gemensamt', tension: 'spänning', synthesis: 'syntes', transition: 'övergång', bg: 'bakgrund', ta: 'rubrikrörelse', ba: 'rörelse', tpl: 'mall' };
-  const IMAGE_DIRECTION_KEYS = { 'bildläge':'mode', 'återställ':'restore', textband:'copy', maxzoom:'maxZoom', fokuspunkt:'focus', 'beskärning':'crop', startutsnitt:'start', slututsnitt:'end', 'säker-yta':'safe', 'mörkning':'shade', riktning:'direction', hastighet:'speed' };
+  const IMAGE_DIRECTION_KEYS = { 'bildläge':'mode', 'återställ':'restore', direktfokus:'startFocus', textband:'copy', maxzoom:'maxZoom', fokuspunkt:'focus', 'beskärning':'crop', startutsnitt:'start', slututsnitt:'end', 'säker-yta':'safe', 'mörkning':'shade', riktning:'direction', hastighet:'speed' };
   const IMAGE_BRIEF_KEYS = { 'bild-id':'id', filnamn:'filename', scen:'scene', syfte:'purpose', motiv:'subject', komposition:'composition', motivplacering:'placement', format:'aspectRatio', undvik:'avoid', prompt:'prompt' };
-  const IMAGE_DIRECTION_OUT = { mode:'bildläge', restore:'återställ', copy:'textband', maxZoom:'maxzoom', focus:'fokuspunkt', crop:'beskärning', start:'startutsnitt', end:'slututsnitt', safe:'säker-yta', shade:'mörkning', direction:'riktning', speed:'hastighet' };
+  const IMAGE_DIRECTION_OUT = { mode:'bildläge', restore:'återställ', startFocus:'direktfokus', copy:'textband', maxZoom:'maxzoom', focus:'fokuspunkt', crop:'beskärning', start:'startutsnitt', end:'slututsnitt', safe:'säker-yta', shade:'mörkning', direction:'riktning', speed:'hastighet' };
   const IMAGE_BRIEF_OUT = { id:'bild-id', filename:'filnamn', scene:'scen', purpose:'syfte', subject:'motiv', composition:'komposition', placement:'motivplacering', aspectRatio:'format', avoid:'undvik', prompt:'prompt' };
   const REVEAL = { allt: 'none', rader: 'rows', facit: 'answers', 'facit-rader': 'rest', fall: 'cases' };
   const REVEAL_OUT = { none: 'allt', rows: 'rader', answers: 'facit', rest: 'facit-rader', cases: 'fall' };
@@ -6930,6 +6944,7 @@ const Manus = (() => {
         if (['focus','start','end','safe','shade'].includes(field)) target[field] = v.split(/[\s,]+/).map(Number).filter(Number.isFinite);
         else if (field === 'maxZoom') target.maxZoom = Number(v.replace(',', '.'));
         else if (field === 'copy') target.copy = ['kompakt','compact'].includes(v.toLowerCase()) ? 'compact' : 'normal';
+        else if (field === 'startFocus') target.startFocus = yes(v);
         else if (field === 'restore') target.restore = !['nej','false','none'].includes(v.toLowerCase());
         else if (field === 'mode') target.mode = ({ hero:'hero',cinematic:'hero',detalj:'detail',detail:'detail',vandring:'guided',guided:'guided',spotlight:'spotlight',annotation:'spotlight',reveal:'reveal',mask:'reveal',levande:'live',live:'live' })[v.toLowerCase()] || 'hero';
         else if (field === 'direction') target.direction = ({ höger:'right',hoger:'right',right:'right',vänster:'left',vanster:'left',left:'left',upp:'up',up:'up',ned:'down',down:'down',stilla:'none',none:'none' })[v.toLowerCase()] || 'none';
@@ -7058,7 +7073,7 @@ const Manus = (() => {
     put('videoFocus', s.videoFocus);
     if ((s.image || s.video) && s.alt) put('alt', s.alt);
     if (L === 'bildregi' && s.imageDirection) Object.entries(IMAGE_DIRECTION_OUT).forEach(([field,label]) => {
-      const v=s.imageDirection[field]; if(v==null||v==='') return; out.push(`${label}: ${field==='restore'?(v?'ja':'nej'):field==='copy'?(v==='compact'?'kompakt':'normal'):Array.isArray(v)?v.join(' '):v}`);
+      const v=s.imageDirection[field]; if(v==null||v==='') return; out.push(`${label}: ${['restore','startFocus'].includes(field)?(v?'ja':'nej'):field==='copy'?(v==='compact'?'kompakt':'normal'):Array.isArray(v)?v.join(' '):v}`);
     });
     if (L === 'egen' && s.imageDirection && Array.isArray(s.imageDirection.start) && s.imageDirection.start.length) out.push(`startutsnitt: ${s.imageDirection.start.join(' ')}`);
     if ((L === 'ordbild' || L === 'bildfält') && s.imageDirection && Array.isArray(s.imageDirection.focus) && s.imageDirection.focus.length) out.push(`fokuspunkt: ${s.imageDirection.focus.join(' ')}`);
@@ -8618,6 +8633,7 @@ function renderInsp() {
     const d = Scen.normalizeImageDirection(s);
     h += `<div class="fld"><label for="f-image-mode">Bildläge</label><select id="f-image-mode" data-t="image-mode">${opt({hero:'Helbild',detail:'Detaljresa',guided:'Vandring: zoom och markering',spotlight:'Spotlight',reveal:'Avslöja',live:'Levande bild'},d.mode)}</select><span class="hint">Levande bild: stillbild först, zoom på första klicket och film på nästa. Filmen stannar vid slutet.</span></div>`;
     if (['detail','guided','spotlight'].includes(d.mode)) h += `<label class="chk"><input type="checkbox" data-t="image-restore"${d.restore ? ' checked' : ''}> Återgå till helbild efter sista fokussteget</label>`;
+    if (d.mode === 'guided') h += `<label class="chk"><input type="checkbox" data-t="image-start-focus"${d.startFocus ? ' checked' : ''}> Visa första markeringen direkt (utom vid filmstart)</label>`;
     if (d.mode === 'guided') h += `<div class="row2"><div class="fld"><label for="f-guided-copy">Textband</label><select id="f-guided-copy" data-t="image-copy">${opt({normal:'Normal',compact:'Kompakt'},d.copy)}</select></div><div class="fld"><label for="f-guided-zoom">Maximal zoom</label><input id="f-guided-zoom" type="number" min="1" max="3" step="0.05" data-t="image-maxzoom" value="${d.maxZoom}"></div></div>`;
     for (const [key,label] of [['start','Startutsnitt'],['end','Slututsnitt']]) h += `<div class="fld"><label for="f-image-${key}">${label} (x y skala)</label><input id="f-image-${key}" data-t="image-tuple" data-f="${key}" value="${esc(d[key].join(' '))}"><span class="hint">Bildens centrum i procent, följt av zoom. Exempel: 65 70 1.8.</span></div>`;
   }
@@ -8647,6 +8663,7 @@ function onInspInput(e) {
   const el = e.target; const t = el.dataset.t; if (!t || !deck) return;
   const s = deck.slides[cur];
   if (t === 'image-mode') (s.imageDirection ||= {}).mode = el.value;
+  else if (t === 'image-start-focus') (s.imageDirection ||= {}).startFocus = el.checked;
   else if (t === 'image-restore') (s.imageDirection ||= {}).restore = el.checked;
   else if (t === 'image-copy') (s.imageDirection ||= {}).copy = el.value;
   else if (t === 'image-maxzoom') { const z=Number(el.value); if(!Number.isFinite(z)||z<1||z>3)return; (s.imageDirection ||= {}).maxZoom=z; }

@@ -310,7 +310,7 @@ alt: Hustabellen med första huset markerat: 100 m², 4 rum, pool, 2500 tkr. Und
 övergång: tona
 bakgrund: fokusljus
 - Startar slumpmässigt | bilder/maskininlarning/hustabell-fel-1-0.svg | Modellen börjar med slumpmässiga värden på vikterna och bias, t.ex.\\nw₁ = 10     w₂ = 50     w₃ = 500     b = 100
-- Beräknar felet | bilder/maskininlarning/hustabell-fel-1.svg | Modellen räknar ut hur långt ifrån det verkliga priset den hamnar för det första huset:\\nVerkligt pris: 2500 tkr\\nFörutsagt pris: y = 10 · 100 + 50 · 4 + 500 · 1 + 100 = 1800 tkr\\nFel: 2500 − 1800 = 700
+- Beräknar felet | bilder/maskininlarning/hustabell-fel-1.svg | w₁ = 10     w₂ = 50     w₃ = 500     b = 100\\nVerkligt pris: 2500 tkr\\nFörutsagt pris: y = 10 · 100 + 50 · 4 + 500 · 1 + 100 = 1800 tkr\\nFel: 2500 − 1800 = 700
 - Justerar vikterna | bilder/maskininlarning/hustabell-fel-1.svg | Felet är positivt, alltså blev modellens pris för lågt. Därför ökas vikterna lite inför nästa hus, till exempel:\\nw₁ = 12     w₂ = 80     w₃ = 600     b = 150
 - ↻ | bilder/maskininlarning/hustabell-fel-1.svg | Modellen går tillbaka till steg två och räknar ut felet för nästa hus med de nya vikterna
 
@@ -324,7 +324,7 @@ alt: Hustabellen med andra huset markerat: 80 m², 3 rum, ingen pool, 1800 tkr. 
 övergång: tona
 bakgrund: fokusljus
 - Nya vikter | bilder/maskininlarning/hustabell-fel-2-0.svg | w₁ = 12     w₂ = 80     w₃ = 600     b = 150
-- Beräknar felet | bilder/maskininlarning/hustabell-fel-2.svg | Felet för det andra huset:\\nVerkligt pris: 1800 tkr\\nFörutsagt pris: y = 12 · 80 + 80 · 3 + 600 · 0 + 150 = 1350 tkr\\nFel: 1800 − 1350 = 450
+- Beräknar felet | bilder/maskininlarning/hustabell-fel-2.svg | w₁ = 12     w₂ = 80     w₃ = 600     b = 150\\nVerkligt pris: 1800 tkr\\nFörutsagt pris: y = 12 · 80 + 80 · 3 + 600 · 0 + 150 = 1350 tkr\\nFel: 1800 − 1350 = 450
 - Justerar vikterna | bilder/maskininlarning/hustabell-fel-2.svg | Priset blev fortfarande för lågt, så vikterna ökas lite till inför nästa hus, till exempel:\\nw₁ = 14     w₂ = 90     w₃ = 600     b = 180
 - ↻ | bilder/maskininlarning/hustabell-fel-2.svg | Så fortsätter det, hus efter hus, tills modellen har gått igenom all data och felen har blivit så små som möjligt
 > w₃ står kvar på 600 eftersom det andra huset saknar pool (x₃ = 0). Vid gradientnedstigning ändras en vikt bara när dess indata inte är 0.

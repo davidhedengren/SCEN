@@ -62,7 +62,8 @@ Kameran begränsas till bildens kanter och som standard högst 2,2 gångers zoom
 Med `maxzoom: 1.65` behålls mer av omgivningen vid varje markering (tillåtet
 intervall 1–3). `textband: kompakt` ger en mindre rubriketikett och smalare
 fokusband, så att bilden får mer plats. Med `textband: kapitel` följer
-avsnittets etikett med från helbilden till varje markering. Valen finns i
+avsnittets etikett med från helbilden till varje markering. Med `textband: inget`
+visas helbild och markeringar utan textrutor. Valen finns i
 redigeraren för Vandring. Utelämnade värden behåller det tidigare utseendet
 och zoomtaket. Bildens helhetsläge visar fortfarande hela 16:9-bilden.
 En film med samma format kan startas på ett visst fokussteg med `film:` och

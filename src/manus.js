@@ -17,6 +17,7 @@ const Manus = (() => {
   const OUT_KEY = { video: 'film', videoFocus: 'filmsteg', scale: 'skala', conclusion: 'slutsats', max: 'max', active: 'aktiv', title: 'rubrik', text: 'text', caption: 'etikett', answer: 'svar', example: 'exempel', number: 'tal', minutes: 'tid', image: 'bild', alt: 'alt', lt: 'vänster', rt: 'höger', ret: 'retur', start: 'start', end: 'slut', question: 'fråga', cause: 'orsak', effect: 'konsekvens', condition: 'villkor', alternative: 'alternativ', source: 'källa', whole: 'helhet', reservation: 'reservation', common: 'gemensamt', tension: 'spänning', synthesis: 'syntes', transition: 'övergång', bg: 'bakgrund', ta: 'rubrikrörelse', ba: 'rörelse', tpl: 'mall' };
   const IMAGE_DIRECTION_KEYS = { 'bildläge':'mode', 'återställ':'restore', direktfokus:'startFocus', textband:'copy', maxzoom:'maxZoom', fokuspunkt:'focus', 'beskärning':'crop', startutsnitt:'start', slututsnitt:'end', 'säker-yta':'safe', 'mörkning':'shade', riktning:'direction', hastighet:'speed' };
   const IMAGE_BRIEF_KEYS = { 'bild-id':'id', filnamn:'filename', scen:'scene', syfte:'purpose', motiv:'subject', komposition:'composition', motivplacering:'placement', format:'aspectRatio', undvik:'avoid', prompt:'prompt' };
+  const GUIDED_COPY = { normal: 'normal', compact: 'kompakt', chapter: 'kapitel', none: 'inget' };
   const IMAGE_DIRECTION_OUT = { mode:'bildläge', restore:'återställ', startFocus:'direktfokus', copy:'textband', maxZoom:'maxzoom', focus:'fokuspunkt', crop:'beskärning', start:'startutsnitt', end:'slututsnitt', safe:'säker-yta', shade:'mörkning', direction:'riktning', speed:'hastighet' };
   const IMAGE_BRIEF_OUT = { id:'bild-id', filename:'filnamn', scene:'scen', purpose:'syfte', subject:'motiv', composition:'komposition', placement:'motivplacering', aspectRatio:'format', avoid:'undvik', prompt:'prompt' };
   const REVEAL = { allt: 'none', rader: 'rows', facit: 'answers', 'facit-rader': 'rest', fall: 'cases' };
@@ -91,7 +92,7 @@ const Manus = (() => {
         else if (field === 'maxZoom') target.maxZoom = Number(v.replace(',', '.'));
         else if (field === 'copy') {
           const band = v.toLowerCase();
-          target.copy = ['kapitel','chapter'].includes(band) ? 'chapter' : ['kompakt','compact'].includes(band) ? 'compact' : 'normal';
+          target.copy = Object.keys(GUIDED_COPY).find(key => key === band || GUIDED_COPY[key] === band) || 'normal';
         }
         else if (field === 'startFocus') target.startFocus = yes(v);
         else if (field === 'restore') target.restore = !['nej','false','none'].includes(v.toLowerCase());
@@ -222,7 +223,7 @@ const Manus = (() => {
     put('videoFocus', s.videoFocus);
     if ((s.image || s.video) && s.alt) put('alt', s.alt);
     if (L === 'bildregi' && s.imageDirection) Object.entries(IMAGE_DIRECTION_OUT).forEach(([field,label]) => {
-      const v=s.imageDirection[field]; if(v==null||v==='') return; out.push(`${label}: ${['restore','startFocus'].includes(field)?(v?'ja':'nej'):field==='copy'?(v==='compact'?'kompakt':v==='chapter'?'kapitel':'normal'):Array.isArray(v)?v.join(' '):v}`);
+      const v=s.imageDirection[field]; if(v==null||v==='') return; out.push(`${label}: ${['restore','startFocus'].includes(field)?(v?'ja':'nej'):field==='copy'?(GUIDED_COPY[v] || 'normal'):Array.isArray(v)?v.join(' '):v}`);
     });
     if (L === 'egen' && s.imageDirection && Array.isArray(s.imageDirection.start) && s.imageDirection.start.length) out.push(`startutsnitt: ${s.imageDirection.start.join(' ')}`);
     if ((L === 'ordbild' || L === 'bildfält') && s.imageDirection && Array.isArray(s.imageDirection.focus) && s.imageDirection.focus.length) out.push(`fokuspunkt: ${s.imageDirection.focus.join(' ')}`);

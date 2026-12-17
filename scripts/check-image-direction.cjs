@@ -119,6 +119,20 @@ assert.equal(Scen.normalizeImageDirection({imageDirection:{maxZoom:100}}).maxZoo
 assert.equal(Scen.normalizeImageDirection({imageDirection:{maxZoom:-1}}).maxZoom,1);
 console.log('OK: kompakt textband, maxzoom, manus-roundtrip och bevarade standardvärden.');
 
+const noBand=Manus.parse(`[bildregi]
+bild: test.png
+bildläge: vandring
+textband: inget
+direktfokus: ja
+återställ: nej
+- ledtrad | Ledtråd | 50 | 80 | 54 | 11`).slides[0];
+const noBandRound=Manus.parse(Manus.stringify({title:'Ledtråd',slides:[noBand]})).slides[0];
+assert.equal(noBandRound.imageDirection.copy,'none');
+const noBandHtml=Scen.renderSlide(noBandRound,0,deck);
+assert.match(noBandHtml,/data-guided-copy="none"/);
+assert.match(noBandHtml,/data-dramaturgy-focus="0"/);
+assert.doesNotMatch(noBandHtml,/data-step="/);
+
 const chapterSlide=Manus.parse(`[bildregi]
 etikett: Träna själv
 bild: test.png

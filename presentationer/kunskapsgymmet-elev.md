@@ -100,25 +100,24 @@ maxzoom: 1.35
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Visa ledtråd | 34.65 | 88.8 | 8.1 | 6.3
+- steg1 | Visa ledtråd | 34.65 | 88.8 | 8.1 | 6.3 | Om du fastnar på en uppgift kan du få hjälp med nästa steg.
 > Välj Visa ledtråd. Ge eleverna en stund att räkna vidare innan du visar svaret.
 
 ---
 
 [bildregi]
 bild: bilder/verktygspresentation/vandring/kg-st-ledtrad.webp
-alt: Ledtråden uppmärksammar att startläget inte är noll. Svarsfältet har enheten m/s.
+alt: Ledtråden lyder ”Startläget är inte noll. Använd förändringen i läge.”
 bildläge: vandring
 direktfokus: ja
 återställ: nej
-textband: kompakt
+textband: inget
 maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Startläget är 4 meter | 50 | 79.8 | 53.4 | 11 | Föremålet har rört sig 25 − 4 = 21 meter.
-- steg2 | 21 meter på 6 sekunder | 50 | 63.9 | 53.4 | 20.5 | Hastigheten är 3,5 m/s. Skriv 3,5 i rutan.
-> Fråga varför vi drar bort fyra meter. Skriv hela uträkningen på papper. I svarsfältet skriver du bara talet. Här är enheten redan vald.
+- steg1 | Ledtråd | 50 | 79.8 | 53.4 | 11
+> Låt eleverna läsa ledtråden och räkna vidare själva. Fråga hur startläget påverkar beräkningen.
 
 ---
 
@@ -181,7 +180,7 @@ maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Genomgångar | 40.31 | 49.93 | 54.13 | 10.69 | Här finns lösta exempel.
+- steg1 | Genomgångar | 40.31 | 49.93 | 54.13 | 10.69 | Här finns lösta typexempel med förklaringar för varje område.
 > Tillbaka i Rörelse ligger Genomgångar ovanför övningsområdena. Det går också att börja här innan du försöker själv.
 
 ---
@@ -227,7 +226,7 @@ maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | 8 / 4 = 2 m/s | 50 | 65.6 | 40.8 | 50 | Välj Träna det här för fler uppgifter om s–t-diagram.
+- steg1 | Träna det här | 50 | 65.6 | 40.8 | 50 | Öva på fler s–t-diagram.
 > Förklara att lutningen visar hastigheten. En vågrät linje skulle betyda att vagnen står stilla. Träna det här ger fler uppgifter. Vi stänger genomgången med krysset och går tillbaka till kurssidan.
 
 ---
@@ -242,8 +241,8 @@ maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Visa passet | 40.3 | 26.3 | 54.2 | 10.8 | Tränaren föreslår ett pass utifrån din tidigare träning.
-> Stäng genomgången och gå tillbaka till tränaren på kurssidan. Välj Visa passet för att se innehållet. Fortsätt öppnar en påbörjad träning.
+- steg1 | Visa passet | 40.3 | 26.3 | 54.2 | 10.8 | Träningen är adaptiv. Uppgifternas svårighetsgrad anpassas efter dina svar.
+> Stäng genomgången och gå tillbaka till tränaren på kurssidan. Tränaren föreslår ett pass utifrån tidigare träning. Förklara att två elever kan öva på samma område och få uppgifter på olika nivåer. Välj Visa passet för att se innehållet. Fortsätt öppnar en påbörjad träning.
 
 ---
 
@@ -273,7 +272,7 @@ maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Byt pass | 40.31 | 63.67 | 51.25 | 16.67 | Med Teknikpass övar du på det du tycker är svårt.
+- steg1 | Byt pass | 40.31 | 63.67 | 51.25 | 16.67 | Med Teknikpass övar du på det du tidigare haft svårt för.
 > Grundpass blandar uppgifter. Teknikpass tränar det du tycker är svårt. Mängdpass ger många uppgifter. Tungt pass ger svårare uppgifter där du redan är stark. Repetitionspass tar upp sådant du inte tränat på ett tag. Repetera dina fel kan också visas.
 
 ---
@@ -289,7 +288,7 @@ maxzoom: 1.25
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Uppdragsboken | 63.44 | 28.22 | 5.5 | 13.78 | Öppna boken för att se dagens uppdrag.
+- steg1 | Uppdragsboken | 63.44 | 28.22 | 5.5 | 13.78 | Öppna boken för att göra uppdrag som ger extra XP.
 > Stäng listan över pass och peka ut bokomslaget bredvid tränarens förslag.
 
 ---
@@ -352,7 +351,7 @@ maxzoom: 1.2
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Topplistan | 77.14 | 3.78 | 7.96 | 5.11
+- steg1 | Topplistan | 77.14 | 3.78 | 7.96 | 5.11 | Tävla med andra elever på skolan eller med din klass mot andra klasser.
 > Stäng Min utveckling. Visa var Topplistan finns bredvid kontoknappen högst upp.
 
 ---
@@ -650,6 +649,7 @@ rubrikrörelse: ingen
 
 [titel]
 rubrik: kunskaps**gymmet**.se
+text: Träna på rätt saker. På rätt nivå.
 bild: bilder/verktygspresentation/kunskapsgymmet.png
 alt: Kunskapsgymmets logotyp
 övergång: tona

@@ -81,7 +81,7 @@ function normalizeImageDirection(sl) {
     const x = Number(p[2]), y = Number(p[3]), w = Number(p[4]), h = Number(p[5]);
     return { id: p[0] || `detail-${index + 1}`, label: p[1] || `Detalj ${index + 1}`, x: Number.isFinite(x) ? x : 50, y: Number.isFinite(y) ? y : 50, w: Number.isFinite(w) ? w : 16, h: Number.isFinite(h) ? h : 20, note: p.slice(6).join(' | ') };
   });
-  return { mode, startFocus: raw.startFocus === true, copy: ['compact','chapter'].includes(raw.copy) ? raw.copy : 'normal', maxZoom: raw.maxZoom != null && raw.maxZoom !== '' && Number.isFinite(Number(raw.maxZoom)) ? Math.max(1,Math.min(3,Number(raw.maxZoom))) : 2.2, restore: raw.restore !== false && !['nej','false','none'].includes(String(raw.restore).toLowerCase()), crop: raw.crop === 'contain' ? 'contain' : 'cover', focus, start, end, safe, shade, direction: dirMap[String(raw.direction || 'none').toLowerCase()] || 'none', speed: speedMap[String(raw.speed || 'slow').toLowerCase()] || 'slow', details };
+  return { mode, startFocus: raw.startFocus === true, copy: ['compact','chapter','none'].includes(raw.copy) ? raw.copy : 'normal', maxZoom: raw.maxZoom != null && raw.maxZoom !== '' && Number.isFinite(Number(raw.maxZoom)) ? Math.max(1,Math.min(3,Number(raw.maxZoom))) : 2.2, restore: raw.restore !== false && !['nej','false','none'].includes(String(raw.restore).toLowerCase()), crop: raw.crop === 'contain' ? 'contain' : 'cover', focus, start, end, safe, shade, direction: dirMap[String(raw.direction || 'none').toLowerCase()] || 'none', speed: speedMap[String(raw.speed || 'slow').toLowerCase()] || 'slow', details };
 }
 function imageBrief(sl, defaults) {
   if (!sl || (!sl.image && !sl.imageDirection && !sl.imageBrief)) return null;

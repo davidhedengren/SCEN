@@ -1,6 +1,6 @@
 # Kunskapsgymmet: elevversion och lärarversion
 
-- **Elevversionen** har 43 scener och 76 framåtsteg från start till slut. Ursprungsversionen krävde 118 steg.
+- **Elevversionen** har 43 scener och 75 framåtsteg från start till slut. Ursprungsversionen krävde 118 steg.
 - **Lärarversionen** har 63 scener och tar cirka 11 minuter. Den avslutas med Uppgiftslabbet.
 
 Den äldre gemensamma presentationen finns i Git (`1bc7e7d`).
@@ -19,12 +19,12 @@ Högerpil går framåt ett klick i taget. Vänsterpil går tillbaka. **N** visar
 | Elevversionen | Visar |
 | --- | --- |
 | 1–15 | Träna själv. Välj kurs och område, lös en fysikuppgift och jämför med en genomgång. |
-| 16–25 | Nästa pass. Se tränarens förslag, uppdragsboken, Min utveckling och topplistorna. |
+| 16–25 | Nästa pass. Se hur träningen anpassas efter elevens svar och följ tränarens förslag, uppdragsboken, Min utveckling och topplistorna. |
 | 26–32 | Hjälpmedel. Använd miniräknare och formelblad och be om återkoppling på en lösning. |
 | 33–42 | Lärarens grupp. Gå med via sökning, länk eller klass. Se dina grupper och starta ett tilldelat pass. |
-| 43 | Prova själv på kunskapsgymmet.se. |
+| 43 | kunskapsgymmet.se med sloganen ”Träna på rätt saker. På rätt nivå.” |
 
-**Vid visning** kan du låta eleverna läsa av diagrammet på bild 6 innan du går vidare. På bild 9 startar nästa klick filmen med svarskontrollen. Stanna gärna vid det andra diagrammet på bild 14 och låt eleverna pröva samma metod. Med **O** kan du välja en bild direkt i översikten.
+**Vid visning** kan du låta eleverna läsa av diagrammet på bild 6 innan du går vidare. På bild 8 visas ledtråden utan extra textruta. På bild 9 startar nästa klick filmen med svarskontrollen. Stanna gärna vid det andra diagrammet på bild 14 och låt eleverna pröva samma metod. Med **O** kan du välja en bild direkt i översikten.
 
 | Lärarversionen | Visar |
 | --- | --- |
@@ -117,7 +117,7 @@ Det skriver över underlaget i `bilder/verktygspresentation/vandring/`. `regions
 
 ## Verifiering
 
-Kontrollera hela den fristående elevversionen i webbläsaren. De 43 scenerna har tillsammans 77 visningslägen inklusive startbilden. Kontrollera att titeln och logotypen får plats utan bildnummer på första bilden. Kontrollera även att filmen på bild 9 startar på klick, går att spela till slutet och återställs när du backar till stillbilden.
+Kontrollera hela den fristående elevversionen i webbläsaren. De 43 scenerna har tillsammans 76 visningslägen inklusive startbilden. Kontrollera att titeln och logotypen får plats utan bildnummer på första bilden. Kontrollera även att filmen på bild 9 startar på klick, går att spela till slutet och återställs när du backar till stillbilden.
 
 Följande kontroller användes vid den tidigare granskningen.
 

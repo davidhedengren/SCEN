@@ -292,7 +292,6 @@ bakgrund: fokusljus
 [egen: regression]
 rubrik: Hus 1 av 4 – förutsäg priset
 text: y = **10** · **x₁** + **50** · **x₂** + **500** · **x₃** + **100**
-etikett: w₁ = 10     w₂ = 50     w₃ = 500     b = 100
 bild: bilder/maskininlarning/hustabell-fel-1-0.svg
 alt: 100 m², 4 rum, pool, 2500 tkr.
 övergång: tona
@@ -307,7 +306,6 @@ bakgrund: fokusljus
 [egen: regression]
 rubrik: Hus 2 av 4 – förutsäg priset
 text: y = **12** · **x₁** + **80** · **x₂** + **600** · **x₃** + **150**
-etikett: w₁ = 12     w₂ = 80     w₃ = 600     b = 150
 bild: bilder/maskininlarning/hustabell-fel-2-0.svg
 alt: 80 m², 3 rum, ingen pool, 1800 tkr.
 övergång: tona
@@ -321,7 +319,6 @@ bakgrund: fokusljus
 [egen: regression]
 rubrik: Hus 3 av 4 – förutsäg priset
 text: y = **14** · **x₁** + **90** · **x₂** + **600** · **x₃** + **180**
-etikett: w₁ = 14     w₂ = 90     w₃ = 600     b = 180
 bild: bilder/maskininlarning/hustabell-fel-3-0.svg
 alt: 120 m², 5 rum, pool, 3200 tkr.
 övergång: tona
@@ -335,7 +332,6 @@ bakgrund: fokusljus
 [egen: regression]
 rubrik: Hus 4 av 4 – förutsäg priset
 text: y = **16** · **x₁** + **110** · **x₂** + **650** · **x₃** + **220**
-etikett: w₁ = 16     w₂ = 110     w₃ = 650     b = 220
 bild: bilder/maskininlarning/hustabell-fel-4-0.svg
 alt: 90 m², 4 rum, ingen pool, 2000 tkr.
 övergång: tona
@@ -347,22 +343,19 @@ bakgrund: fokusljus
 ---
 
 [egen: regression]
-rubrik: Modellen efter fyra hus
+rubrik: Vår modell efter fyra hus
 text: y = **15** · **x₁** + **100** · **x₂** + **650** · **x₃** + **200**
-bild: bilder/maskininlarning/hustabell.svg
-alt: De fyra träningshusen. Priser i tkr.
+etikett: Vi stannar efter ett varv. I praktiken går modellen ofta igenom alla hus flera gånger. För varje varv justeras vikterna och bias för att minska felen.
+bild: bilder/maskininlarning/hustabell-modell.svg
+alt: Verkliga och förutsagda priser för de fyra husen samt felet för varje hus i tusentals kronor.
 övergång: tona
 bakgrund: fokusljus
-- Jämför med de verkliga priserna | bilder/maskininlarning/hustabell-modell.svg | Nu använder vi samma vikter för alla fyra hus. Störst fel får vi för hus 1, där priset blir 250 tkr för högt.
-- Vilken faktor bidrar mest för hus 1? | bilder/maskininlarning/hustabell-modell.svg | Storleken bidrar med 15 · 100 = 1500 tkr. Rummen ger 400 tkr och poolen 650 tkr.
-- Är vi klara? | bilder/maskininlarning/hustabell-modell.svg | Vi stannar efter ett varv i exemplet. I praktiken tränar man ofta flera varv. Nu testar vi på ett nytt hus.
 
 ---
 
 [egen: regression]
 rubrik: Testa modellen på ett nytt hus
 text: y = **15** · **x₁** + **100** · **x₂** + **650** · **x₃** + **200**
-etikett: w₁ = 15     w₂ = 100     w₃ = 650     b = 200
 bild: bilder/maskininlarning/hustabell-fel-5-0.svg
 alt: 110 m², 4 rum, pool.
 övergång: tona

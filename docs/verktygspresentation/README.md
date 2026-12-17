@@ -19,12 +19,12 @@ Högerpil går framåt ett klick i taget. Vänsterpil går tillbaka. **N** visar
 | Elevversionen | Visar |
 | --- | --- |
 | 1–15 | Träna själv. Välj kurs och område, se hur nivån anpassas efter dina svar och jämför din lösning med en genomgång. |
-| 16–25 | Nästa pass. Se tränarens förslag, uppdragsboken, Min utveckling och topplistorna. |
+| 16–25 | Nästa pass. Välj ett område själv eller låt tränaren föreslå ett pass. Utforska uppdragsboken, Min utveckling och topplistorna. |
 | 26–32 | Hjälpmedel. Använd miniräknare och formelblad och be om återkoppling på en lösning. |
-| 33–42 | Lärarens grupp. Gå med via sökning, länk eller klass. Se dina grupper och starta ett tilldelat pass. |
+| 33–42 | Lärarens grupp. Gå med via sökning, länk eller klass. Se dina grupper och starta ett pass som läraren har delat med dig eller hela gruppen. |
 | 43 | kunskapsgymmet.se med sloganen ”Träna på rätt saker. På rätt nivå.” |
 
-**Vid visning** kan du låta eleverna läsa av diagrammet på bild 6 innan du går vidare. På bild 8 visas ledtråden utan extra textruta. På bild 9 startar nästa klick filmen med svarskontrollen. Stanna gärna vid det andra diagrammet på bild 14 och låt eleverna pröva samma metod. Med **O** kan du välja en bild direkt i översikten.
+**Vid visning** kan du låta eleverna läsa av diagrammet på bild 6 innan du går vidare. På bild 8 visas ledtråden utan extra textruta. På bild 9 startar nästa klick filmen med svarskontrollen. På bild 14 ser eleverna var typuppgiften finns i genomgången. Nästa bild visar hur de kan öva vidare på samma område. Med **O** kan du välja en bild direkt i översikten.
 
 | Lärarversionen | Visar |
 | --- | --- |

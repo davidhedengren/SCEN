@@ -7,11 +7,12 @@ tema: gymmet
 [titel]
 rubrik: Så använder du
 Kunskaps**gymmet**
+text: Svårigheten anpassas hela tiden efter dina svar.
 bild: bilder/verktygspresentation/kunskapsgymmet.png
 alt: Kunskapsgymmets logotyp
 övergång: tona
 rubrikrörelse: ingen
-> Börja på elevens startsida. Följ en fysikuppgift från kursval till lösning och visa hur eleven sedan kan träna vidare. Alla konton och resultat i visningen är fiktiva.
+> Berätta att träningen är adaptiv. Två elever kan träna på samma område och få uppgifter på olika nivåer. Visa sedan hur eleven väljer kurs och område. Alla konton och resultat i visningen är fiktiva.
 
 ---
 
@@ -78,7 +79,7 @@ rubrikrörelse: ingen
 
 [bildregi]
 rubrik: Adaptiv träning
-text: Svårighetsgraden anpassas efter dina svar, även när du väljer område själv.
+text: Svårigheten anpassas hela tiden efter dina svar.
 bild: bilder/verktygspresentation/vandring/kg-st-uppgift.webp
 alt: Ett s–t-diagram med en rät linje från 4 meter vid 0 sekunder till 25 meter vid 6 sekunder.
 bildläge: vandring
@@ -89,7 +90,7 @@ beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
 - steg1 | Läs av grafen | 50 | 48.4 | 31 | 32 | Hur långt rör sig föremålet på sex sekunder?
-> Förklara att två elever kan öva på samma område och få uppgifter på olika nivåer. Nivån anpassas både när du väljer område själv och när du följer ett träningspass. Ge eleverna tid att läsa av båda axlarna i uppgift 3.242. Fråga var linjen börjar och slutar. Låt dem göra en egen uträkning på papper innan du visar ledtråden.
+> Peka ut nivåmarkeringen uppe till vänster i uppgiften. Nivån anpassas både vid egen träning och i träningspass. Ge eleverna tid att läsa av båda axlarna i uppgift 3.242. Fråga var linjen börjar och slutar. Låt dem göra en egen uträkning på papper innan du visar ledtråden.
 
 ---
 
@@ -213,8 +214,8 @@ maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Vagnen startar vid noll | 50 | 63.39 | 40.38 | 39.84 | Den rör sig åtta meter på fyra sekunder. Hur snabbt går den?
-> Låt eleverna räkna innan du visar lösningen. Fråga vad som skiljer den här grafen från den första.
+- steg1 | Genomgång | 50 | 63.39 | 40.38 | 39.84 | Här ser du en typuppgift om s–t-diagram.
+> Visa var typuppgiften finns i genomgången. Bläddra sedan ned till lösningen.
 
 ---
 
@@ -230,7 +231,7 @@ beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
 - steg1 | Träna det här | 50 | 65.6 | 40.8 | 50 | Här kan du välja att öva på fler s–t-diagram.
-> Förklara att lutningen visar hastigheten. En vågrät linje skulle betyda att vagnen står stilla. Träna det här ger fler uppgifter. Vi stänger genomgången med krysset och går tillbaka till kurssidan.
+> Visa hur eleven kan fortsätta direkt från genomgången till fler uppgifter inom samma område. Stäng sedan genomgången och gå tillbaka till kurssidan.
 
 ---
 
@@ -244,7 +245,7 @@ maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Visa passet | 40.3 | 26.3 | 54.2 | 10.8 | Här kan du se vad tränaren föreslår innan du startar passet.
+- steg1 | Visa passet | 40.3 | 26.3 | 54.2 | 10.8 | Du kan välja själv vad du vill träna på eller låta tränaren föreslå ett pass.
 > Stäng genomgången och gå tillbaka till tränaren på kurssidan. Tränaren föreslår ett pass utifrån tidigare träning. Välj Visa passet för att se innehållet. Fortsätt öppnar en påbörjad träning.
 
 ---
@@ -275,7 +276,7 @@ maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Byt pass | 40.31 | 63.67 | 51.25 | 16.67 | Med Teknikpass övar du på det du tidigare haft svårt för.
+- steg1 | Byt pass | 40.31 | 63.67 | 51.25 | 16.67 | Med till exempel Teknikpass får du öva på det du tidigare haft svårt för.
 > Grundpass blandar uppgifter. Teknikpass tränar det du tycker är svårt. Mängdpass ger många uppgifter. Tungt pass ger svårare uppgifter där du redan är stark. Repetitionspass tar upp sådant du inte tränat på ett tag. Repetera dina fel kan också visas.
 
 ---
@@ -630,8 +631,8 @@ maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Dina träningspass | 50 | 49.3 | 73.5 | 18.8 | Här kan du starta ett pass som din lärare har delat.
-> När läraren delar ett pass visas det ovanför kurserna på startsidan. I exemplet heter passet Inför Prov v.50.
+- steg1 | Dina träningspass | 50 | 49.3 | 73.5 | 18.8 | Din lärare kan också ge dig ett individuellt pass anpassat efter din kunskapsutveckling och dina behov.
+> Läraren kan dela ett pass med hela gruppen eller med en enskild elev. Visa knappen Börja ovanför kurserna på startsidan. I exemplet heter passet Inför Prov v.50.
 
 ---
 
@@ -657,4 +658,4 @@ bild: bilder/verktygspresentation/kunskapsgymmet.png
 alt: Kunskapsgymmets logotyp
 övergång: tona
 rubrikrörelse: ingen
-> Låt eleverna logga in och välja en uppgift. De kan börja på egen hand eller öppna ett pass som du har delat med gruppen.
+> Låt eleverna logga in. De kan välja ett område själva, få ett förslag från tränaren eller öppna ett pass som du har delat med dem.

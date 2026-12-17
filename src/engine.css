@@ -194,6 +194,7 @@
 .scen [data-image-mode="guided"] .ir-detail b{color:var(--accent-2);font-size:30px;flex:none;max-width:45%;line-height:1.15}
 .scen [data-image-mode="guided"] .ir-detail p{color:var(--ink);font-size:27px;line-height:1.3;margin:0}
 .scen [data-image-mode="guided"][data-guided-caption="top"] .ir-detail{top:68px;bottom:auto}
+.scen [data-guided-copy="none"] :is(.ir-copy,.ir-detail>div){display:none}
 .scen [data-guided-copy="compact"] .ir-copy{left:32px;bottom:20px;width:max-content;max-width:calc(100% - 64px);min-height:0;gap:18px;padding:12px 18px;border-radius:12px}
 .scen [data-guided-copy="compact"] .ir-copy h2,.scen [data-guided-copy="compact"] .ir-copy h2.long{font-size:28px;line-height:1.15;max-width:none;flex:0 1 auto;min-width:0}
 .scen [data-guided-copy="compact"] .ir-kicker{font-size:14px}
@@ -203,6 +204,18 @@
 .scen [data-guided-copy="compact"] .ir-detail b{font-size:25px}
 .scen [data-guided-copy="compact"] .ir-detail p{font-size:24px;line-height:1.25}
 .scen:has(.slide.active[data-guided-copy="compact"]) .sc-counter{right:40px;bottom:24px;padding:6px 10px;border-radius:8px;background:var(--bg);color:var(--muted);font-size:20px}
+/* Kapitel behåller etiketten vid övergången från helbild till detalj. */
+.scen [data-guided-copy="chapter"] .ir-guided-frame{box-shadow:0 0 0 5000px rgba(4,9,16,.43)}
+.scen [data-guided-copy="chapter"] .ir-copy{left:32px;bottom:20px;width:max-content;max-width:calc(100% - 180px);min-height:0;gap:22px;padding:14px 20px;border-radius:10px}
+.scen [data-guided-copy="chapter"] .ir-copy h2,.scen [data-guided-copy="chapter"] .ir-copy h2.long{font-size:32px;max-width:none;flex:0 1 auto}
+.scen [data-guided-copy="chapter"] .ir-kicker{font:600 19px/1.2 var(--font);letter-spacing:.07em}
+.scen [data-guided-copy="chapter"] .ir-detail{left:32px;right:32px;bottom:20px}
+.scen :is([data-guided-start="focus"],[data-guided-copy="chapter"]) .ir-detail>div{padding:18px 26px;gap:30px;min-height:88px;border-radius:10px}
+.scen :is([data-guided-start="focus"],[data-guided-copy="chapter"]) .ir-chapter{font:600 19px/1.2 var(--font);letter-spacing:.07em;color:var(--muted);max-width:22%;flex:none;border-right:1px solid var(--muted);padding-right:28px}
+.scen :is([data-guided-start="focus"],[data-guided-copy="chapter"]) .ir-detail b{font:700 34px/1.1 var(--font-display,var(--font));letter-spacing:-.02em;max-width:36%}
+.scen :is([data-guided-start="focus"],[data-guided-copy="chapter"]) .ir-detail p{font-size:29px;line-height:1.2}
+.scen :is([data-guided-start="focus"],[data-guided-copy="chapter"])[data-guided-caption="bottom"] .ir-detail>div{padding-right:132px}
+.scen:has(.slide.active:is([data-guided-start="focus"],[data-guided-copy="chapter"])) .sc-counter{right:50px;bottom:43px;padding:6px 10px;background:var(--bg);color:var(--muted);font-size:22px;border-radius:8px}
 .scen [data-body-motion="none"] .ir-guided-frame,.scen.static .ir-guided-frame{transition:none!important}
 @media(prefers-reduced-motion:reduce){.scen .ir-guided-frame{transition:none!important}}
 .scen [data-layout="bildregi"][data-image-mode="reveal"] .ir-detail{z-index:4;transform:none;background-color:#0d1118;background-image:linear-gradient(135deg,rgba(255,255,255,.035),transparent 52%),linear-gradient(90deg,transparent 0 92%,rgba(255,255,255,.045));border-right:1px solid rgba(255,255,255,.12);opacity:1!important}
@@ -419,6 +432,27 @@
 .scen .bleed{position:absolute;top:0;right:0;bottom:0;width:760px;margin:0}
 .scen .bleed img{width:100%;height:100%;object-fit:cover;display:block}
 .scen .bleed::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0,transparent 22%)}
+/* Kunskapsgymmet och Uppgiftslabbet använder titelbildens bild som logotyp. */
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) .slide.withimg[data-layout="title"]{padding:100px;grid-template-columns:minmax(0,1fr);place-content:center;justify-items:center;gap:46px;text-align:center;background:radial-gradient(ellipse at 50% 40%,#f9fcff 0%,var(--bg) 72%,#dce9fb 100%)}
+.scen[data-theme-id="labbet"] .slide.withimg[data-layout="title"]{background:radial-gradient(ellipse at 50% 40%,#fff 0%,var(--bg) 72%,#fbe3db 100%)}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) .withimg[data-layout="title"] .bleed{position:static;order:-1;width:206px;height:206px;overflow:hidden;border-radius:30%;box-shadow:0 16px 40px -20px #0b315d66;animation:none}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) .withimg[data-layout="title"] .bleed::after{display:none}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) .withimg[data-layout="title"] h1{justify-self:center;width:100%;text-wrap:wrap;font-size:154px;line-height:1.04;letter-spacing:-.04em}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) .withimg[data-layout="title"] h1:has(br)::first-line{font-size:76px;font-weight:500;line-height:1.45;letter-spacing:-.04em}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) .withimg[data-layout="title"] .lead{max-width:42ch;font-size:58px;font-weight:500;letter-spacing:-.03em;color:var(--ink)}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) .withimg[data-layout="title"] mark{color:var(--accent);background:none}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]):has(.slide.active.withimg[data-layout="title"]) :is(.sc-counter,.sc-progress){display:none}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) [data-guided-copy="compact"] :is(.ir-copy,.ir-detail>div){background:var(--surface);border-color:var(--line);border-left:6px solid var(--accent);box-shadow:0 6px 24px #0b21331a}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) [data-guided-copy="compact"] .ir-copy{padding:14px 23px;max-width:calc(100% - 180px)}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) [data-guided-copy="compact"] .ir-copy h2{font-size:32px;letter-spacing:-.025em}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) [data-guided-copy="compact"] .ir-detail>div{min-height:84px;gap:32px;padding:17px 26px}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) [data-guided-copy="compact"][data-guided-caption="bottom"] .ir-detail>div{padding-right:135px}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) [data-guided-copy="compact"] .ir-detail b{font-size:33px;letter-spacing:-.025em}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) [data-guided-copy="compact"] .ir-detail p{font-size:29px;line-height:1.24}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) :is([data-guided-copy="compact"],[data-guided-copy="none"]) .ir-guided-frame{box-shadow:0 0 0 5000px rgba(8,28,54,.4)}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]):has(.slide.active:is([data-guided-copy="compact"],[data-guided-copy="none"])) .sc-counter{background:var(--surface);font-size:21px;right:50px;bottom:32px}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]):has(.slide.active[data-guided-copy="compact"][data-dramaturgy-state="focus"][data-guided-caption="bottom"]) .sc-counter{bottom:41px}
+
 .scen .slide.hasbanner{padding-top:344px;gap:40px}
 .scen .banner{position:absolute;left:0;right:0;top:0;height:296px;margin:0}
 .scen .banner img{width:100%;height:100%;object-fit:cover;display:block}

@@ -31,6 +31,13 @@ exempel när en markerad knapp ska följas av den meny som knappen öppnar.
 Bakåt från nästa scen återvänder då till den sista markerade detaljen.
 Inställningen finns även som kryssruta i redigeraren och gäller också detaljresa
 och spotlight. Utelämnad inställning eller `återställ: ja` behåller återgången.
+Med `direktfokus: ja` visas den första detaljen direkt när scenen öppnas. I redigeraren
+heter valet **Visa första markeringen direkt**. Etiketten följer med i textbandet.
+En bild med en detalj och `återställ: nej` behöver då bara ett klick för att gå vidare
+till nästa bild. Fler detaljer visas med ett klick per detalj. Om en film är knuten till
+första detaljen startar scenen ändå med helbild så att du kan starta filmen på klick.
+Utelämna `direktfokus` för att alltid börja med helbild.
+
 Förklaringen ligger i ett separat band och flyttas upp när fokus ligger längst ned.
 
 Det är samma återanvändbara Bildregi-layout, med ett nytt kameraläge. Det passar
@@ -54,7 +61,9 @@ Koordinaterna är centrum X/Y samt bredd/höjd i procent av den visade bildytan.
 Kameran begränsas till bildens kanter och som standard högst 2,2 gångers zoom.
 Med `maxzoom: 1.65` behålls mer av omgivningen vid varje markering (tillåtet
 intervall 1–3). `textband: kompakt` ger en mindre rubriketikett och smalare
-fokusband, så att bilden får mer plats. Båda inställningarna finns i
+fokusband, så att bilden får mer plats. Med `textband: kapitel` följer
+avsnittets etikett med från helbilden till varje markering. Med `textband: inget`
+visas helbild och markeringar utan textrutor. Valen finns i
 redigeraren för Vandring. Utelämnade värden behåller det tidigare utseendet
 och zoomtaket. Bildens helhetsläge visar fortfarande hela 16:9-bilden.
 En film med samma format kan startas på ett visst fokussteg med `film:` och

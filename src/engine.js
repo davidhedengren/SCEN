@@ -21,6 +21,8 @@ const LAYOUTS = {tidsresa:"Tidsresa",etapper:"Etapper",vagval:"Vägval",lager:"L
 const THEMES = {
   signal: { name: 'Signal', desc: 'Djup midnattsblå, elektrisk cyan och violett. Fylliga färgfält och tydlig typografi.', look: 'dark', v: { bg: '#080E25', surface: '#152444', ink: '#F0F6FF', muted: '#A5B6D4', line: '#2B4065', accent: '#5FE7ED', 'accent-2': '#9C87FF', hl: 'rgba(95,231,237,.22)' }, fd: '"Familjen Grotesk",system-ui,sans-serif', fb: '"Hanken Grotesk",system-ui,sans-serif', hw: 700, ht: '-.035em', r: '24px', ta: 'words', fonts: ['Familjen+Grotesk:wght@400;500;600;700', 'Hanken+Grotesk:wght@400;500;600'] },
   djup: { name: 'Djup', desc: 'Mörkt och djupt med mjukt ljus i ytan, korallglöd och kall turkos. Familjen Grotesk och Hanken Grotesk. Inga ramar, stora ytor och tung typografi.', look: 'dark', v: { bg: '#0B0C10', surface: '#16181F', ink: '#F5F3EF', muted: '#A3A5AE', line: '#23262E', accent: '#FF9466', 'accent-2': '#5FDCC4', hl: 'rgba(255,148,102,.30)' }, fd: '"Familjen Grotesk",system-ui,sans-serif', fb: '"Hanken Grotesk",system-ui,sans-serif', hw: 700, ht: '-.045em', r: '28px', ta: 'words', glow: true, fonts: ['Familjen+Grotesk:wght@400;500;600;700', 'Hanken+Grotesk:wght@400;500;600'] },
+  gymmet: { name: 'Kunskapsgymmet', desc: 'Ljusblått och vitt med Instrument Sans. Titelbildens bild visas som en logotyp.', look: 'light', v: { bg: '#E7EEF9', surface: '#FCFDFF', ink: '#0E141C', muted: '#4A5766', line: '#C9D8EB', accent: '#1A66C2', 'accent-2': '#145BAF', hl: 'rgba(26,102,194,.16)' }, fd: '"Instrument Sans",system-ui,sans-serif', fb: '"Instrument Sans",system-ui,sans-serif', hw: 700, ht: '-.035em', r: '16px', ta: 'fade', fonts: ['Instrument+Sans:wght@400;500;600;700'] },
+  labbet: { name: 'Uppgiftslabbet', desc: 'Vitt och tegelrött med Instrument Sans. Titelbildens bild visas som en logotyp.', look: 'light', v: { bg: '#FFF2EE', surface: '#FFFEFD', ink: '#10273D', muted: '#564C49', line: '#E9D1CA', accent: '#B43123', 'accent-2': '#962218', hl: 'rgba(180,49,35,.16)' }, fd: '"Instrument Sans",system-ui,sans-serif', fb: '"Instrument Sans",system-ui,sans-serif', hw: 700, ht: '-.035em', r: '16px', ta: 'fade', fonts: ['Instrument+Sans:wght@400;500;600;700'] },
   scen: { name: 'Scen', desc: 'Systemets typsnitt. Följer ljust och mörkt läge, välj färg själv.' },
   bana: { name: 'Bana', desc: 'Ljust stengrått, grafit och signalorange. Syne och Figtree, med ett fint korn i ytan. Gjort för banmallarna.', look: 'light', v: { bg: '#ECEDEA', surface: '#F7F7F4', ink: '#15171C', muted: '#5C6169', line: '#C8CAC4', accent: '#F2521D', 'accent-2': '#1D3FD1', hl: 'rgba(242,82,29,.16)' }, fd: '"Syne",system-ui,sans-serif', fb: '"Figtree",system-ui,sans-serif', fm: '"JetBrains Mono",ui-monospace,Menlo,monospace', hw: 700, ht: '-.035em', r: '26px', ta: 'mask', grain: true, fonts: ['Syne:wght@600;700;800', 'Figtree:wght@400;500;600', 'JetBrains+Mono:wght@400;500'] },
   nattbana: { name: 'Nattbana', desc: 'Banmallarna i mörker: nästan svart grafit, glödande orange och kobolt, med korn.', look: 'dark', v: { bg: '#0F1013', surface: '#17191E', ink: '#EDEDE8', muted: '#8F949C', line: '#2A2D34', accent: '#FF6B35', 'accent-2': '#7D95FF', hl: 'rgba(255,107,53,.2)' }, fd: '"Syne",system-ui,sans-serif', fb: '"Figtree",system-ui,sans-serif', fm: '"JetBrains Mono",ui-monospace,Menlo,monospace', hw: 700, ht: '-.035em', r: '26px', ta: 'mask', grain: true, fonts: ['Syne:wght@600;700;800', 'Figtree:wght@400;500;600', 'JetBrains+Mono:wght@400;500'] },
@@ -80,7 +82,7 @@ function normalizeImageDirection(sl) {
     const x = Number(p[2]), y = Number(p[3]), w = Number(p[4]), h = Number(p[5]);
     return { id: p[0] || `detail-${index + 1}`, label: p[1] || `Detalj ${index + 1}`, x: Number.isFinite(x) ? x : 50, y: Number.isFinite(y) ? y : 50, w: Number.isFinite(w) ? w : 16, h: Number.isFinite(h) ? h : 20, note: p.slice(6).join(' | ') };
   });
-  return { mode, copy: raw.copy === 'compact' ? 'compact' : 'normal', maxZoom: raw.maxZoom != null && raw.maxZoom !== '' && Number.isFinite(Number(raw.maxZoom)) ? Math.max(1,Math.min(3,Number(raw.maxZoom))) : 2.2, restore: raw.restore !== false && !['nej','false','none'].includes(String(raw.restore).toLowerCase()), crop: raw.crop === 'contain' ? 'contain' : 'cover', focus, start, end, safe, shade, direction: dirMap[String(raw.direction || 'none').toLowerCase()] || 'none', speed: speedMap[String(raw.speed || 'slow').toLowerCase()] || 'slow', details };
+  return { mode, startFocus: raw.startFocus === true, copy: ['compact','chapter','none'].includes(raw.copy) ? raw.copy : 'normal', maxZoom: raw.maxZoom != null && raw.maxZoom !== '' && Number.isFinite(Number(raw.maxZoom)) ? Math.max(1,Math.min(3,Number(raw.maxZoom))) : 2.2, restore: raw.restore !== false && !['nej','false','none'].includes(String(raw.restore).toLowerCase()), crop: raw.crop === 'contain' ? 'contain' : 'cover', focus, start, end, safe, shade, direction: dirMap[String(raw.direction || 'none').toLowerCase()] || 'none', speed: speedMap[String(raw.speed || 'slow').toLowerCase()] || 'slow', details };
 }
 function imageBrief(sl, defaults) {
   if (!sl || (!sl.image && !sl.imageDirection && !sl.imageBrief)) return null;
@@ -633,9 +635,15 @@ function renderSlide(sl, i, deck, img) {
         attrs += ` data-image-mode="live" data-live-state="overview"`;
         break;
       }
+      // Första markeringen kan visas direkt. En film på första steget behöver alltid ett eget klick.
+      const direct = steps && d.mode === 'guided' && d.startFocus && d.details.length > 0 &&
+        !(sl.video && sl.videoFocus === d.details[0].id);
+      if (direct) attrs += ' data-guided-start="focus"';
+      const showChapter = direct || (d.mode === 'guided' && d.copy === 'chapter');
+      const chapter = showChapter && sl.caption ? `<span class="ir-chapter">${fmt(sl.caption)}</span>` : '';
       const detailNodes = d.details.map((o, index) => {
         const scale = Math.max(1.16, Math.min(2.1, 72 / Math.max(o.w, o.h, 12)));
-        return `<div class="ir-detail${o.x > 58 ? ' ir-detail-left' : ''}${o.y > 64 ? ' ir-detail-up' : ''}${o.y < 42 ? ' ir-detail-down' : ''}" data-image-detail-id="${esc(o.id)}" data-dramaturgy-item data-dramaturgy-focus="${index + 1}" data-image-x="${o.x}" data-image-y="${o.y}" data-image-w="${o.w}" data-image-h="${o.h}" data-image-scale="${scale.toFixed(3)}" style="--detail-x:${o.x}%;--detail-y:${o.y}%;--detail-w:${o.w}%;--detail-h:${o.h}%"${steps ? st('none') : ''}><i aria-hidden="true"></i><div><b>${fmt(o.label)}</b>${o.note ? `<p>${fmt(o.note)}</p>` : ''}</div></div>`;
+        return `<div class="ir-detail${o.x > 58 ? ' ir-detail-left' : ''}${o.y > 64 ? ' ir-detail-up' : ''}${o.y < 42 ? ' ir-detail-down' : ''}" data-image-detail-id="${esc(o.id)}" data-dramaturgy-item data-dramaturgy-focus="${direct ? index : index + 1}" data-image-x="${o.x}" data-image-y="${o.y}" data-image-w="${o.w}" data-image-h="${o.h}" data-image-scale="${scale.toFixed(3)}" style="--detail-x:${o.x}%;--detail-y:${o.y}%;--detail-w:${o.w}%;--detail-h:${o.h}%"${steps && (!direct || index > 0) ? st('none') : ''}><i aria-hidden="true"></i><div>${chapter}<b>${fmt(o.label)}</b>${o.note ? `<p>${fmt(o.note)}</p>` : ''}</div></div>`;
       }).join('');
       let semantic = '', restore = '';
       if (d.mode === 'detail' || d.mode === 'spotlight' || d.mode === 'guided') {
@@ -3358,6 +3366,8 @@ function player(root, deck, opt) {
     slides.forEach(sec => {
       const g = new Map();
       sec.querySelectorAll('[data-step]').forEach(el => { const n = +el.dataset.step; if (!g.has(n)) g.set(n, []); g.get(n).push(el); });
+      // Låt kameran stå rätt före intoningen, även vid första besöket.
+      if (sec.dataset.guidedStart === 'focus') applyDramaturgy(sec, 0, false);
       sec._groups = [...g.keys()].sort((a, b) => a - b).map(k => g.get(k));
     });
   }
@@ -3792,7 +3802,7 @@ button{font:inherit;padding:8px 14px;border-radius:8px;border:1px solid #26345A;
 
   build(); fit();
   show(opt.start || 0, { anim: mode === 'present' && !opt.startStep, atEnd: mode === 'preview', step:opt.startStep, playCue:opt.startStep > 0 });
-  if (mode === 'present' && opt.hint !== false) setTimeout(() => toast('→ eller klick går vidare · ? visar tangenter'), 600);
+  if (mode === 'present' && opt.hint !== false && !(['gymmet', 'labbet'].includes(sc.dataset.themeId) && deck.slides[cur]?.layout === 'title')) setTimeout(() => toast('→ eller klick går vidare · ? visar tangenter'), 600);
 
   return {
     el: sc,

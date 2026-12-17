@@ -27,7 +27,7 @@ bild: bilder/maskininlarning/ny-vad-ar-ml.webp
 alt: Två händer av ljus sorterar fotografier av katter och hundar i två högar.
 övergång: tona
 bakgrund: fokusljus
-- Systemen behöver **mycket data**. Med hjälp av algoritmer hittar de mönster, gör förutsägelser och fattar beslut, utan att en människa behöver hjälpa till.
+- Många modeller behöver **mycket data** för att lära sig känna igen mönster. Sedan kan de använda mönstren för att göra förutsägelser om nya exempel.
 
 ---
 
@@ -226,25 +226,25 @@ bakgrund: fokusljus
 
 ---
 
-[formel]
-rubrik: Linjär regression
-formel: y = w · x + b
-slutsats: (Jämför med y = kx + m)
+[egen: linjar-modell]
+rubrik: Linjär regression med en indata
+text: y = **w** · **x** + **b**
 övergång: tona
 bakgrund: fokusljus
-- w | vikt
-- b | bias
+- x | Det vi vet, till exempel husets storlek i m².
+- w | Vikten anger hur mycket priset ändras per extra m². Den motsvarar k i y = kx + m.
+- b | Bias är det tal vi lägger till. Det motsvarar m i y = kx + m.
 
 ---
 
-[formel]
-rubrik: Linjär regression
-formel: y = w₁ · x₁ + w₂ · x₂ + w₃ · x₃ + ⋯ + wₙ · xₙ + b
-slutsats: Under träningen ändrar modellen vikterna (w) och bias (b) lite i taget, så att förutsägelserna hamnar så nära de verkliga värdena som möjligt.
+[egen: linjar-modell]
+rubrik: Linjär regression med flera indata
+text: y = **w₁** · **x₁** + **w₂** · **x₂** + **w₃** · **x₃** + ⋯ + **wₙ** · **xₙ** + **b**
 övergång: tona
 bakgrund: fokusljus
-- w₁ · x₁ + w₂ · x₂ + w₃ · x₃ + ⋯ + wₙ · xₙ | Med flera indata får varje indata en egen **vikt** (w). Vikten visar hur mycket den påverkar resultatet.
-- b | bias
+- x₁, x₂, … | Vi kan använda flera uppgifter om huset för att förutsäga priset.
+- w₁, w₂, … | Varje indata har en egen vikt. Vi multiplicerar varje värde med sin vikt och lägger ihop resultaten.
+- b | Till sist lägger vi till bias. Under träningen justerar vi både vikterna och bias.
 
 ---
 
@@ -258,7 +258,7 @@ alt: En vandrare med lykta går nedför en dimmig sluttning mot dalens lysande b
 bakgrund: fokusljus
 - Startar slumpmässigt | Modellen börjar med slumpmässiga värden på vikterna (w) och bias (b).
 - Justerar vikterna | Modellen jämför sin förutsägelse med det verkliga värdet för en datapunkt. Sedan räknar den ut hur vikterna ska ändras för att felet ska bli mindre.
-- Upprepar | Samma sak görs för nästa datapunkt, och nästa. Varje varv kallas en iteration. Vikterna blir bättre och linjen passar datan allt bättre.
+- Upprepar | Varje gång vi uppdaterar vikterna och bias gör vi en **iteration**. När vi har gått igenom alla träningsexempel en gång har vi gjort en **epok**.
 > När vikterna justeras efter en datapunkt i taget kallas metoden stokastisk gradientnedstigning.
 
 ---
@@ -298,7 +298,7 @@ alt: 100 m², 4 rum, pool, 2500 tkr.
 bakgrund: fokusljus
 - Beräkna priset | bilder/maskininlarning/hustabell-fel-1-pris.svg | y = **10** · **100** + **50** · **4** + **500** · **1** + **100**\\ny = 1000 + 200 + 500 + 100\\ny = 1800 tkr
 - Beräkna felet | bilder/maskininlarning/hustabell-fel-1.svg | Verkligt pris − förutsagt pris\\n2500 − 1800 = 700 tkr\\nModellen ligger 700 tkr för lågt.
-- Justera vikter och bias | bilder/maskininlarning/hustabell-fel-1.svg | Vi höjer vikterna och bias.\\nw₁ = 12     w₂ = 80     w₃ = 600     b = 150
+- Justera vikter och bias | bilder/maskininlarning/hustabell-fel-1.svg | Vi höjer vikterna och bias. Här använder vi enkla tal för att visa hur det går till.\\nw₁ = 12     w₂ = 80     w₃ = 600     b = 150
 > Vi startar med slumpmässiga värden. Justeringarna är avrundade räkneexempel som visar riktningen, inte exakta gradientsteg.
 
 ---
@@ -396,18 +396,18 @@ bild-vänster: ja
 övergång: svep
 bakgrund: fokusljus
 - En ny datapunkt får samma klass som den datapunkt som ligger närmast.
-- Den är en av de enklaste klassificerarna, eftersom den inte behöver någon träning.
+- Modellen sparar träningsexemplen. När en ny punkt dyker upp jämför den punkten med de sparade exemplen.
 
 ---
 
 [egen: resonemang-i-bild]
 rubrik: Närmaste granne-klassificerare
-text: Titta på den här datan:
+text: Den nya punkten får samma färg som sin närmaste granne.
 bild: bilder/maskininlarning/granne-data.svg
 alt: Röda och blå träningspunkter. Den nya datapunkten visas i nästa steg.
 övergång: tona
 bakgrund: fokusljus
-- Vilken klass får den nya datapunkten? | bilder/maskininlarning/granne-0.svg |
+- Den nya punkten | bilder/maskininlarning/granne-0.svg |
 - Blå | bilder/maskininlarning/granne-1.svg | eftersom den närmaste grannen är blå
 
 ---
@@ -421,6 +421,18 @@ alt: Röda och blå träningspunkter och en ny vit datapunkt nära gränsen mell
 bakgrund: fokusljus
 - k = 1 | bilder/maskininlarning/knn-1.svg | Med k = 1 blir den nya datapunkten röd
 - k = 3 | bilder/maskininlarning/knn-3.svg | Med k = 3 blir den nya datapunkten blå
+
+---
+
+[egen: bild-och-forklaring]
+rubrik: Avstånd till tre grannar
+text: Vi jämför de kvadrerade avstånden från P (2, 2). Då slipper vi dra roten ur.
+bild: bilder/maskininlarning/knn-avstand.svg
+alt: P har en röd granne A och två blå grannar B och C.
+- A · Röd | (3 − 2)² + (2 − 2)² = 1
+- B · Blå | (2 − 2)² + (4 − 2)² = 4
+- C · Blå | (4 − 2)² + (3 − 2)² = 5
+- Resultat | Med k = 1 vinner röd. Med k = 3 vinner blå med två röster mot en.
 
 ---
 
@@ -502,13 +514,13 @@ bakgrund: nätverk
 
 [egen: bild-och-forklaring]
 rubrik: Klassificering med logistisk regression
-bild: bilder/maskininlarning/sigmoid-formel.svg
-alt: En S-formad sigmoidkurva och formeln f(x) = 1 / (1 + e^(−x)).
+bild: bilder/maskininlarning/sannolikhetskurva.svg
+alt: En S-formad kurva som visar sannolikheter mellan 0 och 1.
 övergång: svep
 bakgrund: fokusljus
 - Logistisk regression används ofta när något ska delas in i två klasser (binär klassificering), till exempel om en tumör är elakartad eller godartad.
-- Modellen räknar ut **sannolikheten** att en datapunkt tillhör en viss klass. Till det använder den sigmoidfunktionen, som också kallas den logistiska funktionen.
-- För tumörerna gäller: är sannolikheten större än 50% blir svaret ”elakartad” (1), annars ”godartad” (0).
+- Modellen räknar ut **sannolikheten** att en datapunkt tillhör en viss klass. Kurvan visar hur modellen omvandlar en viktad summa med bias till ett tal mellan 0 och 1.
+- I vårt exempel väljer vi gränsen 50 %. Är sannolikheten högre blir svaret ”elakartad” (1), annars ”godartad” (0).
 
 ---
 
@@ -518,7 +530,7 @@ bild: bilder/maskininlarning/logistisk-0.svg
 alt: Sigmoidkurva med tumörstorlek på x-axeln och elakartad ja eller nej på y-axeln.
 övergång: tona
 bakgrund: fokusljus
-- y ≈ 0,4 | bilder/maskininlarning/logistisk-1.svg | 0,4 < 0,5 så den klassificeras som ”Nej” med 60% säkerhet
+- y ≈ 0,4 | bilder/maskininlarning/logistisk-1.svg | Modellen uppskattar sannolikheten för elakartad till 40 %. Det är under gränsen på 50 %, så modellen väljer godartad.
 
 ---
 
@@ -561,7 +573,7 @@ bakgrund: fokusljus
 [egen: bild-och-forklaring]
 rubrik: K-means-algoritmen
 text: Först väljer man k, alltså hur många kluster datan ska delas in i. Sedan placerar algoritmen ut k **centroider** på slumpmässiga platser och upprepar två steg:
-– En centroid är mittpunkten i ett kluster (medelpunkten av alla datapunkter i klustret)
+– En centroid är medelpunkten för alla punkter i ett kluster.
 bild: bilder/maskininlarning/kmeans-0.svg
 alt: Trettio vita datapunkter. Centroiderna sätts ut på nästa bild.
 övergång: tona
@@ -572,7 +584,18 @@ bakgrund: fokusljus
 
 ---
 
-[egen: resonemang-med-logg]
+[egen: bild-och-forklaring]
+rubrik: Så flyttar vi en centroid
+text: Tre punkter hör till samma kluster. Vi räknar ut deras medelpunkt M.
+bild: bilder/maskininlarning/kluster-mitt.svg
+alt: Punkterna (1, 1), (3, 5) och (5, 3) har medelpunkten (3, 3).
+- x-värdet | (1 + 3 + 5) / 3 = 3
+- y-värdet | (1 + 5 + 3) / 3 = 3
+- Ny position | Vi flyttar centroiden till (3, 3). Sedan jämför vi avstånden till alla centroider igen.
+
+---
+
+[egen: resonemang-i-bild]
 rubrik: K-means-algoritmen
 text: Upprepa: 1. Tilldela, 2. Flytta
 bild: bilder/maskininlarning/kmeans-1.svg
@@ -580,7 +603,7 @@ alt: Trettio vita datapunkter och två centroider, ett rött och ett blått krys
 övergång: tona
 bakgrund: fokusljus
 - 1. Tilldela | bilder/maskininlarning/kmeans-2-1.svg | För varje datapunkt räknar vi ut avståndet till alla centroider.
-- 1. Tilldela | bilder/maskininlarning/kmeans-2-2.svg | Avståndet räknas oftast med avståndsformeln (euklidiskt avstånd): d = √((xᵢ − x꜀)² + (yᵢ − y꜀)²), där (xᵢ, yᵢ) är datapunktens koordinater och (x꜀, y꜀) centroidens koordinater
+- 1. Tilldela | bilder/maskininlarning/kmeans-2-2.svg | Den kortaste sträckan avgör vilket kluster punkten tillhör.
 - | bilder/maskininlarning/kmeans-2-3.svg |
 - | bilder/maskininlarning/kmeans-2-4.svg |
 - | bilder/maskininlarning/kmeans-2-5.svg |
@@ -592,7 +615,7 @@ bakgrund: fokusljus
 - | bilder/maskininlarning/kmeans-2-11.svg |
 - | bilder/maskininlarning/kmeans-2-12.svg |
 - | bilder/maskininlarning/kmeans-2.svg |
-- 2. Flytta | bilder/maskininlarning/kmeans-3.svg | Vi räknar ut mitten av de röda och av de blå punkterna och flyttar centroiderna dit
+- 2. Flytta | bilder/maskininlarning/kmeans-3.svg | Vi tar medelvärdet av x-värdena och av y-värdena i varje kluster. Dit flyttar vi centroiden.
 - 1. Tilldela | bilder/maskininlarning/kmeans-4-1.svg | Nu kan några datapunkter ligga närmare den andra centroiden, och då byter de kluster. Den här punkten hör till exempel nu till det röda klustret
 - | bilder/maskininlarning/kmeans-4-2.svg |
 - 1. Tilldela | bilder/maskininlarning/kmeans-4.svg | När alla punkter har fått sin närmaste centroid igen ser det ut så här:
@@ -613,3 +636,13 @@ bild: bilder/maskininlarning/orange.webp
 alt: Orange-symbolen, en glad apelsin med glasögon.
 övergång: svep
 bakgrund: nätverk
+
+---
+
+[tabell]
+rubrik: Fyra sätt att lära av data
+| Metod | Vad får vi ut? | Hur går det till? |
+| Linjär regression | Ett tal, till exempel ett pris | Vikta indata, summera och lägg till bias. |
+| kNN | En klass | Låt de k närmaste grannarna rösta. |
+| Logistisk regression | En sannolikhet | Jämför sannolikheten med en gräns för att välja klass. |
+| K-means | Kluster | Tilldela punkter och flytta centroider. |

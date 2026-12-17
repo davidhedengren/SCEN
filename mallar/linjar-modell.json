@@ -1,0 +1,7 @@
+{
+  "id": "linjar-modell",
+  "name": "Linjär modell",
+  "desc": "Markera vikter och indata växelvis med dubbla asterisker. Avsluta med bias. Lista symboler med förklaringar.",
+  "html": "<h2>{{rubrik}}</h2><div class=\"equation\">{{text}}</div><ul>{{punkter}}</ul>",
+  "css": "& { display:flex; flex-direction:column; justify-content:center; padding:90px 125px; gap:70px; }\nh2 { font-size:68px; margin:0; }\n.equation { text-align:center; font-size:78px; font-weight:600; }\n.equation mark, li b { background:none; color:#43e0d3; }\n.equation mark:nth-of-type(even), li:first-child b { color:#ffc566; }\nul { padding:0; margin:0; }\nli { display:grid; grid-template-columns:280px 1fr; padding:24px 12px; font-size:36px; border-top:2px solid var(--line); }\n"
+}

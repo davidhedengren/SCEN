@@ -40,7 +40,7 @@ if '--kompakt' in sys.argv[2:]:
 html=re.sub(r'<link[^>]+href="https://fonts\.(?:googleapis|gstatic)\.com[^>]*>', '', html)
 html=re.sub(r'<style id="presentation-fonts">.*?</style>', '', html, flags=re.S)
 html=re.sub(r'<script type="application/json" id="presentation-font-licenses">.*?</script>', '', html, flags=re.S)
-families=['familjen-grotesk','hanken-grotesk']
+families=['instrument-sans'] if target.stem == 'kunskapsgymmet-elev' else ['familjen-grotesk','hanken-grotesk']
 licenses={}
 for family in families:
     license_text,_=fetch(f'https://cdn.jsdelivr.net/npm/@fontsource/{family}@5.3.0/LICENSE')

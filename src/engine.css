@@ -431,6 +431,25 @@
 .scen .bleed{position:absolute;top:0;right:0;bottom:0;width:760px;margin:0}
 .scen .bleed img{width:100%;height:100%;object-fit:cover;display:block}
 .scen .bleed::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0,transparent 22%)}
+/* Kunskapsgymmet använder titelbildens bild som logotyp. */
+.scen[data-theme-id="gymmet"] .slide.withimg[data-layout="title"]{padding:100px;grid-template-columns:minmax(0,1fr);place-content:center;justify-items:center;gap:46px;text-align:center;background:radial-gradient(ellipse at 50% 40%,#f9fcff 0%,var(--bg) 72%,#dce9fb 100%)}
+.scen[data-theme-id="gymmet"] .withimg[data-layout="title"] .bleed{position:static;order:-1;width:206px;height:206px;overflow:hidden;border-radius:30%;box-shadow:0 16px 40px -20px #0b315d66;animation:none}
+.scen[data-theme-id="gymmet"] .withimg[data-layout="title"] .bleed::after{display:none}
+.scen[data-theme-id="gymmet"] .withimg[data-layout="title"] h1{justify-self:center;width:100%;text-wrap:wrap;font-size:154px;line-height:1.04;letter-spacing:-.04em}
+.scen[data-theme-id="gymmet"] .withimg[data-layout="title"] h1:has(br)::first-line{font-size:76px;font-weight:500;line-height:1.45;letter-spacing:-.04em}
+.scen[data-theme-id="gymmet"] .withimg[data-layout="title"] mark{color:var(--accent);background:none}
+.scen[data-theme-id="gymmet"]:has(.slide.active.withimg[data-layout="title"]) :is(.sc-counter,.sc-progress){display:none}
+.scen[data-theme-id="gymmet"] [data-guided-copy="compact"] :is(.ir-copy,.ir-detail>div){background:var(--surface);border-color:var(--line);border-left:6px solid var(--accent);box-shadow:0 6px 24px #0b21331a}
+.scen[data-theme-id="gymmet"] [data-guided-copy="compact"] .ir-copy{padding:14px 23px;max-width:calc(100% - 180px)}
+.scen[data-theme-id="gymmet"] [data-guided-copy="compact"] .ir-copy h2{font-size:32px;letter-spacing:-.025em}
+.scen[data-theme-id="gymmet"] [data-guided-copy="compact"] .ir-detail>div{min-height:84px;gap:32px;padding:17px 26px}
+.scen[data-theme-id="gymmet"] [data-guided-copy="compact"][data-guided-caption="bottom"] .ir-detail>div{padding-right:135px}
+.scen[data-theme-id="gymmet"] [data-guided-copy="compact"] .ir-detail b{font-size:33px;letter-spacing:-.025em}
+.scen[data-theme-id="gymmet"] [data-guided-copy="compact"] .ir-detail p{font-size:29px;line-height:1.24}
+.scen[data-theme-id="gymmet"] [data-guided-copy="compact"] .ir-guided-frame{box-shadow:0 0 0 5000px rgba(8,28,54,.4)}
+.scen[data-theme-id="gymmet"]:has(.slide.active[data-guided-copy="compact"]) .sc-counter{background:var(--surface);font-size:21px;right:50px;bottom:32px}
+.scen[data-theme-id="gymmet"]:has(.slide.active[data-guided-copy="compact"][data-dramaturgy-state="focus"][data-guided-caption="bottom"]) .sc-counter{bottom:41px}
+
 .scen .slide.hasbanner{padding-top:344px;gap:40px}
 .scen .banner{position:absolute;left:0;right:0;top:0;height:296px;margin:0}
 .scen .banner img{width:100%;height:100%;object-fit:cover;display:block}

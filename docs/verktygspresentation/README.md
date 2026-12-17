@@ -1,6 +1,6 @@
 # Kunskapsgymmet: elevversion och lärarversion
 
-- **Elevversionen** har 46 scener och 79 framåtsteg från start till slut. Ursprungsversionen krävde 118 steg.
+- **Elevversionen** har 43 scener och 76 framåtsteg från start till slut. Ursprungsversionen krävde 118 steg.
 - **Lärarversionen** har 63 scener och tar cirka 11 minuter. Den avslutas med Uppgiftslabbet.
 
 Den äldre gemensamma presentationen finns i Git (`1bc7e7d`).
@@ -19,12 +19,12 @@ Högerpil går framåt ett klick i taget. Vänsterpil går tillbaka. **N** visar
 | Elevversionen | Visar |
 | --- | --- |
 | 1–15 | Träna själv. Välj kurs och område, lös en fysikuppgift och jämför med en genomgång. |
-| 16–26 | Nästa pass. Se tränarens förslag, uppdragsboken, Min utveckling och topplistorna. |
-| 27–34 | Hjälpmedel. Använd miniräknare och formelblad och be om återkoppling på en lösning. |
-| 35–45 | Lärarens grupp. Gå med via sökning, länk eller klass. Se dina grupper och starta ett tilldelat pass. |
-| 46 | Prova själv på kunskapsgymmet.se. |
+| 16–25 | Nästa pass. Se tränarens förslag, uppdragsboken, Min utveckling och topplistorna. |
+| 26–32 | Hjälpmedel. Använd miniräknare och formelblad och be om återkoppling på en lösning. |
+| 33–42 | Lärarens grupp. Gå med via sökning, länk eller klass. Se dina grupper och starta ett tilldelat pass. |
+| 43 | Prova själv på kunskapsgymmet.se. |
 
-**Vid visning** kan du låta eleverna läsa av diagrammet på bild 6 innan du går vidare. På bild 9 startar nästa klick filmen med svarskontrollen. Stanna gärna vid det andra diagrammet på bild 14 och låt eleverna pröva samma metod. Med **O** kan du hoppa direkt till ett avsnitt.
+**Vid visning** kan du låta eleverna läsa av diagrammet på bild 6 innan du går vidare. På bild 9 startar nästa klick filmen med svarskontrollen. Stanna gärna vid det andra diagrammet på bild 14 och låt eleverna pröva samma metod. Med **O** kan du välja en bild direkt i översikten.
 
 | Lärarversionen | Visar |
 | --- | --- |
@@ -38,7 +38,7 @@ Högerpil går framåt ett klick i taget. Vänsterpil går tillbaka. **N** visar
 
 Inspelningarna, en i elevversionen och två i lärarversionen, visar faktisk svarskontroll med XP-animation (cirka fyra sekunder), fyra separata drag till ett övningsblad (cirka tolv sekunder) och knappen Redigera som öppnar dokumentet (cirka tre sekunder). De är ljudlösa och startar på presentatörens klick.
 
-Elevversionen börjar på startsidan. Visa först var kurserna ligger och följ sedan vägen via Fysik nivå 1 och Rörelse till s–t-diagram. Vid en ny vy kan du låta eleverna leta upp nästa knapp innan du visar markeringen med högerpil. Lärarversionen visar även knapptryckningar och återvägar som Klar och Avbryt.
+Efter titeln följer en sammanhängande vandring från startsidan till lärarens pass. Visa först var kurserna ligger och följ sedan vägen via Fysik nivå 1 och Rörelse till s–t-diagram. Vid en ny vy kan du låta eleverna leta upp nästa knapp innan du visar markeringen med högerpil. Lärarversionen visar även knapptryckningar och återvägar som Klar och Avbryt.
 
 Lärarpasset heter **Inför Prov v.50** och har datum 11 december 2026. Övningsbladet i Uppgiftslabbet heter fortfarande **Energi i vardagen**. Den personliga tränaren förklaras på scenerna och i talaranteckningarna: rekommenderat pass, valda kapitel och alternativen i Byt pass.
 
@@ -69,7 +69,9 @@ Elevvalet är implementerat i Kunskapsgymmets riktiga formulär, medan databassv
 
 ## Kamera och manus
 
-I elevversionen börjar 30 av 41 skärmvyer med helbild. Övriga använder `direktfokus: ja` när vi återvänder till en bekant sida eller följer en ändring på samma sida. Med `textband: kapitel` syns avsnittets namn både i helbild och vid markeringar. De flesta scener har `maxzoom: 1.55`. Lärarversionen börjar med helbild och använder `maxzoom: 1.65`. Båda använder `återställ: nej`, så sista markeringen följs direkt av nästa scen.
+Elevversionen använder temat `gymmet` med Kunskapsgymmets ljusblå bakgrund och blå accentfärg. På en titelbild används bilden som logotyp. Filen `bilder/verktygspresentation/kunskapsgymmet.png` är en kopia av `favicon-192x192.png` från Kunskapsgymmet.
+
+I elevversionen börjar 30 av 41 skärmvyer med helbild. Övriga använder `direktfokus: ja` när vi återvänder till en bekant sida eller följer en ändring på samma sida. Med `textband: kompakt` ryms korta instruktioner vid sidan av markeringarna. De flesta scener har `maxzoom: 1.55`. Lärarversionen börjar med helbild och använder `maxzoom: 1.65`. Båda använder `återställ: nej`, så sista markeringen följs direkt av nästa scen.
 
 Det återanvändbara läget är **Bildregi → Vandring: zoom och markering** (`bildläge: vandring`). Se [BILDREGI.md](../BILDREGI.md). Det fungerar även för kartor, diagram, dokument och andra bildmotiv. Målområdenas koordinater står i manuset och kan ändras oberoende av motor och bildfiler.
 
@@ -86,7 +88,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 scripts/verktygspresentation/package.py kunska
 
 Flaggan `--kompakt` kräver Pillow. Den skalar ned inbäddade WebP-bilder från bildvandringen till högst 2240 pixlars bredd och sparar dem med kvalitet 87 om de blir mindre. Filmen och bildfilerna i repot behåller sin ursprungliga kvalitet. En vanlig export från redigeraren använder originalbilderna.
 
-För lärarversionen används `kunskapsgymmet-larare` utan flaggan `--kompakt`. Paketeringen bäddar in Familjen Grotesk och Hanken Grotesk från Fontsource 5.3.0, inklusive OFL-licenserna i denna mapp. Det steget behövs efter varje ny standardexport för att bevara externa typsnitt som inbäddade data.
+För lärarversionen används `kunskapsgymmet-larare` utan flaggan `--kompakt`. Paketeringen bäddar in Instrument Sans för elevversionen och Familjen Grotesk och Hanken Grotesk för lärarversionen. Typsnitten kommer från Fontsource 5.3.0 och OFL-licenserna finns i den här mappen. Det steget behövs efter varje ny standardexport för att bevara externa typsnitt som inbäddade data.
 
 Alla bilder och filmer görs med Node 22+ och en installerad webbläsare med en tillfällig profil.
 
@@ -115,7 +117,7 @@ Det skriver över underlaget i `bilder/verktygspresentation/vandring/`. `regions
 
 ## Verifiering
 
-Kontrollera hela den fristående elevversionen i webbläsaren. De 46 scenerna har tillsammans 80 visningslägen inklusive startbilden. Kontrollera även att filmen på bild 9 startar på klick, går att spela till slutet och återställs när du backar till stillbilden.
+Kontrollera hela den fristående elevversionen i webbläsaren. De 43 scenerna har tillsammans 77 visningslägen inklusive startbilden. Kontrollera att titeln och logotypen får plats utan bildnummer på första bilden. Kontrollera även att filmen på bild 9 startar på klick, går att spela till slutet och återställs när du backar till stillbilden.
 
 Följande kontroller användes vid den tidigare granskningen.
 

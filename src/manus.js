@@ -463,7 +463,7 @@ const Manus = (() => {
 En presentation börjar med ett huvud:
 ---
 titel: <presentationens namn>
-tema: <scen | djup | bana | nattbana | atlas | natt | tidskrift | kritvit | klassrum | solnedgang | skog | retro>
+tema: <scen | djup | gymmet | bana | nattbana | atlas | natt | tidskrift | kritvit | klassrum | solnedgang | skog | retro>
 ---
 Sedan kommer bilder, åtskilda av en rad med bara ---.
 Varje bild börjar med mallens namn inom hakparentes, t.ex. [kort].

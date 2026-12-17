@@ -2,6 +2,7 @@
 titel: Så använder du Kunskapsgymmet – lärare
 kurs: Kollegial utveckling
 tema: gymmet
+delningslänk: https://davidhedengren.github.io/SCEN/dist/kunskapsgymmet-larare.html
 ---
 
 [titel]

@@ -7,7 +7,7 @@ Presentationer för lektioner. Du skriver innehållet som text, väljer mallar o
 - **Teman.** Nio visuella identiteter med egna typsnitt, färger, former och rörelser. Byt med ett klick.
 - **Ingen installation.** Öppna `index.html` via en webbserver eller GitHub Pages. Inga beroenden, inget byggsteg.
 - **Import från PowerPoint.** En `.pptx` blir en Scen-presentation direkt i webbläsaren.
-- **Fristående filer.** Varje presentation kan sparas som en enda `.html` som spelas upp offline, med talarvy.
+- **Fristående filer.** Välj **Spara** för att ladda ner en HTML-fil utan talaranteckningar. För publicerade presentationer finns även **Kopiera länk**. [Läs om delning i Teams](docs/DELA-MED-ELEVER.md).
 
 ## Kom igång
 
@@ -57,7 +57,7 @@ CLAUDE.md                instruktioner för Claude Code
 2. **Lägg in bilder** i `bilder/<presentation>/` och peka på dem med `bild: bilder/<presentation>/fil.jpg`.
 3. **Uppdatera listan:** `npm run index`.
 4. **Titta och justera** i webbläsaren. I redigeraren finns knappen **Manus**, där du redigerar all text och ser resultatet direkt.
-5. **Spara tillbaka.** Ändringar sparas i ditt valda bibliotek. Välj **Spara på datorn → Manus (.md)** och lägg filen i `presentationer/`. Committa.
+5. **Spara tillbaka.** Ändringar sparas i ditt valda bibliotek. Om du vill uppdatera repot kopierar du texten från **Manus** till en Markdown-fil i `presentationer/` och committar den.
 6. **Dela.** `npm run exportera` gör en fristående `.html` per presentation i `dist/`, med bilderna inbäddade.
 
 ## Kommandon
@@ -81,7 +81,7 @@ På webbplatsen kan du logga in i ett personligt molnbibliotek. Under **Mitt kon
 
 ## Tangenter vid visning
 
-`→` eller mellanslag går vidare, `←` går tillbaka. `O` ger översikt, `N` visar anteckningar, `P` öppnar talarvyn i ett eget fönster, `F` ger helskärm, `B` svart skärm, `T` prövar nästa tema, `R` spelar bilden igen och `1–9` räknar röster i en omröstning.
+`→` eller mellanslag går vidare, `←` går tillbaka. `O` ger översikt, `F` ger helskärm, `B` svart skärm, `R` spelar bilden igen och `1–9` räknar röster i en omröstning. I Scen kan du även visa anteckningar med `N` och prova nästa tema med `T`.
 
 ## Tack
 

@@ -269,11 +269,19 @@ const Manus = (() => {
     head.push(`tema: ${t.id || 'scen'}`);
     if (t.accent && t.accent !== 'auto' && (t.id || 'scen') === 'scen') head.push(`färg: ${t.accent}`);
     if ((t.id || 'scen') === 'scen' && t.look && t.look !== 'auto') head.push(`läge: ${t.look === 'dark' ? 'mörkt' : 'ljust'}`);
+    if (deck.shareUrl) head.push('delningslänk: ' + deck.shareUrl);
     head.push('---');
     return head.join('\n') + '\n\n' + deck.slides.map(s => stringifySlide(s, deck)).join('\n\n---\n\n') + '\n';
   }
   function applyMeta(deck, meta) {
     if (meta['titel']) deck.title = meta['titel'];
+    delete deck.shareUrl;
+    if (meta['delningslänk']) {
+      try {
+        const url = new URL(meta['delningslänk']);
+        if (url.protocol === 'https:' && url.pathname.endsWith('.html') && !url.username && !url.password && !url.search && !url.hash) deck.shareUrl = url.href;
+      } catch { /* En ogiltig adress ska inte hindra att manuset öppnas. */ }
+    }
     if (meta['kurs']) deck.course = meta['kurs']; else delete deck.course;
     deck.theme = Object.assign({}, deck.theme || {});
     if (meta['tema']) deck.theme.id = themeId(meta['tema']);
@@ -476,10 +484,26 @@ Fria lager (valfritt, på vilken bild som helst): "@typ x y bredd höjd nyckel=v
 Nycklar: rubrik, text, etikett, svar, exempel, tal, tid (minuter), aktiv (kartans markerade del), slutsats, start, slut, fråga, orsak, konsekvens, villkor, alternativ, källa, helhet, reservation, gemensamt, spänning, syntes, bild, band (ja/nej), bild-vänster (ja/nej), vänster, höger, visa (allt | rader | facit | facit-rader | fall), övergång (automatisk | djup | båge | tona | glid | skjut | stig | zooma | svep | morph | ingen), bakgrund (ingen | fokusljus | ljus | banor | vektorfält | nätverk | vågor; fokusljus följer fokus i scener med klicksteg, de andra rör sig hela tiden och passar på titel- och avsnittsbilder), steg (ja/nej), tona (ja/nej).
 Text: **ord** markeras. x^2 eller x^{2} blir upphöjt, v_{0} nedsänkt.`;
 
+  // Länktjänster läser HTML-huvudet utan att köra spelaren.
+  function shareHead(deck) {
+    if (!deck.shareUrl) return '';
+    const title = Scen.plain(deck.title);
+    const description = Scen.plain(deck.slides[0]?.text).replace(/\s+/g, ' ') || title;
+    const image = deck.shareUrl.slice(0, -5) + '.png';
+    const tags = {
+      'og:type': 'website', 'og:locale': 'sv_SE', 'og:site_name': 'SCEN',
+      'og:title': title, 'og:description': description, 'og:url': deck.shareUrl,
+      'og:image': image, 'og:image:type': 'image/png', 'og:image:alt': title,
+      'og:image:width': '1200', 'og:image:height': '630'
+    };
+    return Object.entries(tags).map(([key, value]) =>
+      `<meta property="${key}" content="${Scen.esc(value)}">`).join('\n');
+  }
+
   function catalogText(custom) {
     const rows = CATALOG.map(c => `[${c.tag}] ${c.name}. ${c.syfte} Undvik: ${c.undvik}\nExempel:\n${c.ex}`);
     (custom || []).forEach(t => rows.push(`[egen: ${t.id}] ${t.name}. ${t.desc || ''} Fält: rubrik, text, etikett, lista med "- rubrik | text".`));
     return rows.join('\n\n');
   }
-  return { parse, stringify, stringifySlide, parseBlock, applyMeta, slideAt, CATALOG, FORMAT, catalogText, TAGS, TAG_OF };
+  return { parse, stringify, stringifySlide, parseBlock, applyMeta, shareHead, slideAt, CATALOG, FORMAT, catalogText, TAGS, TAG_OF };
 })();

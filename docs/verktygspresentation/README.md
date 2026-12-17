@@ -8,7 +8,7 @@ I SCEN finns tre fristående presentationer under **Kollegial utveckling**. Varj
 | Kunskapsgymmet för lärare | 32 | 55 | [3,3 MB](../../dist/kunskapsgymmet-larare.html) | [Lärare](../../presentationer/kunskapsgymmet-larare.md) |
 | Uppgiftslabbet | 22 | 33 | [3,1 MB](../../dist/uppgiftslabbet.html) | [Uppgiftslabbet](../../presentationer/uppgiftslabbet.md) |
 
-Högerpil går framåt ett klick i taget. Vänsterpil går tillbaka. **N** visar anteckningar, **P** öppnar talarvyn och **F** växlar helskärm. Låt filmerna spela klart innan nästa klick; de stannar på sista rutan. Vid bakåtsteg återställs filmen så att den kan visas igen.
+Högerpil går framåt ett klick i taget. Vänsterpil går tillbaka. **F** växlar helskärm. I Scen kan du visa anteckningar med **N**. De delade filerna saknar anteckningar. Låt filmerna spela klart innan nästa klick; de stannar på sista rutan. Vid bakåtsteg återställs filmen så att den kan visas igen.
 
 ## Arbetsmoment
 
@@ -89,7 +89,10 @@ do
   node scripts/scen.mjs exportera "presentationer/$namn.md"
   PYTHONDONTWRITEBYTECODE=1 python3 scripts/verktygspresentation/package.py "$namn" --kompakt
 done
+python3 scripts/verktygspresentation/share-covers.py
 ```
+
+Det sista steget använder Python-paketet Playwright och Chromium för att spara titelbilderna som PNG i `dist/`. Publicera varje PNG bredvid HTML-filen med samma basnamn. Fältet `delningslänk` i manuset anger den publika HTML-adressen för **Kopiera länk** och Open Graph.
 
 Flaggan `--kompakt` kräver Pillow. Den skalar ned inbäddade WebP-bilder från bildvandringen till högst 2240 pixlars bredd och sparar dem med kvalitet 87 om de blir mindre. Filmen och bildfilerna i repot behåller sin ursprungliga kvalitet. En vanlig export från redigeraren använder originalbilderna.
 

@@ -35,7 +35,7 @@ Filer vars namn börjar med punkt kan försvinna vid uppladdningen. Den här fil
 ## Redigera efteråt
 
 - **Ändra ett manus:** öppna filen i `presentationer/`, klicka på pennan (**Edit this file**), ändra och klicka **Commit changes**. Sidan uppdateras efter någon minut.
-- **Ny presentation:** välj **Spara på datorn → Manus (.md)** i Scen. Gå till `presentationer/` på GitHub, välj **Add file → Upload files** och ladda upp filen. Öppna sedan `presentationer/index.json` och lägg till filnamnet i listan:
+- **Ny presentation:** kopiera texten från **Manus** i Scen. Gå till `presentationer/` på GitHub, välj **Add file → Create new file**, klistra in texten och spara filen med ändelsen `.md`. Öppna sedan `presentationer/index.json` och lägg till filnamnet i listan:
   ```json
   [
     "ai-agenter-och-miljoer.md",
@@ -46,4 +46,4 @@ Filer vars namn börjar med punkt kan försvinna vid uppladdningen. Den här fil
 - **Bilder:** ladda upp dem till en mapp i `bilder/` och skriv `bild: bilder/mapp/fil.jpg` i manuset.
 - **Ny egen mall:** välj **Spara som fil** under Mallar. Ladda upp filen till `mallar/` och lägg till filnamnet i `mallar/index.json`.
 
-`scen.html` (alla presentationer i en fil att dubbelklicka på) ligger inte i repot, eftersom den blir för stor för GitHub. Bygg den vid behov med `node scripts/scen.mjs bygg` på en dator som har Node, eller be Claude. En enskild presentation laddar du ner från Scen med **Spara på datorn → Presentation (.html)**.
+`scen.html` (alla presentationer i en fil att dubbelklicka på) ligger inte i repot, eftersom den blir för stor för GitHub. Bygg den vid behov med `node scripts/scen.mjs bygg` på en dator som har Node, eller be Claude. En enskild presentation laddar du ner från Scen med **Spara på datorn**.

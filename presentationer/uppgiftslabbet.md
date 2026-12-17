@@ -2,6 +2,7 @@
 titel: Så använder du Uppgiftslabbet
 kurs: Kollegial utveckling
 tema: labbet
+delningslänk: https://davidhedengren.github.io/SCEN/dist/uppgiftslabbet.html
 ---
 
 [titel]

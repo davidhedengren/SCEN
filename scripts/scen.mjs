@@ -64,11 +64,11 @@ function standalone(deck, student = false) {
   }
   const tpls = loadRepoTemplates();
   deck.slides.filter(s => s.layout === 'egen').forEach(s => { if (tpls[s.tpl]) deck.templates[s.tpl] = tpls[s.tpl]; else missing.push('mall ' + s.tpl); });
-  const data = Scen.exportData(deck, images, student);
+  const data = Scen.exportData(deck, images, student || !!deck.shareUrl);
   const json = JSON.stringify(data).replace(/</g, '\\u003c');
   const fonts = Scen.fontUrl();
   const html = '<!doctype html>\n<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="generator" content="Scen">' +
-    `<title>${esc(deck.title)}</title><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="${fonts}">` +
+    `<title>${esc(deck.title)}</title>${Manus.shareHead(deck)}<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="${fonts}">` +
     `<style id="scen-engine-css">${rd('src/engine.css')}</style><style>html,body{height:100%;margin:0;background:#000;overflow:hidden}#scen-root{position:fixed;inset:0}</style></head>` +
     `<body><div id="scen-root"></div><script type="application/json" id="scen-data">${json}</script><script id="scen-engine">${rd('src/engine.js')}</script>` +
     '<script>Scen.standalone(JSON.parse(document.getElementById("scen-data").textContent));</script></body></html>';

@@ -271,6 +271,7 @@ function editCourse(original) {
   deck = clone(original);
   delete deck.repo;
   delete deck.file;
+  delete deck.shareUrl;
   deck.id = id;
   deck.createdAt = now();
   cur = 0;
@@ -326,12 +327,15 @@ function card(original, sample, saved) {
   meta.innerHTML = (saved ? '<span class="tag">Privat version</span>' : sample ? (d.repo ? '' : '<span class="tag">Exempel</span>') : '<span class="tag">Egen</span>') + `<span>${plural(d.slides.length, 'bild', 'bilder')}${d.updatedAt ? ' · ändrad ' + esc(when(d.updatedAt)) : ''}</span>`;
   el.appendChild(meta);
   const acts = document.createElement('div'); acts.className = 'acts';
-  const B = (label, fn, cls, tip) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'btn small ghost ' + (cls || ''); b.textContent = label; if (tip) b.title = tip; b.onclick = fn; acts.appendChild(b); return b; };
+  const B = (label, fn, cls, tip, parent = acts) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'btn small ghost ' + (cls || ''); b.textContent = label; if (tip) b.title = tip; b.onclick = fn; parent.appendChild(b); return b; };
   if (course) B('Redigera', edit);
   if (sample && !saved) {
     B('Spela', () => play(d, 0));
     if (d.repo) B('Spara', () => exportDeck(d), '', 'Spara på datorn som en .html-fil');
-    B('Kopiera', () => duplicate(d, true), '', 'Gör en egen kopia att redigera');
+    if (d.repo && d.shareUrl) {
+      B('Kopiera länk', () => copyShareLink(d.shareUrl), 'share', 'Kopiera länken till den publicerade presentationen', meta);
+    }
+    B(d.shareUrl ? 'Duplicera' : 'Kopiera', () => duplicate(d, true), '', 'Gör en egen kopia att redigera');
   } else {
     B('Spela', async () => { const imgs = await safeImages(d.id); if (!imgs) return; Object.assign(IMG, imgs); play(d, 0); });
     B('Spara', () => exportDeck(d), '', 'Spara på datorn som en .html-fil');
@@ -360,7 +364,7 @@ async function duplicate(src, fromSample) {
   const d = clone(src); delete d.sample;
   await ensureDeckTemplates(d);
   d.id = rid(); d.title = fromSample ? src.title : src.title + ' (kopia)'; d.createdAt = d.updatedAt = now();
-  delete d.repo; delete d.file;
+  delete d.repo; delete d.file; delete d.shareUrl;
   const imgs = src.repo ? {} : fromSample ? { 'ex-parabel': PARABEL } : await safeImages(src.id);
   if (!imgs) return;
   try {
@@ -416,7 +420,19 @@ async function engineSources() {
   if (!js.trim()) js = await (await fetch($('#scen-engine')?.src || 'src/engine.js', { cache: 'no-cache' })).text();
   return { css, js };
 }
-async function standaloneHtml(d, student = false) {
+async function copyShareLink(url) {
+  try {
+    await navigator.clipboard.writeText(url);
+    toast('Länken är kopierad. Klistra in den i Teams eller i ett meddelande.');
+  } catch {
+    const box = modal(`<h2>Kopiera länk</h2><input aria-label="Länk till presentationen" readonly value="${esc(url)}" style="width:100%">
+      <div class="acts"><button class="btn" data-close>Stäng</button></div>`);
+    const field = $('input', box);
+    field.focus();
+    field.select();
+  }
+}
+async function standaloneHtml(d) {
   await ensureDeckTemplates(d);
   const images = {};
   usedImages(d).forEach(id => { if (IMG[id]) images[id] = IMG[id]; });
@@ -424,15 +440,15 @@ async function standaloneHtml(d, student = false) {
     if (k && !images[k] && isPath(k)) { try { images[k] = await toDataUrl(k); } catch (e) { /* bilden saknas */ } }
   }
   const { css, js } = await engineSources();
-  const data = Scen.exportData(d, images, student);
+  const data = Scen.exportData(d, images, true);
   const fonts = Scen.fontUrl();
   const json = JSON.stringify(data).replace(/</g, '\\u003c');
   return '<!doctype html>\n<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="generator" content="Scen 2">' +
-    `<title>${esc(d.title)}</title>` + (fonts ? `<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="${fonts}">` : '') + `<style id="scen-engine-css">${css}</style><style>html,body{height:100%;margin:0;background:#000;overflow:hidden}#scen-root{position:fixed;inset:0}</style></head>` +
+    `<title>${esc(d.title)}</title>` + (d.repo ? Manus.shareHead(d) : '') + (fonts ? `<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="${fonts}">` : '') + `<style id="scen-engine-css">${css}</style><style>html,body{height:100%;margin:0;background:#000;overflow:hidden}#scen-root{position:fixed;inset:0}</style></head>` +
     '<body><div id="scen-root"></div><script type="application/json" id="scen-data">' + json + '<' + '/script><script id="scen-engine">' + js + '<' + '/script>' +
     '<script>Scen.standalone(JSON.parse(document.getElementById("scen-data").textContent));<' + '/script></body></html>';
 }
-function fileName(t, ext) { return (String(t || 'presentation').replace(/[\\/:*?"<>|]+/g, '').replace(/\s+/g, ' ').trim().slice(0, 80) || 'presentation') + (ext || '.html'); }
+function fileName(t) { return (String(t || 'presentation').replace(/[\\/:*?"<>|]+/g, '').replace(/\s+/g, ' ').trim().slice(0, 80) || 'presentation') + '.html'; }
 async function saveFile(filename, blob) {
   if (dl) return dl.save({ filename, data: blob });
   if (window.claude) throw { code: 'unavailable', message: 'Den här vyn kan inte spara filer. Öppna Scen i claude.ai i en webbläsare.' };
@@ -440,23 +456,33 @@ async function saveFile(filename, blob) {
   document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 3000);
   return { status: 'saved' };
 }
-function exportDeck(d) {
-  const box = modal(`<h2>Spara på datorn</h2>
-    <div class="exp-grid">
-      <button type="button" class="exp" id="expStudent"><strong>Elevversion (.html)</strong><span>Fristående uppspelning med alla animationer. Inga redigeringsverktyg, talaranteckningar eller talarvy. Dela filen med eleverna.</span></button>
-      <button type="button" class="exp" id="expHtml"><strong>Lärarversion (.html)</strong><span>En fil som spelas upp i alla webbläsare, även utan internet. Talarvy på P. Kan importeras igen.</span></button>
-      <button type="button" class="exp" id="expMd"><strong>Manus (.md)</strong><span>Presentationen som text. Lägg den i mappen presentationer i ditt repo, eller ge den till Claude att bygga vidare på.</span></button>
-    </div><div class="acts"><button class="btn" data-close>Avbryt</button></div>`);
-  $('#expStudent').onclick = () => { closeModal(); exportAs(d, 'student'); };
-  $('#expHtml').onclick = () => { closeModal(); exportAs(d, 'html'); };
-  $('#expMd').onclick = () => { closeModal(); exportAs(d, 'md'); };
-}
-async function exportAs(d, kind) {
-  if (!deck || d.id !== deck.id) { const assets = await safeImages(d.id); if (!assets) return; Object.assign(IMG,assets); }
+// Hämta den kompakta visningsfilen när den motsvarar originalet i biblioteket.
+async function publishedHtml(d) {
+  if (!d.repo || !d.shareUrl || !/^https?:$/.test(location.protocol)) return null;
   try {
-    if (kind === 'md') await saveFile(fileName(d.title, '.md'), new Blob([Manus.stringify(d)], { type: 'text/markdown' }));
-    else await saveFile(fileName(d.title + (kind === 'student' ? ' – elevversion' : '')), new Blob([await standaloneHtml(d, kind === 'student')], { type: 'text/html' }));
-    toast(kind === 'student' ? 'Elevversionen är sparad. Dela HTML-filen med eleverna.' : kind === 'md' ? 'Manuset är sparat.' : 'Sparad. Öppna filen i valfri webbläsare, eller importera den här för att redigera vidare.');
+    const res = await fetch('dist/' + d.file.replace(/^.*\//, '').replace(/\.md$/, '.html'), { cache: 'no-cache' });
+    if (!res.ok) return null;
+    const html = await res.text();
+    const match = html.match(/<script[^>]*id="scen-data"[^>]*>([\s\S]*?)<\/script>/i);
+    if (!match) return null;
+    const data = JSON.parse(match[1]);
+    if (data.audience !== 'student' || data.title !== d.title || data.theme.id !== d.theme.id ||
+        data.slides.some(s => 'notes' in s) || !html.includes(Manus.shareHead(d))) return null;
+    const content = slides => JSON.stringify(slides.map(({ id, notes, ...slide }) => slide));
+    if (content(data.slides) === content(d.slides)) return html;
+  } catch { /* Bygg från originalet om den publicerade filen inte går att läsa. */ }
+  return null;
+}
+async function exportDeck(d) {
+  if (!d.repo && (!deck || d.id !== deck.id)) {
+    const assets = await safeImages(d.id);
+    if (!assets) return;
+    Object.assign(IMG, assets);
+  }
+  try {
+    const html = await publishedHtml(d) || await standaloneHtml(d);
+    await saveFile(fileName(d.title), new Blob([html], { type: 'text/html' }));
+    toast('Presentationen är sparad. Öppna HTML-filen i webbläsaren.');
   } catch (e) {
     const c = e && e.code;
     if (c === 'declined') return;
@@ -1053,7 +1079,7 @@ function renderInsp() {
   if (STEPPED.includes(L)) h += `<label class="chk"><input type="checkbox" id="f-steps" data-f="steps" data-t="check"${s.steps !== false ? ' checked' : ''}> Visa rubriker och innehåll stegvis, på klick</label>
     <div class="fld"><label for="f-focus">Fokus på aktuellt steg</label><select id="f-focus" data-f="focus" data-t="text"${s.steps === false ? ' disabled' : ''}>${opt(Scen.FOCUS_STYLES,s.focus || (s.dim || (['bro','etapper','vagval','lager','resonemang','helhet','skiften','prisma','verkningar','belagg','sammanflode'].includes(L) && s.dim !== false) ? 'soft' : 'none'))}</select><span class="hint">Mjuk tonar ned tidigare steg. Spotlight ger starkare kontrast. Accentlinje och Inramning markerar det aktuella steget.</span></div>`;
   h += `<span class="hint">Automatisk övergång blir morph när två bilder i rad har samma rubrik eller bild.</span></div>
-    <div class="grp"><h3>Anteckningar</h3><div class="fld"><label for="f-notes" class="muted" style="font-weight:400">Finns i lärarversionen (tangent N). Tas bort ur elevversionen.</label><textarea id="f-notes" data-f="notes" data-t="text" rows="4">${esc(valOf(s.notes))}</textarea></div></div>
+    <div class="grp"><h3>Anteckningar</h3><div class="fld"><label for="f-notes" class="muted" style="font-weight:400">Visa med N när du spelar i Scen. Anteckningarna följer inte med i den nedladdade filen.</label><textarea id="f-notes" data-f="notes" data-t="text" rows="4">${esc(valOf(s.notes))}</textarea></div></div>
     <p class="fmt-tip">Skriv <code>**ord**</code> för att markera, <code>x^2</code> eller <code>x^{2}</code> för upphöjt och <code>v_{0}</code> för nedsänkt.</p>`;
   box.innerHTML = h;
 }

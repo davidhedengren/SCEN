@@ -7,7 +7,8 @@ tema: gymmet
 [titel]
 rubrik: Så använder du
 Kunskaps**gymmet**
-text: Svårigheten anpassas hela tiden efter dina svar.
+text: Lös uppgifter där svårigheten
+hela tiden anpassas efter dina svar.
 bild: bilder/verktygspresentation/kunskapsgymmet.png
 alt: Kunskapsgymmets logotyp
 övergång: tona

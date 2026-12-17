@@ -16,6 +16,7 @@ rubrikrörelse: ingen
 ---
 
 [bildregi]
+rubrik: Vi börjar med att välja kurs.
 bild: bilder/verktygspresentation/vandring/kg-bas-start.webp
 alt: Startsidan med elevens kurser under Din träning.
 bildläge: vandring

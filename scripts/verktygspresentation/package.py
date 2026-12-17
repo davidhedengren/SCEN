@@ -33,14 +33,14 @@ def compact_screenshots(html):
     return html
 
 
-target=ROOT/'dist'/(sys.argv[1]+'.html')  # kunskapsgymmet-elev eller kunskapsgymmet-larare
+target=ROOT/'dist'/(sys.argv[1]+'.html')
 html=target.read_text()
 if '--kompakt' in sys.argv[2:]:
     html=compact_screenshots(html)
 html=re.sub(r'<link[^>]+href="https://fonts\.(?:googleapis|gstatic)\.com[^>]*>', '', html)
 html=re.sub(r'<style id="presentation-fonts">.*?</style>', '', html, flags=re.S)
 html=re.sub(r'<script type="application/json" id="presentation-font-licenses">.*?</script>', '', html, flags=re.S)
-families=['instrument-sans'] if target.stem == 'kunskapsgymmet-elev' else ['familjen-grotesk','hanken-grotesk']
+families=['instrument-sans'] if target.stem in ('kunskapsgymmet-elev', 'kunskapsgymmet-larare', 'uppgiftslabbet') else ['familjen-grotesk','hanken-grotesk']
 licenses={}
 for family in families:
     license_text,_=fetch(f'https://cdn.jsdelivr.net/npm/@fontsource/{family}@5.3.0/LICENSE')

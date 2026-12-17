@@ -767,25 +767,26 @@ textarea.code{width:100%;border:1px solid var(--line-2);border-radius:8px;backgr
 .scen .bleed{position:absolute;top:0;right:0;bottom:0;width:760px;margin:0}
 .scen .bleed img{width:100%;height:100%;object-fit:cover;display:block}
 .scen .bleed::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0,transparent 22%)}
-/* Kunskapsgymmet använder titelbildens bild som logotyp. */
-.scen[data-theme-id="gymmet"] .slide.withimg[data-layout="title"]{padding:100px;grid-template-columns:minmax(0,1fr);place-content:center;justify-items:center;gap:46px;text-align:center;background:radial-gradient(ellipse at 50% 40%,#f9fcff 0%,var(--bg) 72%,#dce9fb 100%)}
-.scen[data-theme-id="gymmet"] .withimg[data-layout="title"] .bleed{position:static;order:-1;width:206px;height:206px;overflow:hidden;border-radius:30%;box-shadow:0 16px 40px -20px #0b315d66;animation:none}
-.scen[data-theme-id="gymmet"] .withimg[data-layout="title"] .bleed::after{display:none}
-.scen[data-theme-id="gymmet"] .withimg[data-layout="title"] h1{justify-self:center;width:100%;text-wrap:wrap;font-size:154px;line-height:1.04;letter-spacing:-.04em}
-.scen[data-theme-id="gymmet"] .withimg[data-layout="title"] h1:has(br)::first-line{font-size:76px;font-weight:500;line-height:1.45;letter-spacing:-.04em}
-.scen[data-theme-id="gymmet"] .withimg[data-layout="title"] .lead{max-width:42ch;font-size:58px;font-weight:500;letter-spacing:-.03em;color:var(--ink)}
-.scen[data-theme-id="gymmet"] .withimg[data-layout="title"] mark{color:var(--accent);background:none}
-.scen[data-theme-id="gymmet"]:has(.slide.active.withimg[data-layout="title"]) :is(.sc-counter,.sc-progress){display:none}
-.scen[data-theme-id="gymmet"] [data-guided-copy="compact"] :is(.ir-copy,.ir-detail>div){background:var(--surface);border-color:var(--line);border-left:6px solid var(--accent);box-shadow:0 6px 24px #0b21331a}
-.scen[data-theme-id="gymmet"] [data-guided-copy="compact"] .ir-copy{padding:14px 23px;max-width:calc(100% - 180px)}
-.scen[data-theme-id="gymmet"] [data-guided-copy="compact"] .ir-copy h2{font-size:32px;letter-spacing:-.025em}
-.scen[data-theme-id="gymmet"] [data-guided-copy="compact"] .ir-detail>div{min-height:84px;gap:32px;padding:17px 26px}
-.scen[data-theme-id="gymmet"] [data-guided-copy="compact"][data-guided-caption="bottom"] .ir-detail>div{padding-right:135px}
-.scen[data-theme-id="gymmet"] [data-guided-copy="compact"] .ir-detail b{font-size:33px;letter-spacing:-.025em}
-.scen[data-theme-id="gymmet"] [data-guided-copy="compact"] .ir-detail p{font-size:29px;line-height:1.24}
-.scen[data-theme-id="gymmet"] :is([data-guided-copy="compact"],[data-guided-copy="none"]) .ir-guided-frame{box-shadow:0 0 0 5000px rgba(8,28,54,.4)}
-.scen[data-theme-id="gymmet"]:has(.slide.active:is([data-guided-copy="compact"],[data-guided-copy="none"])) .sc-counter{background:var(--surface);font-size:21px;right:50px;bottom:32px}
-.scen[data-theme-id="gymmet"]:has(.slide.active[data-guided-copy="compact"][data-dramaturgy-state="focus"][data-guided-caption="bottom"]) .sc-counter{bottom:41px}
+/* Kunskapsgymmet och Uppgiftslabbet använder titelbildens bild som logotyp. */
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) .slide.withimg[data-layout="title"]{padding:100px;grid-template-columns:minmax(0,1fr);place-content:center;justify-items:center;gap:46px;text-align:center;background:radial-gradient(ellipse at 50% 40%,#f9fcff 0%,var(--bg) 72%,#dce9fb 100%)}
+.scen[data-theme-id="labbet"] .slide.withimg[data-layout="title"]{background:radial-gradient(ellipse at 50% 40%,#fff 0%,var(--bg) 72%,#fbe3db 100%)}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) .withimg[data-layout="title"] .bleed{position:static;order:-1;width:206px;height:206px;overflow:hidden;border-radius:30%;box-shadow:0 16px 40px -20px #0b315d66;animation:none}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) .withimg[data-layout="title"] .bleed::after{display:none}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) .withimg[data-layout="title"] h1{justify-self:center;width:100%;text-wrap:wrap;font-size:154px;line-height:1.04;letter-spacing:-.04em}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) .withimg[data-layout="title"] h1:has(br)::first-line{font-size:76px;font-weight:500;line-height:1.45;letter-spacing:-.04em}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) .withimg[data-layout="title"] .lead{max-width:42ch;font-size:58px;font-weight:500;letter-spacing:-.03em;color:var(--ink)}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) .withimg[data-layout="title"] mark{color:var(--accent);background:none}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]):has(.slide.active.withimg[data-layout="title"]) :is(.sc-counter,.sc-progress){display:none}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) [data-guided-copy="compact"] :is(.ir-copy,.ir-detail>div){background:var(--surface);border-color:var(--line);border-left:6px solid var(--accent);box-shadow:0 6px 24px #0b21331a}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) [data-guided-copy="compact"] .ir-copy{padding:14px 23px;max-width:calc(100% - 180px)}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) [data-guided-copy="compact"] .ir-copy h2{font-size:32px;letter-spacing:-.025em}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) [data-guided-copy="compact"] .ir-detail>div{min-height:84px;gap:32px;padding:17px 26px}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) [data-guided-copy="compact"][data-guided-caption="bottom"] .ir-detail>div{padding-right:135px}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) [data-guided-copy="compact"] .ir-detail b{font-size:33px;letter-spacing:-.025em}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) [data-guided-copy="compact"] .ir-detail p{font-size:29px;line-height:1.24}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]) :is([data-guided-copy="compact"],[data-guided-copy="none"]) .ir-guided-frame{box-shadow:0 0 0 5000px rgba(8,28,54,.4)}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]):has(.slide.active:is([data-guided-copy="compact"],[data-guided-copy="none"])) .sc-counter{background:var(--surface);font-size:21px;right:50px;bottom:32px}
+.scen:is([data-theme-id="gymmet"],[data-theme-id="labbet"]):has(.slide.active[data-guided-copy="compact"][data-dramaturgy-state="focus"][data-guided-caption="bottom"]) .sc-counter{bottom:41px}
 
 .scen .slide.hasbanner{padding-top:344px;gap:40px}
 .scen .banner{position:absolute;left:0;right:0;top:0;height:296px;margin:0}
@@ -2707,6 +2708,7 @@ const THEMES = {
   signal: { name: 'Signal', desc: 'Djup midnattsblå, elektrisk cyan och violett. Fylliga färgfält och tydlig typografi.', look: 'dark', v: { bg: '#080E25', surface: '#152444', ink: '#F0F6FF', muted: '#A5B6D4', line: '#2B4065', accent: '#5FE7ED', 'accent-2': '#9C87FF', hl: 'rgba(95,231,237,.22)' }, fd: '"Familjen Grotesk",system-ui,sans-serif', fb: '"Hanken Grotesk",system-ui,sans-serif', hw: 700, ht: '-.035em', r: '24px', ta: 'words', fonts: ['Familjen+Grotesk:wght@400;500;600;700', 'Hanken+Grotesk:wght@400;500;600'] },
   djup: { name: 'Djup', desc: 'Mörkt och djupt med mjukt ljus i ytan, korallglöd och kall turkos. Familjen Grotesk och Hanken Grotesk. Inga ramar, stora ytor och tung typografi.', look: 'dark', v: { bg: '#0B0C10', surface: '#16181F', ink: '#F5F3EF', muted: '#A3A5AE', line: '#23262E', accent: '#FF9466', 'accent-2': '#5FDCC4', hl: 'rgba(255,148,102,.30)' }, fd: '"Familjen Grotesk",system-ui,sans-serif', fb: '"Hanken Grotesk",system-ui,sans-serif', hw: 700, ht: '-.045em', r: '28px', ta: 'words', glow: true, fonts: ['Familjen+Grotesk:wght@400;500;600;700', 'Hanken+Grotesk:wght@400;500;600'] },
   gymmet: { name: 'Kunskapsgymmet', desc: 'Ljusblått och vitt med Instrument Sans. Titelbildens bild visas som en logotyp.', look: 'light', v: { bg: '#E7EEF9', surface: '#FCFDFF', ink: '#0E141C', muted: '#4A5766', line: '#C9D8EB', accent: '#1A66C2', 'accent-2': '#145BAF', hl: 'rgba(26,102,194,.16)' }, fd: '"Instrument Sans",system-ui,sans-serif', fb: '"Instrument Sans",system-ui,sans-serif', hw: 700, ht: '-.035em', r: '16px', ta: 'fade', fonts: ['Instrument+Sans:wght@400;500;600;700'] },
+  labbet: { name: 'Uppgiftslabbet', desc: 'Vitt och tegelrött med Instrument Sans. Titelbildens bild visas som en logotyp.', look: 'light', v: { bg: '#FFF2EE', surface: '#FFFEFD', ink: '#10273D', muted: '#564C49', line: '#E9D1CA', accent: '#B43123', 'accent-2': '#962218', hl: 'rgba(180,49,35,.16)' }, fd: '"Instrument Sans",system-ui,sans-serif', fb: '"Instrument Sans",system-ui,sans-serif', hw: 700, ht: '-.035em', r: '16px', ta: 'fade', fonts: ['Instrument+Sans:wght@400;500;600;700'] },
   scen: { name: 'Scen', desc: 'Systemets typsnitt. Följer ljust och mörkt läge, välj färg själv.' },
   bana: { name: 'Bana', desc: 'Ljust stengrått, grafit och signalorange. Syne och Figtree, med ett fint korn i ytan. Gjort för banmallarna.', look: 'light', v: { bg: '#ECEDEA', surface: '#F7F7F4', ink: '#15171C', muted: '#5C6169', line: '#C8CAC4', accent: '#F2521D', 'accent-2': '#1D3FD1', hl: 'rgba(242,82,29,.16)' }, fd: '"Syne",system-ui,sans-serif', fb: '"Figtree",system-ui,sans-serif', fm: '"JetBrains Mono",ui-monospace,Menlo,monospace', hw: 700, ht: '-.035em', r: '26px', ta: 'mask', grain: true, fonts: ['Syne:wght@600;700;800', 'Figtree:wght@400;500;600', 'JetBrains+Mono:wght@400;500'] },
   nattbana: { name: 'Nattbana', desc: 'Banmallarna i mörker: nästan svart grafit, glödande orange och kobolt, med korn.', look: 'dark', v: { bg: '#0F1013', surface: '#17191E', ink: '#EDEDE8', muted: '#8F949C', line: '#2A2D34', accent: '#FF6B35', 'accent-2': '#7D95FF', hl: 'rgba(255,107,53,.2)' }, fd: '"Syne",system-ui,sans-serif', fb: '"Figtree",system-ui,sans-serif', fm: '"JetBrains Mono",ui-monospace,Menlo,monospace', hw: 700, ht: '-.035em', r: '26px', ta: 'mask', grain: true, fonts: ['Syne:wght@600;700;800', 'Figtree:wght@400;500;600', 'JetBrains+Mono:wght@400;500'] },
@@ -6486,7 +6488,7 @@ button{font:inherit;padding:8px 14px;border-radius:8px;border:1px solid #26345A;
 
   build(); fit();
   show(opt.start || 0, { anim: mode === 'present' && !opt.startStep, atEnd: mode === 'preview', step:opt.startStep, playCue:opt.startStep > 0 });
-  if (mode === 'present' && opt.hint !== false && !(sc.dataset.themeId === 'gymmet' && deck.slides[cur]?.layout === 'title')) setTimeout(() => toast('→ eller klick går vidare · ? visar tangenter'), 600);
+  if (mode === 'present' && opt.hint !== false && !(['gymmet', 'labbet'].includes(sc.dataset.themeId) && deck.slides[cur]?.layout === 'title')) setTimeout(() => toast('→ eller klick går vidare · ? visar tangenter'), 600);
 
   return {
     el: sc,
@@ -7346,7 +7348,7 @@ const Manus = (() => {
 En presentation börjar med ett huvud:
 ---
 titel: <presentationens namn>
-tema: <scen | djup | gymmet | bana | nattbana | atlas | natt | tidskrift | kritvit | klassrum | solnedgang | skog | retro>
+tema: <scen | djup | gymmet | labbet | bana | nattbana | atlas | natt | tidskrift | kritvit | klassrum | solnedgang | skog | retro>
 ---
 Sedan kommer bilder, åtskilda av en rad med bara ---.
 Varje bild börjar med mallens namn inom hakparentes, t.ex. [kort].

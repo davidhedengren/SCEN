@@ -5,7 +5,7 @@ import os
 import json
 import urllib.request
 import re
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[2]
 CACHE = Path(os.environ.get('SCEN_CACHE', '/workspace/.onboarding/cache'))
@@ -71,3 +71,37 @@ def shot(page, name, selector=None):
     dest = ROOT / 'bilder/verktygspresentation' / (name+'.png')
     (page.locator(selector) if selector else page).screenshot(path=str(dest), animations='disabled')
     print('CAPTURE', name, flush=True)
+
+
+def local_demo_route(site, checkout, css):
+    """Serve a checkout locally, with no writes or requests to real accounts."""
+    def serve(route):
+        url = route.request.url
+        parts = urlsplit(url)
+        if route.request.method != 'GET':
+            return route.abort()
+        if parts.hostname == site:
+            file = (checkout / unquote(parts.path.lstrip('/'))).resolve()
+            if file.is_relative_to(checkout) and file.is_file():
+                return route.fulfill(path=file)
+        if parts.hostname == 'fonts.googleapis.com':
+            return route.fulfill(content_type='text/css', body=css)
+        if url.startswith(('https://cdn.jsdelivr.net/npm/katex@', 'https://cdn.jsdelivr.net/npm/nerdamer@')):
+            body, kind = fetch(url)
+            return route.fulfill(content_type=kind, body=body)
+        return route.abort()
+    return serve
+
+
+def tour_image(page, name):
+    """Keep the entire 16:9 viewport, including the surrounding controls."""
+    from io import BytesIO
+    from PIL import Image
+
+    page.wait_for_timeout(450)
+    page.evaluate('document.fonts.ready')
+    data = page.screenshot(animations='disabled')
+    out = ROOT / 'bilder/verktygspresentation/vandring' / (name + '.webp')
+    with Image.open(BytesIO(data)) as picture:
+        picture.save(out, quality=88, method=4)
+    print(name)

@@ -71,12 +71,14 @@ maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | s–t-diagram | 39 | 49.94 | 13.71 | 6.44 | Grafen visar hur läget ändras med tiden.
+- steg1 | s–t-diagram | 39 | 49.94 | 13.71 | 6.44 | Här kan du öva på att läsa av hur läget ändras med tiden.
 > Visa Genomgångar överst och de olika områdena nedanför. Börja med ett område och återkom till genomgångarna efter uppgiften.
 
 ---
 
 [bildregi]
+rubrik: Adaptiv träning
+text: Svårighetsgraden anpassas efter dina svar, även när du väljer område själv.
 bild: bilder/verktygspresentation/vandring/kg-st-uppgift.webp
 alt: Ett s–t-diagram med en rät linje från 4 meter vid 0 sekunder till 25 meter vid 6 sekunder.
 bildläge: vandring
@@ -87,7 +89,7 @@ beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
 - steg1 | Läs av grafen | 50 | 48.4 | 31 | 32 | Hur långt rör sig föremålet på sex sekunder?
-> Ge eleverna tid att läsa av båda axlarna i uppgift 3.242. Fråga var linjen börjar och slutar. Låt dem göra en egen uträkning på papper innan du visar ledtråden.
+> Förklara att två elever kan öva på samma område och få uppgifter på olika nivåer. Nivån anpassas både när du väljer område själv och när du följer ett träningspass. Ge eleverna tid att läsa av båda axlarna i uppgift 3.242. Fråga var linjen börjar och slutar. Låt dem göra en egen uträkning på papper innan du visar ledtråden.
 
 ---
 
@@ -134,7 +136,7 @@ beskärning: cover
 rubrikrörelse: ingen
 film: bilder/verktygspresentation/vandring/kg-st-svara-xp.mp4
 filmsteg: spela
-- spela | Kontrollera | 50 | 43.1 | 59 | 85.6 | Grönt betyder att svaret är rätt.
+- spela | Kontrollera | 50 | 43.1 | 59 | 85.6 | Du ser direkt om du har svarat rätt.
 > Tryck på högerpil för att starta filmen. Låt den spela i fyra sekunder. Titta på färgen i svarsfältet och XP-mätaren högst upp.
 
 ---
@@ -165,8 +167,8 @@ maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Visa lösning | 50 | 73 | 51.8 | 32 | (25 − 4) / 6 = 3,5 m/s
-- steg2 | Avsluta | 24.42 | 4.28 | 5.3 | 5.2 | Tillbaka till kapitlet Rörelse.
+- steg1 | Visa lösning | 50 | 73 | 51.8 | 32 | Här kan du jämföra din uträkning med lösningen steg för steg.
+- steg2 | Avsluta | 24.42 | 4.28 | 5.3 | 5.2 | Du kommer tillbaka till kapitlet Rörelse.
 > Fråga varför det blir fel att dela 25 med 6. Gå sedan tillbaka till kursen med Avsluta.
 
 ---
@@ -227,7 +229,7 @@ maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Träna det här | 50 | 65.6 | 40.8 | 50 | Öva på fler s–t-diagram.
+- steg1 | Träna det här | 50 | 65.6 | 40.8 | 50 | Här kan du välja att öva på fler s–t-diagram.
 > Förklara att lutningen visar hastigheten. En vågrät linje skulle betyda att vagnen står stilla. Träna det här ger fler uppgifter. Vi stänger genomgången med krysset och går tillbaka till kurssidan.
 
 ---
@@ -242,8 +244,8 @@ maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Visa passet | 40.3 | 26.3 | 54.2 | 10.8 | Träningen är adaptiv. Uppgifternas svårighetsgrad anpassas efter dina svar.
-> Stäng genomgången och gå tillbaka till tränaren på kurssidan. Tränaren föreslår ett pass utifrån tidigare träning. Förklara att två elever kan öva på samma område och få uppgifter på olika nivåer. Välj Visa passet för att se innehållet. Fortsätt öppnar en påbörjad träning.
+- steg1 | Visa passet | 40.3 | 26.3 | 54.2 | 10.8 | Här kan du se vad tränaren föreslår innan du startar passet.
+> Stäng genomgången och gå tillbaka till tränaren på kurssidan. Tränaren föreslår ett pass utifrån tidigare träning. Välj Visa passet för att se innehållet. Fortsätt öppnar en påbörjad träning.
 
 ---
 
@@ -304,7 +306,7 @@ maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Två av fem klara | 35.31 | 46.89 | 26.38 | 18.59 | Välj Fortsätt för att göra nästa uppgift.
+- steg1 | Två av fem klara | 35.31 | 46.89 | 26.38 | 18.59 | Med Fortsätt kan du gå vidare till nästa uppgift.
 > Öppna boken via omslaget vid tränaren. Fortsätt tar dig till träningen. På högersidan finns fler uppdrag med egna mål och belöningar. Under boken kan du bläddra mellan dagar.
 
 ---
@@ -320,7 +322,7 @@ maxzoom: 1.2
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Utveckling | 82.69 | 24.56 | 6.2 | 4.8 | Följ dina resultat i kursen.
+- steg1 | Utveckling | 82.69 | 24.56 | 6.2 | 4.8 | Här kan du följa dina framsteg i kursen.
 > Stäng uppdragsboken. Titta på rutan till höger om boken, vid elevens nivå.
 
 ---
@@ -335,8 +337,8 @@ maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Min utveckling | 33.5 | 34.6 | 38 | 25 | Jämför dina resultat i Grunderna, Tillämpning och Utmaning.
-- steg2 | Träna området | 32.3 | 61.6 | 37 | 14 | Vi kan fortsätta öva på s–t-diagram.
+- steg1 | Min utveckling | 33.5 | 34.6 | 38 | 25 | Du kan jämföra dina resultat i Grunderna, Tillämpning och Utmaning.
+- steg2 | Träna området | 32.3 | 61.6 | 37 | 14 | Här kan du börja träna på det område som föreslås.
 > Öppna Utveckling till höger på kurssidan eller Min utveckling i kontomenyn. Tryck på ett steg för att läsa av ringen. Längre ned visas alla kapitel. Här föreslår verktyget fler s–t-diagram.
 
 ---
@@ -367,7 +369,7 @@ maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Tidsperiod | 50 | 56.4 | 73.5 | 41.3 | Välj dag, vecka, månad eller alla tider.
+- steg1 | Tidsperiod | 50 | 56.4 | 73.5 | 41.3 | Du kan se poängen för dagen, veckan, månaden eller hela perioden.
 - steg2 | Dölj mig | 50 | 27.6 | 73.5 | 8.6 | Du kan träna utan att synas på listan.
 > Öppna Topplistan högst upp på sidan. Här visas användarnamn, nivå, medaljer, antal uppgifter och XP. Nivån bygger på total XP. Alla placeringar är fiktiva.
 
@@ -384,7 +386,7 @@ maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Klasser | 50 | 65.6 | 71 | 21.3 | Här räknas hela klassens poäng ihop.
+- steg1 | Klasser | 50 | 65.6 | 71 | 21.3 | Här kan du se hur din klass ligger till på skolan.
 > Välj fliken Klasser. Alla elevers XP räknas. Peka på hur många elever som har tränat och visa var reglerna finns under listan. Vi går sedan tillbaka till startsidan med logotypen.
 
 ---
@@ -459,7 +461,7 @@ maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Formelblad | 83.7 | 31.3 | 31.9 | 61.8 | Bläddra, zooma eller öppna bladet som PDF.
+- steg1 | Formelblad | 83.7 | 31.3 | 31.9 | 61.8 | Du kan bläddra, zooma eller öppna formelbladet som PDF.
 > Formelblad finns i både matematik och fysik. Här visas Matematik nivå 2. Du kan flytta fönstret, ändra storlek och bläddra mellan sidorna.
 
 ---
@@ -474,7 +476,7 @@ maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Få feedback på din lösning | 50 | 32.75 | 73.5 | 10.44 | Din skola behöver ha aktiverat funktionen.
+- steg1 | Få feedback på din lösning | 50 | 32.75 | 73.5 | 10.44 | Om skolan har aktiverat funktionen kan du få respons på din uträkning.
 > Den här funktionen kräver att du är inloggad och att skolan har aktiverat den. Du hittar den även efter att du kontrollerat ett svar.
 
 ---
@@ -489,7 +491,7 @@ maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Din lösning | 50 | 47.8 | 48.5 | 58.2 | Bifoga uppgiften och upp till fyra bilder av din uträkning.
+- steg1 | Din lösning | 50 | 47.8 | 48.5 | 58.2 | Du kan skriva in uppgiften eller fota den och bifoga upp till fyra bilder av din lösning.
 - steg2 | Granska min lösning | 50 | 86.8 | 48.5 | 16.4 | AI kan ha fel. Fråga din lärare om du är osäker.
 > Det går att skriva in uppgiften eller bifoga en bild. Fotografera lösningen rakt ovanifrån i bra ljus. Undvik namn i bilderna. Antalet granskningar per dag är begränsat. AI kan göra fel, så kontrollera råden och fråga läraren om du är osäker.
 
@@ -505,7 +507,7 @@ maxzoom: 1.35
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Hitta min lärare | 82.7 | 39.3 | 9 | 5 | Vi söker efter vår fysiklärare.
+- steg1 | Hitta min lärare | 82.7 | 39.3 | 9 | 5 | Här kan du söka efter din lärare och gå med i en grupp.
 > Visa hur man hittar sin undervisningsgrupp från startsidan. Det räcker att gå med på ett sätt. Visa även hur en grupplänk och klassvalet fungerar.
 
 ---
@@ -628,7 +630,7 @@ maxzoom: 1.55
 beskärning: cover
 övergång: tona
 rubrikrörelse: ingen
-- steg1 | Dina träningspass | 50 | 49.3 | 73.5 | 18.8 | Välj Börja för att öppna lärarens pass.
+- steg1 | Dina träningspass | 50 | 49.3 | 73.5 | 18.8 | Här kan du starta ett pass som din lärare har delat.
 > När läraren delar ett pass visas det ovanför kurserna på startsidan. I exemplet heter passet Inför Prov v.50.
 
 ---

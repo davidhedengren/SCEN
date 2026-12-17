@@ -18,8 +18,8 @@ Högerpil går framåt ett klick i taget. Vänsterpil går tillbaka. **N** visar
 
 | Elevversionen | Visar |
 | --- | --- |
-| 1–15 | Träna själv. Välj kurs och område, lös en fysikuppgift och jämför med en genomgång. |
-| 16–25 | Nästa pass. Se hur träningen anpassas efter elevens svar och följ tränarens förslag, uppdragsboken, Min utveckling och topplistorna. |
+| 1–15 | Träna själv. Välj kurs och område, se hur nivån anpassas efter dina svar och jämför din lösning med en genomgång. |
+| 16–25 | Nästa pass. Se tränarens förslag, uppdragsboken, Min utveckling och topplistorna. |
 | 26–32 | Hjälpmedel. Använd miniräknare och formelblad och be om återkoppling på en lösning. |
 | 33–42 | Lärarens grupp. Gå med via sökning, länk eller klass. Se dina grupper och starta ett tilldelat pass. |
 | 43 | kunskapsgymmet.se med sloganen ”Träna på rätt saker. På rätt nivå.” |

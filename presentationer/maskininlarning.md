@@ -289,45 +289,87 @@ bakgrund: fokusljus
 
 ---
 
-[egen: begrepp-i-bild]
-rubrik: Exempel – Förutsäga huspriser
-bild: bilder/maskininlarning/hustabell.svg
-alt: Tabell med fyra hus: storlek, antal rum, pool och pris i tusentals kronor.
-övergång: tona
-bakgrund: fokusljus
-- Efter träningen kan formeln se ut så här: | bilder/maskininlarning/hustabell-modell.svg | y = 15x₁ + 120x₂ + 800x₃ + 200
-- Vilken faktor verkar påverka priset mest? | bilder/maskininlarning/hustabell-modell.svg |
-> Tabellen visar vad formeln förutsäger för de fyra husen: 2980, 1760, 3400 och 2030 tkr. Modellen ligger nära men träffar inte exakt.
-> Poolen har störst vikt (800), men storleken bidrar mest till priset: 15 · 100 = 1500 för ett hus på 100 m². En vikt måste jämföras med storleken på indatan.
-
----
-
-[egen: begrepp-i-bild]
-rubrik: Exempel – Förutsäga huspriser
-text: y = w₁x₁ + w₂x₂ + w₃x₃ + b
+[egen: regression]
+rubrik: Hus 1 av 4 – förutsäg priset
+text: y = **10** · **x₁** + **50** · **x₂** + **500** · **x₃** + **100**
+etikett: w₁ = 10     w₂ = 50     w₃ = 500     b = 100
 bild: bilder/maskininlarning/hustabell-fel-1-0.svg
-alt: Hustabellen med första huset markerat: 100 m², 4 rum, pool, 2500 tkr. Under tabellen visas det verkliga priset; det förutsagda priset och felet visas när felet beräknas.
+alt: 100 m², 4 rum, pool, 2500 tkr.
 övergång: tona
 bakgrund: fokusljus
-- Startar slumpmässigt | bilder/maskininlarning/hustabell-fel-1-0.svg | Modellen börjar med slumpmässiga värden på vikterna och bias, t.ex.\\nw₁ = 10     w₂ = 50     w₃ = 500     b = 100
-- Beräknar felet | bilder/maskininlarning/hustabell-fel-1.svg | w₁ = 10     w₂ = 50     w₃ = 500     b = 100\\nVerkligt pris: 2500 tkr\\nFörutsagt pris: y = 10 · 100 + 50 · 4 + 500 · 1 + 100 = 1800 tkr\\nFel: 2500 − 1800 = 700
-- Justerar vikterna | bilder/maskininlarning/hustabell-fel-1.svg | Felet är positivt, alltså blev modellens pris för lågt. Därför ökas vikterna lite inför nästa hus, till exempel:\\nw₁ = 12     w₂ = 80     w₃ = 600     b = 150
-- ↻ | bilder/maskininlarning/hustabell-fel-1.svg | Modellen går tillbaka till steg två och räknar ut felet för nästa hus med de nya vikterna
+- Beräkna priset | bilder/maskininlarning/hustabell-fel-1-pris.svg | y = **10** · **100** + **50** · **4** + **500** · **1** + **100**\\ny = 1000 + 200 + 500 + 100\\ny = 1800 tkr
+- Beräkna felet | bilder/maskininlarning/hustabell-fel-1.svg | Verkligt pris − förutsagt pris\\n2500 − 1800 = 700 tkr\\nModellen ligger 700 tkr för lågt.
+- Justera vikter och bias | bilder/maskininlarning/hustabell-fel-1.svg | Vi höjer vikterna och bias.\\nw₁ = 12     w₂ = 80     w₃ = 600     b = 150
+> Vi startar med slumpmässiga värden. Justeringarna är avrundade räkneexempel som visar riktningen, inte exakta gradientsteg.
 
 ---
 
-[egen: begrepp-i-bild]
-rubrik: Exempel – Förutsäga huspriser
-text: y = w₁x₁ + w₂x₂ + w₃x₃ + b
+[egen: regression]
+rubrik: Hus 2 av 4 – förutsäg priset
+text: y = **12** · **x₁** + **80** · **x₂** + **600** · **x₃** + **150**
+etikett: w₁ = 12     w₂ = 80     w₃ = 600     b = 150
 bild: bilder/maskininlarning/hustabell-fel-2-0.svg
-alt: Hustabellen med andra huset markerat: 80 m², 3 rum, ingen pool, 1800 tkr. Under tabellen visas det verkliga priset; det förutsagda priset och felet visas när felet beräknas.
+alt: 80 m², 3 rum, ingen pool, 1800 tkr.
 övergång: tona
 bakgrund: fokusljus
-- Nya vikter | bilder/maskininlarning/hustabell-fel-2-0.svg | w₁ = 12     w₂ = 80     w₃ = 600     b = 150
-- Beräknar felet | bilder/maskininlarning/hustabell-fel-2.svg | w₁ = 12     w₂ = 80     w₃ = 600     b = 150\\nVerkligt pris: 1800 tkr\\nFörutsagt pris: y = 12 · 80 + 80 · 3 + 600 · 0 + 150 = 1350 tkr\\nFel: 1800 − 1350 = 450
-- Justerar vikterna | bilder/maskininlarning/hustabell-fel-2.svg | Priset blev fortfarande för lågt, så vikterna ökas lite till inför nästa hus, till exempel:\\nw₁ = 14     w₂ = 90     w₃ = 600     b = 180
-- ↻ | bilder/maskininlarning/hustabell-fel-2.svg | Så fortsätter det, hus efter hus, tills modellen har gått igenom all data och felen har blivit så små som möjligt
-> w₃ står kvar på 600 eftersom det andra huset saknar pool (x₃ = 0). Vid gradientnedstigning ändras en vikt bara när dess indata inte är 0.
+- Beräkna priset | bilder/maskininlarning/hustabell-fel-2-pris.svg | y = **12** · **80** + **80** · **3** + **600** · **0** + **150**\\ny = 960 + 240 + 0 + 150\\ny = 1350 tkr
+- Beräkna felet | bilder/maskininlarning/hustabell-fel-2.svg | Verkligt pris − förutsagt pris\\n1800 − 1350 = 450 tkr\\nModellen ligger 450 tkr för lågt.
+- Justera vikter och bias | bilder/maskininlarning/hustabell-fel-2.svg | Ingen pool. Poolvikten ändras därför inte.\\nw₁ = 14     w₂ = 90     w₃ = 600     b = 180
+
+---
+
+[egen: regression]
+rubrik: Hus 3 av 4 – förutsäg priset
+text: y = **14** · **x₁** + **90** · **x₂** + **600** · **x₃** + **180**
+etikett: w₁ = 14     w₂ = 90     w₃ = 600     b = 180
+bild: bilder/maskininlarning/hustabell-fel-3-0.svg
+alt: 120 m², 5 rum, pool, 3200 tkr.
+övergång: tona
+bakgrund: fokusljus
+- Beräkna priset | bilder/maskininlarning/hustabell-fel-3-pris.svg | y = **14** · **120** + **90** · **5** + **600** · **1** + **180**\\ny = 1680 + 450 + 600 + 180\\ny = 2910 tkr
+- Beräkna felet | bilder/maskininlarning/hustabell-fel-3.svg | Verkligt pris − förutsagt pris\\n3200 − 2910 = 290 tkr\\nModellen ligger 290 tkr för lågt.
+- Justera vikter och bias | bilder/maskininlarning/hustabell-fel-3.svg | Huset har pool. Även poolvikten höjs.\\nw₁ = 16     w₂ = 110     w₃ = 650     b = 220
+
+---
+
+[egen: regression]
+rubrik: Hus 4 av 4 – förutsäg priset
+text: y = **16** · **x₁** + **110** · **x₂** + **650** · **x₃** + **220**
+etikett: w₁ = 16     w₂ = 110     w₃ = 650     b = 220
+bild: bilder/maskininlarning/hustabell-fel-4-0.svg
+alt: 90 m², 4 rum, ingen pool, 2000 tkr.
+övergång: tona
+bakgrund: fokusljus
+- Beräkna priset | bilder/maskininlarning/hustabell-fel-4-pris.svg | y = **16** · **90** + **110** · **4** + **650** · **0** + **220**\\ny = 1440 + 440 + 0 + 220\\ny = 2100 tkr
+- Beräkna felet | bilder/maskininlarning/hustabell-fel-4.svg | Verkligt pris − förutsagt pris\\n2000 − 2100 = −100 tkr\\nModellen ligger 100 tkr för högt.
+- Justera vikter och bias | bilder/maskininlarning/hustabell-fel-4.svg | Priset blev för högt. Vi sänker w₁, w₂ och b.\\nw₁ = 15     w₂ = 100     w₃ = 650     b = 200
+
+---
+
+[egen: regression]
+rubrik: Modellen efter fyra hus
+text: y = **15** · **x₁** + **100** · **x₂** + **650** · **x₃** + **200**
+bild: bilder/maskininlarning/hustabell.svg
+alt: De fyra träningshusen. Priser i tkr.
+övergång: tona
+bakgrund: fokusljus
+- Jämför med de verkliga priserna | bilder/maskininlarning/hustabell-modell.svg | Nu använder vi samma vikter för alla fyra hus. Störst fel får vi för hus 1, där priset blir 250 tkr för högt.
+- Vilken faktor bidrar mest för hus 1? | bilder/maskininlarning/hustabell-modell.svg | Storleken bidrar med 15 · 100 = 1500 tkr. Rummen ger 400 tkr och poolen 650 tkr.
+- Är vi klara? | bilder/maskininlarning/hustabell-modell.svg | Vi stannar efter ett varv i exemplet. I praktiken tränar man ofta flera varv. Nu testar vi på ett nytt hus.
+
+---
+
+[egen: regression]
+rubrik: Testa modellen på ett nytt hus
+text: y = **15** · **x₁** + **100** · **x₂** + **650** · **x₃** + **200**
+etikett: w₁ = 15     w₂ = 100     w₃ = 650     b = 200
+bild: bilder/maskininlarning/hustabell-fel-5-0.svg
+alt: 110 m², 4 rum, pool.
+övergång: tona
+bakgrund: fokusljus
+- Beräkna priset | bilder/maskininlarning/hustabell-fel-5-pris.svg | y = **15** · **110** + **100** · **4** + **650** · **1** + **200**\\ny = 1650 + 400 + 650 + 200\\ny = 2900 tkr
+- Beräkna felet | bilder/maskininlarning/hustabell-fel-5.svg | Verkligt pris − förutsagt pris\\n2800 − 2900 = −100 tkr\\nModellen ligger 100 tkr för högt.
+- Vad säger testet? | bilder/maskininlarning/hustabell-fel-5.svg | Vi behåller vikterna. Ett enda testhus räcker inte för att avgöra hur bra modellen fungerar på nya hus.
 
 ---
 

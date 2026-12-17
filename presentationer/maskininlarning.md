@@ -283,9 +283,9 @@ bild: bilder/maskininlarning/hustabell.svg
 alt: Fyra hus med kända försäljningspriser i tusentals kronor.
 övergång: tona
 bakgrund: fokusljus
-- x₁ · Storlek | Det första huset är 100 m².
-- x₂ · Antal rum | Det har fyra rum.
-- x₃ · Pool | Vi skriver 1 för ja och 0 för nej. Det första huset har pool och får därför värdet 1.
+- x₁ · Storlek | Husets storlek i kvadratmeter.
+- x₂ · Antal rum | Antalet rum i huset.
+- x₃ · Pool | Om huset har pool skriver vi 1, annars 0.
 
 ---
 
@@ -419,20 +419,21 @@ bild: bilder/maskininlarning/knn-0.svg
 alt: Röda och blå träningspunkter och en ny vit datapunkt nära gränsen mellan dem.
 övergång: tona
 bakgrund: fokusljus
-- k = 1 | bilder/maskininlarning/knn-1.svg | Med k = 1 blir den nya datapunkten röd
-- k = 3 | bilder/maskininlarning/knn-3.svg | Med k = 3 blir den nya datapunkten blå
+- k = 1 | bilder/maskininlarning/knn-1.svg | Med k = 1 klassificeras den nya testpunkten som röd.
+- k = 3 | bilder/maskininlarning/knn-3.svg | Om vi i stället väljer k = 3 klassificeras den nya testpunkten som blå.
 
 ---
 
-[egen: bild-och-forklaring]
+[egen: avstandsformel]
 rubrik: Avstånd till tre grannar
-text: Vi jämför de kvadrerade avstånden från P (2, 2). Då slipper vi dra roten ur.
+text: Vi räknar ut avståndet från P (2, 2) till varje granne med avståndsformeln från Ma 2.
+etikett: d = √**(x₂ − x₁)² + (y₂ − y₁)²**
 bild: bilder/maskininlarning/knn-avstand.svg
 alt: P har en röd granne A och två blå grannar B och C.
-- A · Röd | (3 − 2)² + (2 − 2)² = 1
-- B · Blå | (2 − 2)² + (4 − 2)² = 4
-- C · Blå | (4 − 2)² + (3 − 2)² = 5
-- Resultat | Med k = 1 vinner röd. Med k = 3 vinner blå med två röster mot en.
+- A | √**(3 − 2)² + (2 − 2)²** = √**1** = 1
+- B | √**(2 − 2)² + (4 − 2)²** = √**4** = 2
+- C | √**(4 − 2)² + (3 − 2)²** = √**5** ≈ 2,24
+- Tips | När vi bara jämför avstånden räcker det att jämföra de kvadrerade avstånden 1, 4 och 5. Då slipper vi dra roten ur.
 
 ---
 
@@ -477,13 +478,13 @@ bakgrund: fokusljus
 
 ---
 
-[två-tal]
+[egen: tal-med-inledning]
 rubrik: Kan accuracy lura?
-text: Tänk dig 1 000 tumörer där 900 är godartade och 100 är elakartade. En modell som alltid svarar ”godartad” har rätt i nio fall av tio utan att ha lärt sig något.
+text: Tänk dig 1 000 tumörer där 900 är godartade och 100 är elakartade. Vår modell svarar alltid ”godartad”.
 övergång: tona
 bakgrund: fokusljus
-- 90% | accuracy: 900 av 1 000 svar är rätt
-- 0% | recall: modellen hittar ingen av de 100 elakartade tumörerna
+- 90 % | Accuracy – 900 av 1 000 svar är rätt.
+- 0 % | Recall – modellen missar alla 100 elakartade tumörer.
 > Ett tänkt exempel. Accuracy = 900/1000 = 0,90. Recall = 0/(0 + 100) = 0, eftersom alla 100 elakartade blir FN. Precision går inte att räkna ut, eftersom modellen aldrig svarar ”elakartad”. Ju ovanligare den ena klassen är, desto mer missvisande blir accuracy. I Breast Cancer-datasetet är 444 av 683 tumörer godartade, så samma knep ger där 65 %. Därför behövs precision och recall.
 
 ---
@@ -616,7 +617,7 @@ bakgrund: fokusljus
 - | bilder/maskininlarning/kmeans-2-12.svg |
 - | bilder/maskininlarning/kmeans-2.svg |
 - 2. Flytta | bilder/maskininlarning/kmeans-3.svg | Vi tar medelvärdet av x-värdena och av y-värdena i varje kluster. Dit flyttar vi centroiden.
-- 1. Tilldela | bilder/maskininlarning/kmeans-4-1.svg | Nu kan några datapunkter ligga närmare den andra centroiden, och då byter de kluster. Den här punkten hör till exempel nu till det röda klustret
+- 1. Tilldela | bilder/maskininlarning/kmeans-4-1.svg | Den markerade punkten ligger nu närmare den röda centroiden än den blå. Den byter därför kluster.
 - | bilder/maskininlarning/kmeans-4-2.svg |
 - 1. Tilldela | bilder/maskininlarning/kmeans-4.svg | När alla punkter har fått sin närmaste centroid igen ser det ut så här:
 - 2. Flytta | bilder/maskininlarning/kmeans-5.svg | Centroiderna flyttas igen till mitten av sitt kluster

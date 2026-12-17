@@ -1,5 +1,6 @@
 [
   "aterkomst.json",
+  "avstandsformel.json",
   "begrepp-i-bild.json",
   "bild-och-forklaring.json",
   "bildband-och-kort.json",
@@ -14,5 +15,6 @@
   "resonemang-i-bild.json",
   "resonemang-med-logg.json",
   "symbolnyckel.json",
+  "tal-med-inledning.json",
   "tva-forlopp.json"
 ]

@@ -1,0 +1,7 @@
+{
+  "id": "avstandsformel",
+  "name": "Avståndsformeln",
+  "desc": "Markera uttrycket under rottecknet med dubbla asterisker. Avsluta med en kommentar.",
+  "html": "<figure><img src=\"{{bild}}\" alt=\"{{alt}}\"></figure><section><h2>{{rubrik}}</h2><p>{{text}}</p><div>{{etikett}}</div><ul>{{punkter}}</ul></section>",
+  "css": "& { display:grid; grid-template-columns:40% 1fr; align-items:center; gap:75px; padding:70px 100px; }\nfigure { margin:0; }\nimg { width:100%; display:block; }\nh2 { font-size:60px; margin:0; }\np { font-size:32px; margin:25px 0; }\nsection div, li span { font:44px/1.45 'Cambria Math','Times New Roman',serif; }\nsection div { color:var(--accent); font-size:52px; }\nmark { color:inherit; background:none; border-top:0.045em solid currentColor; padding:0 .06em; margin-left:-.03em; }\nul { padding:0; margin:28px 0 0; }\nli { display:grid; grid-template-columns:75px 1fr; border-top:2px solid var(--line); padding:22px 0; align-items:center; }\nli b { color:#61b0ff; font-size:38px; }\nli:first-child b { color:#ff7777; }\nli:last-child { display:block; }\nli:last-child b { display:none; }\nli:last-child span { font:inherit; font-size:33px; line-height:1.35; }\n"
+}

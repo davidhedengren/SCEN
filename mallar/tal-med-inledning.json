@@ -1,0 +1,7 @@
+{
+  "id": "tal-med-inledning",
+  "name": "Två tal med inledning",
+  "desc": "Beskriv situationen först. Visa sedan ett tal i taget med en förklaring.",
+  "html": "<h2>{{rubrik}}</h2><p>{{text}}</p><ul>{{punkter}}</ul>",
+  "css": "& { display:flex; flex-direction:column; justify-content:center; padding:90px 140px; gap:64px; }\nh2 { font-size:76px; margin:0; }\np { font-size:44px; line-height:1.4; max-width:64ch; margin:0; }\nul { display:grid; grid-template-columns:1fr 1fr; gap:80px; padding:0; margin:0; list-style:none; }\nli { display:flex; flex-direction:column; gap:18px; border-top:2px solid var(--line); padding-top:32px; font-size:35px; }\nli b { font-size:118px; color:var(--accent); line-height:1.1; }\nli:last-child b { color:#ff8585; }\n"
+}
